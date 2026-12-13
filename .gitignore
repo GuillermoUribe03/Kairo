@@ -77,3 +77,9 @@ desktop.ini
 .idea/
 *.swp
 *.log
+
+# --- Kairo: artefactos generados -----------------------------
+# El snapshot se regenera con el pipeline (python run.py --solo-pipeline) y en CI.
+frontend/public/snapshot/
+data/warehouse/
+.venv/.requirements.sha

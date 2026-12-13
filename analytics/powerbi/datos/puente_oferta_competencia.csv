@@ -1,0 +1,659 @@
+﻿id_oferta,competencia,nivel_requerido,habilidades_originales
+OL-0148,NUBE,1.5,AWS
+OL-0148,RED,1.5,Redes
+OL-0148,BD,1.5,Consultas SQL
+OL-0115,ISW,2.0,metodología scrum
+OL-0115,RED,2.0,tcp/ip
+OL-0075,PROG,2.5,go
+OL-0075,ISW,2.5,metodologías ágiles; arquitectura de software
+OL-0075,NUBE,2.5,nube
+OL-0075,COM,2.5,presentaciones; buena comunicación
+OL-0030,PROG,2.5,programación
+OL-0030,EST,2.5,Análisis de datos
+OL-0030,BI,2.5,inteligencia de negocios
+OL-0030,ISW,2.5,SCRUM; arquitectura de software
+OL-0139,ISW,1.5,Git
+OL-0139,RED,1.5,enrutamiento; Cisco CCNA
+OL-0139,PROG,1.5,c#
+OL-0139,COM,1.5,buena comunicación
+OL-0091,SEG,1.5,iso 27001
+OL-0091,RED,1.5,enrutamiento
+OL-0091,NUBE,1.5,nube
+OL-0091,COM,1.5,escritura técnica
+OL-0132,NUBE,1.5,google cloud
+OL-0132,ISW,1.5,devops
+OL-0132,PROG,1.5,python
+OL-0017,PROG,2.0,poo
+OL-0017,BD,2.0,modelado de datos
+OL-0017,EST,2.0,r
+OL-0017,ML,2.0,inteligencia artificial; deep learning
+OL-0017,BI,2.0,PowerBI
+OL-0041,PROG,1.5,poo; programación
+OL-0041,WEB,1.5,angular; css
+OL-0041,BD,1.5,mongodb
+OL-0041,ISW,1.5,control de versiones Git
+OL-0041,NUBE,1.5,terraform
+OL-0041,GP,1.5,pmp; jira
+OL-0027,PROG,1.5,programacion orientada a objetos
+OL-0027,BD,1.5,bases de datos
+OL-0027,EST,1.5,pandas; excel avanzado
+OL-0027,ML,1.5,aprendizaje automático; machine-learning
+OL-0027,NUBE,1.5,Microsoft Azure
+OL-0056,PROG,1.5,algoritmos
+OL-0056,WEB,1.5,html
+OL-0056,BD,1.5,Consultas SQL
+OL-0056,ISW,1.5,ci/cd
+OL-0128,NUBE,2.5,aws
+OL-0128,ISW,2.5,git/GitHub; arquitectura de software
+OL-0128,RED,2.5,tcp/ip; networking
+OL-0128,GP,2.5,liderazgo
+OL-0081,SEG,1.5,iso 27001; seguridad informatica
+OL-0081,RED,1.5,redes de datos
+OL-0081,PROG,1.5,go
+OL-0081,COM,1.5,trabajo en equipo; presentaciones
+OL-0141,NUBE,2.5,cloud computing
+OL-0141,ISW,2.5,Git
+OL-0141,RED,2.5,Cisco CCNA; tcp/ip
+OL-0046,PROG,1.5,programacion orientada a objetos
+OL-0046,BD,1.5,modelado de datos
+OL-0046,ISW,1.5,ci/cd
+OL-0046,NUBE,1.5,aws
+OL-0046,COM,1.5,trabajo en equipo; presentaciones
+OL-0037,PROG,2.0,Python 3
+OL-0037,BD,2.0,SQL Server
+OL-0037,EST,2.0,pandas; estadistica
+OL-0005,PROG,2.0,programacion orientada a objetos; programación
+OL-0005,EST,2.0,estadistica; pandas
+OL-0005,ML,2.0,ia generativa; deep learning
+OL-0032,PROG,2.5,python; poo
+OL-0032,BD,2.5,SQL Server
+OL-0032,EST,2.5,r; Estadística
+OL-0032,ML,2.5,ia generativa
+OL-0032,BI,2.5,PowerBI
+OL-0032,ISW,2.5,ci/cd
+OL-0118,NUBE,1.5,Amazon Web Services; contenedores Docker
+OL-0118,ISW,1.5,metodología scrum; pruebas unitarias
+OL-0118,RED,1.5,redes de datos; Cisco CCNA
+OL-0118,PROG,1.5,programación; algoritmos
+OL-0007,PROG,1.5,python; algoritmos
+OL-0007,BD,1.5,modelado de datos
+OL-0007,EST,1.5,excel avanzado
+OL-0007,BI,1.5,inteligencia de negocios
+OL-0007,COM,1.5,buena comunicación
+OL-0105,SEG,2.0,iso 27001; siem
+OL-0105,RED,2.0,CCNA
+OL-0105,NUBE,2.0,docker
+OL-0105,PROG,2.0,programación
+OL-0105,GP,2.0,pmp
+OL-0042,PROG,2.5,poo
+OL-0042,WEB,2.5,angular
+OL-0042,BD,2.5,mongodb
+OL-0042,ISW,2.5,pruebas unitarias; SCRUM
+OL-0042,GP,2.5,gestion de proyectos
+OL-0107,SEG,1.5,siem; ciber seguridad
+OL-0107,RED,1.5,networking; enrutamiento
+OL-0107,COM,1.5,escritura técnica
+OL-0107,BD,1.5,bases de datos; nosql
+OL-0121,NUBE,1.5,cloud computing; terraform
+OL-0121,ISW,1.5,SCRUM
+OL-0121,RED,1.5,networking
+OL-0121,GP,1.5,liderazgo
+OL-0033,PROG,2.5,python; go
+OL-0033,BD,2.5,bases de datos
+OL-0033,EST,2.5,Análisis de datos
+OL-0033,BI,2.5,MS Power BI; dashboards
+OL-0033,GP,2.5,planeación
+OL-0140,NUBE,2.5,Azure
+OL-0140,ISW,2.5,pruebas unitarias
+OL-0140,GP,2.5,liderazgo
+OL-0068,PROG,1.5,Java SE
+OL-0068,WEB,1.5,typescript; node.js
+OL-0068,BD,1.5,nosql
+OL-0068,ISW,1.5,ci/cd
+OL-0068,NUBE,1.5,cloud computing; Azure
+OL-0113,SEG,1.5,ciber seguridad
+OL-0113,RED,1.5,CCNA
+OL-0113,COM,1.5,buena comunicación
+OL-0026,BD,2.0,mysql
+OL-0026,EST,2.0,r
+OL-0026,ML,2.0,ia generativa
+OL-0026,BI,2.0,tableau; visualización de datos
+OL-0026,COM,2.0,escritura técnica
+OL-0114,SEG,1.5,ciber seguridad
+OL-0114,RED,1.5,enrutamiento; networking
+OL-0114,BD,1.5,manejo de SQL
+OL-0089,SEG,2.0,pentesting
+OL-0089,RED,2.0,tcp/ip; networking
+OL-0089,NUBE,2.0,Amazon Web Services
+OL-0089,COM,2.0,presentaciones; escritura técnica
+OL-0062,PROG,1.5,Python 3
+OL-0062,WEB,1.5,css
+OL-0062,ISW,1.5,metodología scrum; devops
+OL-0062,GP,1.5,planeación; pmp
+OL-0080,SEG,2.5,pentesting; siem
+OL-0080,RED,2.5,tcp/ip; Cisco CCNA
+OL-0080,COM,2.5,inglés intermedio; escritura técnica
+OL-0080,GP,2.5,liderazgo
+OL-0147,NUBE,2.5,Azure
+OL-0147,ISW,2.5,SCRUM; devops
+OL-0147,RED,2.5,networking
+OL-0147,SEG,2.5,seguridad informática
+OL-0147,COM,2.5,trabajo en equipo; escritura técnica
+OL-0043,PROG,1.5,c#
+OL-0043,ISW,1.5,SCRUM
+OL-0043,NUBE,1.5,cloud computing
+OL-0043,SEG,1.5,seguridad informatica; hacking ético
+OL-0040,PROG,1.5,programación
+OL-0040,WEB,1.5,typescript
+OL-0040,BD,1.5,mongodb
+OL-0040,ISW,1.5,devops; Git
+OL-0149,NUBE,2.0,AWS
+OL-0149,ISW,2.0,devops
+OL-0149,PROG,2.0,Python; poo
+OL-0149,SEG,2.0,ciber seguridad
+OL-0149,BD,2.0,postgresql; mongodb
+OL-0051,PROG,2.5,programacion orientada a objetos
+OL-0051,WEB,2.5,React.js
+OL-0051,BD,2.5,mysql; bases de datos
+OL-0051,ISW,2.5,arquitectura de software
+OL-0051,NUBE,2.5,google cloud
+OL-0152,NUBE,2.0,Microsoft Azure
+OL-0152,ISW,2.0,metodología scrum
+OL-0152,RED,2.0,tcp/ip
+OL-0152,PROG,2.0,programacion orientada a objetos; poo
+OL-0152,SEG,2.0,pentesting; hacking ético
+OL-0152,COM,2.0,trabajo en equipo; presentaciones
+OL-0152,GP,2.0,planeación
+OL-0108,SEG,2.0,hacking ético
+OL-0108,RED,2.0,enrutamiento; tcp/ip
+OL-0108,COM,2.0,trabajo en equipo
+OL-0108,GP,2.0,gestion de proyectos; pmp
+OL-0108,ISW,2.0,metodologías ágiles
+OL-0122,NUBE,1.5,nube; Amazon Web Services
+OL-0122,ISW,1.5,arquitectura de software
+OL-0122,RED,1.5,CCNA
+OL-0044,PROG,2.5,poo
+OL-0044,BD,2.5,bases de datos
+OL-0044,ISW,2.5,git/GitHub
+OL-0044,COM,2.5,buena comunicación
+OL-0104,SEG,2.5,iso 27001
+OL-0104,RED,2.5,Networking
+OL-0039,PROG,2.0,programación en Python
+OL-0039,WEB,2.0,html
+OL-0039,BD,2.0,nosql
+OL-0039,ISW,2.0,devops
+OL-0039,COM,2.0,trabajo en equipo; escritura técnica
+OL-0039,GP,2.0,liderazgo; jira
+OL-0023,PROG,2.0,Python 3
+OL-0023,BD,2.0,SQL
+OL-0023,EST,2.0,r
+OL-0023,BI,2.0,inteligencia de negocios
+OL-0023,COM,2.0,Inglés B1
+OL-0078,SEG,2.0,iso 27001; seguridad informática
+OL-0078,RED,2.0,enrutamiento; networking
+OL-0078,PROG,2.0,Python 3
+OL-0078,COM,2.0,escritura técnica
+OL-0078,GP,2.0,jira
+OL-0078,BD,2.0,modelado de datos
+OL-0125,NUBE,2.5,terraform
+OL-0125,RED,2.5,redes de datos
+OL-0125,PROG,2.5,poo
+OL-0125,BD,2.5,nosql; bases de datos
+OL-0125,COM,2.5,escritura técnica
+OL-0055,PROG,2.0,algoritmos
+OL-0055,WEB,2.0,html; angular
+OL-0055,ISW,2.0,arquitectura de software
+OL-0055,NUBE,2.0,contenedores Docker; Azure
+OL-0055,COM,2.0,Comunicación asertiva
+OL-0064,PROG,2.0,programacion orientada a objetos
+OL-0064,WEB,2.0,reactjs
+OL-0064,BD,2.0,nosql; modelado de datos
+OL-0064,ISW,2.0,arquitectura de software
+OL-0064,COM,2.0,presentaciones; escritura técnica
+OL-0031,PROG,1.5,go
+OL-0031,BI,1.5,visualización de datos
+OL-0031,COM,1.5,Comunicación asertiva
+OL-0131,NUBE,2.0,google cloud; Microsoft Azure
+OL-0131,ISW,2.0,devops
+OL-0131,PROG,2.0,c#
+OL-0131,BD,2.0,bases de datos
+OL-0079,SEG,1.5,pentesting
+OL-0079,RED,1.5,enrutamiento; networking
+OL-0079,PROG,1.5,programación; programacion orientada a objetos
+OL-0079,ISW,1.5,ci/cd
+OL-0146,NUBE,2.5,cloud computing; Amazon Web Services
+OL-0146,RED,2.5,Redes; networking
+OL-0146,SEG,2.5,iso 27001
+OL-0146,BD,2.5,mysql
+OL-0074,PROG,2.0,algoritmos
+OL-0074,WEB,2.0,node.js; typescript
+OL-0074,BD,2.0,nosql; mysql
+OL-0074,ISW,2.0,arquitectura de software; pruebas unitarias
+OL-0074,NUBE,2.0,nube
+OL-0123,ISW,1.5,SCRUM
+OL-0123,RED,1.5,Networking
+OL-0123,SEG,1.5,seguridad informática
+OL-0123,COM,1.5,trabajo en equipo; buena comunicación
+OL-0060,PROG,1.5,algoritmos
+OL-0060,BD,1.5,manejo de SQL
+OL-0060,ISW,1.5,SCRUM
+OL-0127,NUBE,2.0,cloud computing; nube
+OL-0127,ISW,2.0,ci/cd; pruebas unitarias
+OL-0127,PROG,2.0,Java; programación
+OL-0127,SEG,2.0,seguridad informática
+OL-0127,BD,2.0,manejo de SQL; mysql
+OL-0124,NUBE,2.0,terraform
+OL-0124,RED,2.0,Cisco CCNA; networking
+OL-0124,PROG,2.0,programacion orientada a objetos
+OL-0124,BD,2.0,mongodb
+OL-0072,PROG,2.0,programacion orientada a objetos; algoritmos
+OL-0072,ISW,2.0,arquitectura de software
+OL-0102,SEG,1.5,seguridad informática
+OL-0102,RED,1.5,networking
+OL-0102,NUBE,1.5,cloud computing; Azure
+OL-0102,COM,1.5,presentaciones
+OL-0102,GP,1.5,planeación
+OL-0010,PROG,2.0,algoritmos; python
+OL-0010,BD,2.0,mongodb
+OL-0010,EST,2.0,probabilidad
+OL-0010,ML,2.0,aprendizaje automático; ia generativa
+OL-0010,BI,2.0,inteligencia de negocios; dashboards
+OL-0067,PROG,2.5,programacion orientada a objetos; go
+OL-0067,WEB,2.5,Javascript ES6
+OL-0067,BD,2.5,mongodb
+OL-0067,ISW,2.5,devops
+OL-0067,GP,2.5,jira
+OL-0009,EST,1.5,pandas
+OL-0009,ML,1.5,machine-learning
+OL-0009,BI,1.5,tableau
+OL-0021,PROG,1.5,Java SE; poo
+OL-0021,EST,1.5,pandas; r
+OL-0021,ML,1.5,aprendizaje automático
+OL-0021,BI,1.5,power bi; dashboards
+OL-0045,PROG,1.5,programación en Python; poo
+OL-0045,WEB,1.5,typescript
+OL-0045,BD,1.5,bases de datos; nosql
+OL-0045,ISW,1.5,devops
+OL-0045,NUBE,1.5,google cloud
+OL-0016,PROG,2.5,programacion orientada a objetos; java 17
+OL-0016,BD,2.5,manejo de SQL
+OL-0016,EST,2.5,pandas
+OL-0016,ML,2.5,aprendizaje automático; deep learning
+OL-0016,BI,2.5,visualización de datos
+OL-0016,COM,2.5,Comunicación asertiva
+OL-0101,SEG,2.0,seguridad informática
+OL-0101,RED,2.0,enrutamiento
+OL-0101,GP,2.0,liderazgo
+OL-0065,PROG,1.5,poo
+OL-0065,WEB,1.5,angular
+OL-0065,ISW,1.5,Git
+OL-0065,GP,1.5,liderazgo
+OL-0025,PROG,1.5,java 17
+OL-0025,EST,1.5,excel avanzado
+OL-0025,BI,1.5,tableau
+OL-0025,NUBE,1.5,contenedores Docker
+OL-0022,BD,1.5,sql
+OL-0022,EST,1.5,r
+OL-0022,ML,1.5,ia generativa
+OL-0096,SEG,2.0,iso 27001
+OL-0096,RED,2.0,Cisco CCNA; redes de datos
+OL-0096,PROG,2.0,poo
+OL-0109,SEG,1.5,pentesting
+OL-0109,RED,1.5,enrutamiento; Cisco CCNA
+OL-0109,PROG,1.5,algoritmos
+OL-0109,COM,1.5,Comunicación asertiva
+OL-0086,SEG,2.0,pentesting; ciber seguridad
+OL-0086,RED,2.0,Networking; tcp/ip
+OL-0086,NUBE,2.0,AWS
+OL-0019,PROG,1.5,go; poo
+OL-0019,BD,1.5,postgresql; mongodb
+OL-0019,BI,1.5,visualización de datos
+OL-0019,COM,1.5,buena comunicación
+OL-0019,GP,1.5,pmp
+OL-0069,PROG,1.5,Python 3; go
+OL-0069,BD,1.5,mysql
+OL-0069,COM,1.5,escritura técnica
+OL-0119,NUBE,1.5,google cloud
+OL-0119,COM,1.5,buena comunicación
+OL-0063,PROG,2.0,programacion orientada a objetos; programación en Python
+OL-0063,BD,2.0,sql; Postgres
+OL-0063,ISW,2.0,pruebas unitarias; devops
+OL-0063,NUBE,2.0,contenedores Docker; Amazon Web Services
+OL-0013,PROG,1.5,algoritmos
+OL-0013,EST,1.5,probabilidad
+OL-0013,COM,1.5,escritura técnica
+OL-0013,ISW,1.5,pruebas unitarias
+OL-0035,PROG,2.0,algoritmos
+OL-0035,BD,2.0,PostgreSQL
+OL-0035,EST,2.0,estadistica; probabilidad
+OL-0035,ML,2.0,scikit-learn
+OL-0035,BI,2.0,visualización de datos; dashboards
+OL-0035,NUBE,2.0,Azure
+OL-0035,ISW,2.0,Scrum
+OL-0142,NUBE,2.0,google cloud
+OL-0142,RED,2.0,enrutamiento
+OL-0142,SEG,2.0,pentesting
+OL-0142,BD,2.0,mysql; nosql
+OL-0077,SEG,1.5,siem
+OL-0077,RED,1.5,networking; enrutamiento
+OL-0077,NUBE,1.5,cloud computing; terraform
+OL-0077,PROG,1.5,algoritmos
+OL-0077,BD,1.5,modelado de datos
+OL-0077,ISW,1.5,metodologías ágiles
+OL-0070,PROG,2.0,programación
+OL-0070,WEB,2.0,reactjs; css
+OL-0070,BD,2.0,mongodb; SQL Server
+OL-0070,NUBE,2.0,Microsoft Azure
+OL-0150,NUBE,2.5,Azure; nube
+OL-0150,RED,2.5,Cisco CCNA
+OL-0150,PROG,2.5,java 17; programacion orientada a objetos
+OL-0150,SEG,2.5,hacking ético
+OL-0150,COM,2.5,inglés intermedio
+OL-0053,PROG,1.5,programación
+OL-0053,WEB,1.5,typescript; angular
+OL-0053,NUBE,1.5,terraform; nube
+OL-0126,NUBE,2.0,google cloud
+OL-0126,ISW,2.0,SCRUM
+OL-0126,SEG,2.0,hacking ético
+OL-0087,SEG,2.0,pentesting
+OL-0087,RED,2.0,redes de datos
+OL-0087,NUBE,2.0,nube
+OL-0087,COM,2.0,Inglés B1
+OL-0087,GP,2.0,jira
+OL-0099,SEG,1.5,siem
+OL-0099,RED,1.5,enrutamiento
+OL-0099,COM,1.5,presentaciones; Inglés B1
+OL-0099,BD,1.5,SQL Server; mongodb
+OL-0014,PROG,2.0,c#
+OL-0014,BD,2.0,mysql; Consultas SQL
+OL-0014,EST,2.0,excel avanzado; conocimientos en estadística
+OL-0014,BI,2.0,inteligencia de negocios
+OL-0014,COM,2.0,trabajo en equipo
+OL-0014,ISW,2.0,control de versiones Git; metodologías ágiles
+OL-0144,NUBE,1.5,terraform; AWS
+OL-0144,ISW,1.5,metodologías ágiles
+OL-0144,RED,1.5,tcp/ip
+OL-0144,SEG,1.5,siem; hacking ético
+OL-0144,COM,1.5,Comunicación asertiva
+OL-0097,SEG,2.0,siem
+OL-0097,RED,2.0,networking
+OL-0097,NUBE,2.0,terraform
+OL-0136,NUBE,1.5,contenedores Docker
+OL-0136,ISW,1.5,git/GitHub
+OL-0136,SEG,1.5,pentesting
+OL-0136,COM,1.5,Comunicación asertiva
+OL-0136,GP,1.5,pmp
+OL-0106,SEG,2.0,seguridad informatica; seguridad informática
+OL-0106,RED,2.0,tcp/ip
+OL-0112,SEG,2.5,seguridad informática
+OL-0112,RED,2.5,networking
+OL-0112,NUBE,2.5,terraform
+OL-0112,PROG,2.5,go
+OL-0112,BD,2.5,mysql
+OL-0024,PROG,1.5,algoritmos; c#
+OL-0024,EST,1.5,analisis de datos
+OL-0024,ML,1.5,ia generativa
+OL-0024,BI,1.5,Power BI
+OL-0024,COM,1.5,presentaciones
+OL-0151,NUBE,2.5,Azure
+OL-0151,ISW,2.5,metodologías ágiles; arquitectura de software
+OL-0151,RED,2.5,Networking
+OL-0151,PROG,2.5,go
+OL-0151,BD,2.5,bases de datos
+OL-0151,COM,2.5,buena comunicación
+OL-0083,SEG,2.0,iso 27001
+OL-0083,NUBE,2.0,Azure
+OL-0083,COM,2.0,Comunicación asertiva
+OL-0083,BD,2.0,mongodb
+OL-0066,PROG,1.5,algoritmos
+OL-0066,WEB,1.5,angular; desarrollo web
+OL-0066,BD,1.5,nosql
+OL-0066,ISW,1.5,ci/cd
+OL-0066,NUBE,1.5,google cloud
+OL-0066,COM,1.5,presentaciones
+OL-0138,NUBE,1.5,google cloud; Amazon Web Services
+OL-0138,ISW,1.5,metodología scrum
+OL-0138,BD,1.5,postgresql
+OL-0138,COM,1.5,escritura técnica
+OL-0138,GP,1.5,pmp; planeación
+OL-0001,PROG,2.5,poo
+OL-0001,BD,2.5,mysql
+OL-0001,EST,2.5,conocimientos en estadística
+OL-0001,BI,2.5,inteligencia de negocios; Power BI
+OL-0029,PROG,1.5,Python
+OL-0029,BD,1.5,postgresql
+OL-0029,EST,1.5,pandas; estadistica
+OL-0029,ML,1.5,ia generativa; inteligencia artificial
+OL-0029,COM,1.5,Inglés B1
+OL-0143,NUBE,2.0,contenedores Docker; Azure
+OL-0143,ISW,2.0,metodologías ágiles
+OL-0143,RED,2.0,networking
+OL-0143,GP,2.0,planeación
+OL-0036,PROG,2.0,programacion orientada a objetos; go
+OL-0036,BD,2.0,postgresql; mongodb
+OL-0036,EST,2.0,pandas
+OL-0036,ML,2.0,aprendizaje automático
+OL-0036,BI,2.0,dashboards; power bi
+OL-0036,COM,2.0,buena comunicación
+OL-0036,NUBE,2.0,Docker; Amazon Web Services
+OL-0117,NUBE,2.5,google cloud
+OL-0117,ISW,2.5,control de versiones Git; devops
+OL-0117,RED,2.5,networking; Redes
+OL-0117,PROG,2.5,Pyhton; go
+OL-0117,SEG,2.5,hacking ético
+OL-0117,BD,2.5,Postgres; mysql
+OL-0117,GP,2.5,liderazgo
+OL-0129,NUBE,1.5,nube
+OL-0129,ISW,1.5,metodología scrum
+OL-0129,COM,1.5,trabajo en equipo
+OL-0011,PROG,2.0,algoritmos
+OL-0011,BD,2.0,manejo de SQL
+OL-0011,EST,2.0,Estadística
+OL-0011,ML,2.0,deep learning
+OL-0011,BI,2.0,tableau
+OL-0011,COM,2.0,Inglés B1; Comunicación asertiva
+OL-0011,NUBE,2.0,nube
+OL-0006,PROG,2.0,Java
+OL-0006,BD,2.0,modelado de datos; SQL Server
+OL-0006,ML,2.0,deep learning
+OL-0006,BI,2.0,inteligencia de negocios
+OL-0006,COM,2.0,presentaciones
+OL-0006,NUBE,2.0,nube; cloud computing
+OL-0085,SEG,2.0,pentesting
+OL-0085,RED,2.0,redes de datos
+OL-0085,COM,2.0,trabajo en equipo; presentaciones
+OL-0085,BD,2.0,mongodb
+OL-0085,ISW,2.0,metodología scrum
+OL-0003,PROG,2.0,go
+OL-0003,BD,2.0,nosql
+OL-0003,EST,2.0,analisis de datos
+OL-0003,ML,2.0,scikit-learn; inteligencia artificial
+OL-0003,BI,2.0,inteligencia de negocios
+OL-0061,PROG,1.5,java 17
+OL-0061,WEB,1.5,typescript
+OL-0061,ISW,1.5,devops; metodologías ágiles
+OL-0002,PROG,2.0,programación
+OL-0002,ML,2.0,scikit-learn; ia generativa
+OL-0002,COM,2.0,escritura técnica
+OL-0049,PROG,2.5,algoritmos; poo
+OL-0049,BD,2.5,PostgreSQL
+OL-0049,ISW,2.5,ci/cd
+OL-0049,NUBE,2.5,aws; google cloud
+OL-0049,COM,2.5,presentaciones
+OL-0034,BD,2.5,Consultas SQL
+OL-0034,EST,2.5,pandas
+OL-0034,BI,2.5,dashboards
+OL-0034,COM,2.5,buena comunicación
+OL-0004,PROG,1.5,Java SE
+OL-0004,BD,1.5,mongodb
+OL-0004,EST,1.5,r
+OL-0004,ML,1.5,Aprendizaje automático
+OL-0004,BI,1.5,inteligencia de negocios
+OL-0137,NUBE,1.5,google cloud
+OL-0137,RED,1.5,redes de datos
+OL-0137,PROG,1.5,java 17
+OL-0137,SEG,1.5,hacking ético
+OL-0137,BD,1.5,mysql
+OL-0137,COM,1.5,escritura técnica; Inglés B1
+OL-0120,NUBE,2.5,contenedores Docker
+OL-0120,PROG,2.5,programación en Python
+OL-0120,BD,2.5,modelado de datos
+OL-0047,PROG,1.5,c#
+OL-0047,WEB,1.5,typescript
+OL-0047,ISW,1.5,pruebas unitarias
+OL-0084,SEG,1.5,iso 27001; siem
+OL-0084,RED,1.5,Networking
+OL-0084,COM,1.5,Comunicación asertiva; trabajo en equipo
+OL-0084,GP,1.5,pmp; jira
+OL-0098,SEG,1.5,iso 27001
+OL-0098,RED,1.5,Networking
+OL-0098,COM,1.5,escritura técnica
+OL-0098,GP,1.5,pmp; jira
+OL-0018,PROG,2.0,Python
+OL-0018,BD,2.0,modelado de datos; mysql
+OL-0018,EST,2.0,pandas
+OL-0018,BI,2.0,inteligencia de negocios
+OL-0018,COM,2.0,trabajo en equipo
+OL-0018,NUBE,2.0,contenedores Docker
+OL-0052,PROG,2.0,algoritmos; c#
+OL-0052,WEB,2.0,React
+OL-0052,BD,2.0,mongodb
+OL-0052,ISW,2.0,SCRUM
+OL-0052,NUBE,2.0,Azure
+OL-0052,COM,2.0,buena comunicación; trabajo en equipo
+OL-0050,PROG,2.5,c#; python
+OL-0050,WEB,2.5,node.js
+OL-0050,BD,2.5,postgresql
+OL-0050,ISW,2.5,Scrum
+OL-0020,PROG,1.5,poo; go
+OL-0020,BD,1.5,mongodb; PostgreSQL
+OL-0020,EST,1.5,probabilidad
+OL-0020,ML,1.5,scikit-learn
+OL-0020,BI,1.5,MS Power BI
+OL-0020,COM,1.5,escritura técnica; presentaciones
+OL-0020,GP,1.5,Gestión de proyectos
+OL-0059,PROG,2.0,algoritmos; c#
+OL-0059,WEB,2.0,React.js
+OL-0059,BD,2.0,sql
+OL-0059,ISW,2.0,metodologías ágiles
+OL-0012,PROG,2.0,go
+OL-0012,BD,2.0,SQL
+OL-0012,EST,2.0,excel avanzado
+OL-0012,ML,2.0,aprendizaje automático
+OL-0012,BI,2.0,dashboards
+OL-0093,SEG,2.0,Ciberseguridad
+OL-0093,RED,2.0,enrutamiento; redes de datos
+OL-0093,NUBE,2.0,cloud computing
+OL-0093,PROG,2.0,c#
+OL-0093,COM,2.0,escritura técnica; presentaciones
+OL-0093,BD,2.0,manejo de SQL; nosql
+OL-0082,SEG,2.0,siem
+OL-0082,RED,2.0,CCNA
+OL-0082,ISW,2.0,metodologías ágiles
+OL-0058,PROG,1.5,poo
+OL-0058,WEB,1.5,node.js
+OL-0058,BD,1.5,mongodb
+OL-0058,ISW,1.5,arquitectura de software
+OL-0058,NUBE,1.5,Azure
+OL-0058,COM,1.5,buena comunicación
+OL-0048,WEB,2.0,javascript
+OL-0048,COM,2.0,Comunicación asertiva
+OL-0038,BD,2.0,mysql
+OL-0038,EST,2.0,r
+OL-0038,BI,2.0,PowerBI
+OL-0076,PROG,1.5,python
+OL-0076,ISW,1.5,ci/cd; git/GitHub
+OL-0145,NUBE,1.5,Docker
+OL-0145,ISW,1.5,devops
+OL-0133,PROG,2.0,algoritmos
+OL-0133,BD,2.0,bases de datos; modelado de datos
+OL-0094,SEG,2.0,seguridad informática
+OL-0094,RED,2.0,CCNA; tcp/ip
+OL-0094,PROG,2.0,programacion orientada a objetos; programación
+OL-0054,WEB,2.0,typescript
+OL-0054,BD,2.0,nosql
+OL-0054,NUBE,2.0,terraform
+OL-0103,SEG,1.5,iso 27001
+OL-0103,RED,1.5,tcp/ip
+OL-0103,PROG,1.5,programación
+OL-0090,SEG,2.5,iso 27001
+OL-0090,RED,2.5,enrutamiento
+OL-0090,PROG,2.5,c#
+OL-0090,COM,2.5,trabajo en equipo; Comunicación asertiva
+OL-0090,BD,2.5,manejo de SQL
+OL-0116,NUBE,2.5,nube; AWS
+OL-0116,ISW,2.5,metodologías ágiles
+OL-0116,PROG,2.5,Java; c#
+OL-0116,COM,2.5,trabajo en equipo
+OL-0111,SEG,2.0,pentesting; hacking ético
+OL-0111,RED,2.0,Redes
+OL-0111,NUBE,2.0,Kubernetes; terraform
+OL-0111,PROG,2.0,algoritmos; poo
+OL-0111,COM,2.0,Comunicación asertiva; trabajo en equipo
+OL-0088,SEG,1.5,iso 27001; siem
+OL-0088,RED,1.5,Networking; networking
+OL-0088,PROG,1.5,c#
+OL-0088,COM,1.5,presentaciones
+OL-0028,PROG,2.0,algoritmos
+OL-0028,BD,2.0,mongodb; postgresql
+OL-0028,EST,2.0,excel avanzado; r
+OL-0028,BI,2.0,visualización de datos
+OL-0095,SEG,1.5,seguridad informática; siem
+OL-0095,RED,1.5,redes de datos
+OL-0095,PROG,1.5,programación
+OL-0095,COM,1.5,buena comunicación
+OL-0095,BD,1.5,Consultas SQL
+OL-0008,PROG,2.5,python
+OL-0008,BD,2.5,modelado de datos
+OL-0008,EST,2.5,r
+OL-0008,ML,2.5,scikit-learn; inteligencia artificial
+OL-0008,BI,2.5,dashboards
+OL-0008,COM,2.5,Comunicación asertiva
+OL-0015,PROG,2.0,Pyhton
+OL-0015,BD,2.0,mongodb
+OL-0015,EST,2.0,estadistica
+OL-0015,ML,2.0,Machine Learning
+OL-0015,BI,2.0,inteligencia de negocios; MS Power BI
+OL-0057,PROG,2.5,PYTHON (deseable)
+OL-0057,WEB,2.5,html
+OL-0057,BD,2.5,nosql
+OL-0057,ISW,2.5,ci/cd
+OL-0057,NUBE,2.5,nube
+OL-0057,COM,2.5,escritura técnica
+OL-0057,SEG,2.5,siem
+OL-0057,GP,2.5,pmp; liderazgo
+OL-0130,NUBE,2.0,cloud computing
+OL-0130,ISW,2.0,arquitectura de software
+OL-0130,PROG,2.0,go
+OL-0130,BD,2.0,mongodb
+OL-0073,PROG,2.0,programación en Python
+OL-0073,ISW,2.0,devops
+OL-0073,NUBE,2.0,docker
+OL-0073,COM,2.0,Comunicación asertiva; Inglés B1
+OL-0100,SEG,1.5,iso 27001
+OL-0100,NUBE,1.5,terraform; google cloud
+OL-0100,PROG,1.5,poo
+OL-0100,GP,1.5,planeación
+OL-0110,SEG,1.5,pentesting
+OL-0110,RED,1.5,Cisco CCNA
+OL-0110,NUBE,1.5,terraform; google cloud
+OL-0110,GP,1.5,jira
+OL-0110,BD,1.5,mongodb
+OL-0092,SEG,1.5,ciber seguridad
+OL-0092,RED,1.5,CCNA
+OL-0092,NUBE,1.5,Kubernetes
+OL-0135,NUBE,2.0,terraform; Microsoft Azure
+OL-0135,ISW,2.0,pruebas unitarias
+OL-0135,PROG,2.0,go
+OL-0135,SEG,2.0,seguridad informatica
+OL-0135,COM,2.0,Comunicación asertiva
+OL-0134,NUBE,1.5,Microsoft Azure; google cloud
+OL-0134,ISW,1.5,git/GitHub
+OL-0134,RED,1.5,networking
+OL-0134,PROG,1.5,poo
+OL-0134,SEG,1.5,Ciberseguridad; pentesting
+OL-0134,BD,1.5,mysql
+OL-0071,PROG,1.5,c#; programacion orientada a objetos
+OL-0071,WEB,1.5,JavaScript
+OL-0071,BD,1.5,bases de datos; mysql
+OL-0071,ISW,1.5,Git

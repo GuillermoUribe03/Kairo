@@ -1,0 +1,342 @@
+{
+ "aviso": "DATOS SIMULADOS con fines de demostración (Kairo). No representan personas ni registros reales.",
+ "fecha_corte": "2026-12-13",
+ "eventos": [
+  {
+   "id": "EV-01",
+   "tipo": "charla",
+   "tema": "Cómo se trabaja con datos en una fintech",
+   "experto": "Experto 01 (sector fintech)",
+   "fecha": "2027-01-11",
+   "cupos": 50,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "competencias": [
+    "análisis de datos",
+    "machine learning"
+   ]
+  },
+  {
+   "id": "EV-02",
+   "tipo": "charla",
+   "tema": "Un día como desarrollador backend",
+   "experto": "Experto 02 (sector retail)",
+   "fecha": "02/10/2026",
+   "cupos": 30,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "competencias": [
+    "programación",
+    "ingeniería de software y ágil"
+   ]
+  },
+  {
+   "id": "EV-03",
+   "tipo": "charla",
+   "tema": "Ciberseguridad en el sector salud",
+   "experto": "Experto 03 (sector gobierno)",
+   "fecha": "2027-01-21",
+   "cupos": 30,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "presencial",
+   "horario_fijo": true,
+   "competencias": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "EV-04",
+   "tipo": "charla",
+   "tema": "De soporte técnico a ingeniero cloud",
+   "experto": "Experto 04 (sector educación)",
+   "fecha": "2026-08-08",
+   "cupos": 40,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "competencias": [
+    "nube",
+    "redes"
+   ]
+  },
+  {
+   "id": "EV-05",
+   "tipo": "charla",
+   "tema": "IA generativa en la industria: mitos y realidades",
+   "experto": "Experto 05 (sector educación)",
+   "fecha": "2026-12-08",
+   "cupos": 100,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "hibrida",
+   "horario_fijo": true,
+   "competencias": [
+    "machine learning"
+   ]
+  },
+  {
+   "id": "EV-06",
+   "tipo": "charla",
+   "tema": "Diseño de tableros que la gerencia sí lee",
+   "experto": "Experto 06 (sector logística)",
+   "fecha": "16/11/2026",
+   "cupos": 100,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "competencias": [
+    "visualización y bi",
+    "comunicación"
+   ]
+  },
+  {
+   "id": "EV-07",
+   "tipo": "charla",
+   "tema": "Front-end moderno: lo que piden las empresas",
+   "experto": "Experto 07 (sector retail)",
+   "fecha": "2026-10-11",
+   "cupos": 80,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "competencias": [
+    "desarrollo web"
+   ]
+  },
+  {
+   "id": "EV-08",
+   "tipo": "charla",
+   "tema": "Cómo es un equipo ágil por dentro",
+   "experto": "Experto 08 (sector retail)",
+   "fecha": "27-10-2026",
+   "cupos": 40,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "presencial",
+   "horario_fijo": true,
+   "competencias": [
+    "ingeniería de software y ágil",
+    "gestión de proyectos"
+   ]
+  },
+  {
+   "id": "EV-09",
+   "tipo": "charla",
+   "tema": "Redes que no se caen: experiencias de un operador",
+   "experto": "Experto 09 (sector salud)",
+   "fecha": "12-02-2027",
+   "cupos": 30,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "competencias": [
+    "redes"
+   ]
+  },
+  {
+   "id": "EV-10",
+   "tipo": "charla",
+   "tema": "Hoja de vida y LinkedIn para perfiles TI",
+   "experto": "Experto 10 (sector telecomunicaciones)",
+   "fecha": "2026-11-06",
+   "cupos": 50,
+   "inscritos": 0,
+   "horas_totales": 2,
+   "semanas": 1,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "competencias": [
+    "comunicación"
+   ]
+  },
+  {
+   "id": "EV-11",
+   "tipo": "mentoria",
+   "tema": "Mentoría: primeros pasos en ciencia de datos",
+   "experto": "Experto 11 (sector fintech)",
+   "fecha": "02-01-2027",
+   "cupos": 20,
+   "inscritos": 0,
+   "horas_totales": 6,
+   "semanas": 3,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "competencias": [
+    "estadística y análisis",
+    "programación"
+   ]
+  },
+  {
+   "id": "EV-12",
+   "tipo": "mentoria",
+   "tema": "Mentoría: preparar una entrevista técnica",
+   "experto": "Experto 12 (sector gobierno)",
+   "fecha": "2026-12-16",
+   "cupos": 8,
+   "inscritos": 0,
+   "horas_totales": 4,
+   "semanas": 2,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "competencias": [
+    "programación",
+    "comunicación"
+   ]
+  },
+  {
+   "id": "EV-13",
+   "tipo": "mentoria",
+   "tema": "Mentoría: ruta hacia ciberseguridad",
+   "experto": "Experto 13 (sector telecomunicaciones)",
+   "fecha": "20-12-2026",
+   "cupos": 10,
+   "inscritos": 0,
+   "horas_totales": 6,
+   "semanas": 3,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "competencias": [
+    "seguridad",
+    "redes"
+   ]
+  },
+  {
+   "id": "EV-14",
+   "tipo": "mentoria",
+   "tema": "Mentoría: certificarse en nube",
+   "experto": "Experto 14 (sector fintech)",
+   "fecha": "2027-01-28",
+   "cupos": 10,
+   "inscritos": 0,
+   "horas_totales": 6,
+   "semanas": 3,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "competencias": [
+    "nube"
+   ]
+  },
+  {
+   "id": "EV-15",
+   "tipo": "reto",
+   "tema": "Reto: tablero de deserción estudiantil",
+   "experto": "Experto 15 (sector salud)",
+   "fecha": "14-02-2027",
+   "cupos": 10,
+   "inscritos": 0,
+   "horas_totales": 40,
+   "semanas": 4,
+   "modalidad": "hibrida",
+   "horario_fijo": false,
+   "competencias": [
+    "visualización y bi",
+    "estadística y análisis",
+    "bases de datos"
+   ]
+  },
+  {
+   "id": "EV-16",
+   "tipo": "reto",
+   "tema": "Reto: API para reservas de laboratorios",
+   "experto": "Experto 16 (sector gobierno)",
+   "fecha": "2027-03-10",
+   "cupos": 15,
+   "inscritos": 0,
+   "horas_totales": 48,
+   "semanas": 6,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "competencias": [
+    "programación",
+    "desarrollo web",
+    "bases de datos"
+   ]
+  },
+  {
+   "id": "EV-17",
+   "tipo": "reto",
+   "tema": "Reto: análisis de vulnerabilidades de una app",
+   "experto": "Experto 17 (sector retail)",
+   "fecha": "25-11-2026",
+   "cupos": 15,
+   "inscritos": 0,
+   "horas_totales": 32,
+   "semanas": 4,
+   "modalidad": "presencial",
+   "horario_fijo": true,
+   "competencias": [
+    "seguridad",
+    "redes"
+   ]
+  },
+  {
+   "id": "EV-18",
+   "tipo": "reto",
+   "tema": "Reto: migrar un servicio a contenedores",
+   "experto": "Experto 18 (sector manufactura)",
+   "fecha": "30/10/2026",
+   "cupos": 8,
+   "inscritos": 0,
+   "horas_totales": 40,
+   "semanas": 5,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "competencias": [
+    "nube",
+    "ingeniería de software y ágil"
+   ]
+  },
+  {
+   "id": "EV-19",
+   "tipo": "reto",
+   "tema": "Reto: modelo de predicción de demanda",
+   "experto": "Experto 19 (sector educación)",
+   "fecha": "03/01/2027",
+   "cupos": 10,
+   "inscritos": 0,
+   "horas_totales": 48,
+   "semanas": 6,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "competencias": [
+    "machine learning",
+    "estadística y análisis"
+   ]
+  },
+  {
+   "id": "EV-20",
+   "tipo": "reto",
+   "tema": "Reto: tablero de proyectos de extensión",
+   "experto": "Experto 20 (sector manufactura)",
+   "fecha": "2026/11/27",
+   "cupos": 10,
+   "inscritos": 0,
+   "horas_totales": 24,
+   "semanas": 3,
+   "modalidad": "hibrida",
+   "horario_fijo": false,
+   "competencias": [
+    "gestión de proyectos",
+    "visualización y bi"
+   ]
+  }
+ ]
+}

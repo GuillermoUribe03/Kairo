@@ -1,0 +1,527 @@
+{
+ "aviso": "DATOS SIMULADOS con fines de demostración (Kairo). No representan personas ni registros reales.",
+ "fuente": "Catálogo consolidado de academias y aliados",
+ "items": [
+  {
+   "codigo": "OF-01",
+   "titulo": "Google Data Analytics Professional Certificate",
+   "proveedor": "Google (Coursera)",
+   "tipo_oferta": "certificacion",
+   "duracion": "6 meses",
+   "dedicacion_semanal_horas": 10,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Análisis de datos",
+    "SQL",
+    "visualización de datos"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-02",
+   "titulo": "AWS Certified Cloud Practitioner (preparación)",
+   "proveedor": "AWS Academy",
+   "tipo_oferta": "certificacion",
+   "duracion": "40 horas",
+   "dedicacion_semanal_horas": 5,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "nube"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-03",
+   "titulo": "Microsoft Azure Fundamentals AZ-900",
+   "proveedor": "Microsoft Learn",
+   "tipo_oferta": "certificacion",
+   "duracion": "4 semanas",
+   "dedicacion_semanal_horas": 4,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Nube"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-04",
+   "titulo": "Microsoft Power BI Data Analyst PL-300",
+   "proveedor": "Microsoft Learn",
+   "tipo_oferta": "certificacion",
+   "duracion": "2 meses",
+   "dedicacion_semanal_horas": 6,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Visualización y BI",
+    "bases de datos"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-05",
+   "titulo": "Cisco CCNA: Introducción a redes",
+   "proveedor": "Cisco Networking Academy",
+   "tipo_oferta": "certificacion",
+   "duracion": "70 horas",
+   "dedicacion_semanal_horas": 6,
+   "modalidad": "hibrida",
+   "horario_fijo": true,
+   "costo_cop": 0,
+   "competencias": [
+    "redes"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-06",
+   "titulo": "Cisco CyberOps Associate",
+   "proveedor": "Cisco Networking Academy",
+   "tipo_oferta": "certificacion",
+   "duracion": "3 meses",
+   "dedicacion_semanal_horas": 6,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Seguridad",
+    "redes"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-07",
+   "titulo": "Google Cybersecurity Professional Certificate",
+   "proveedor": "Google (Coursera)",
+   "tipo_oferta": "certificacion",
+   "duracion": "6 meses",
+   "dedicacion_semanal_horas": 7,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "seguridad",
+    "Redes"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-08",
+   "titulo": "Microsoft Azure AI Fundamentals AI-900",
+   "proveedor": "Microsoft Learn",
+   "tipo_oferta": "certificacion",
+   "duracion": "20 horas",
+   "dedicacion_semanal_horas": 4,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "machine learning",
+    "nube"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-09",
+   "titulo": "Scrum Foundation Professional Certificate (SFPC)",
+   "proveedor": "CertiProf",
+   "tipo_oferta": "certificacion",
+   "duracion": "16 horas",
+   "dedicacion_semanal_horas": null,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Ingeniería de software y ágil",
+    "gestión de proyectos"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-10",
+   "titulo": "IBM Data Science Professional Certificate",
+   "proveedor": "IBM (Coursera)",
+   "tipo_oferta": "certificacion",
+   "duracion": "5 meses",
+   "dedicacion_semanal_horas": 8,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "machine learning",
+    "Programación",
+    "estadística"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-11",
+   "titulo": "AWS Certified Solutions Architect Associate (preparación)",
+   "proveedor": "AWS Academy",
+   "tipo_oferta": "certificacion",
+   "duracion": "3 meses",
+   "dedicacion_semanal_horas": 8,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "nube",
+    "redes",
+    "seguridad"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-12",
+   "titulo": "Meta Front-End Developer Professional Certificate",
+   "proveedor": "Meta (Coursera)",
+   "tipo_oferta": "certificacion",
+   "duracion": "7 meses",
+   "dedicacion_semanal_horas": 7,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "desarrollo web",
+    "programación"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-13",
+   "titulo": "Curso de Python para análisis de datos",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "32 horas",
+   "dedicacion_semanal_horas": 4,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 150000,
+   "competencias": [
+    "programación",
+    "Estadística y análisis"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-14",
+   "titulo": "Curso de SQL práctico",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "4 semanas",
+   "dedicacion_semanal_horas": 5,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 120000,
+   "competencias": [
+    "bases de datos"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-15",
+   "titulo": "Curso de Git y GitHub",
+   "proveedor": "Santander Open Academy (nombre ilustrativo)",
+   "tipo_oferta": "curso",
+   "duracion": "12 horas",
+   "dedicacion_semanal_horas": null,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Ingeniería de software y ágil"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-16",
+   "titulo": "Curso de React desde cero",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "6 semanas",
+   "dedicacion_semanal_horas": 5,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 180000,
+   "competencias": [
+    "desarrollo web"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-17",
+   "titulo": "Curso de Docker y contenedores",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "20 horas",
+   "dedicacion_semanal_horas": 5,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 160000,
+   "competencias": [
+    "Nube",
+    "ingeniería de software y ágil"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-18",
+   "titulo": "Curso de Linux para administradores",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "1 mes",
+   "dedicacion_semanal_horas": 6,
+   "modalidad": "presencial",
+   "horario_fijo": true,
+   "costo_cop": 200000,
+   "competencias": [
+    "redes",
+    "nube"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-19",
+   "titulo": "Curso de hacking ético introductorio",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "30 horas",
+   "dedicacion_semanal_horas": 5,
+   "modalidad": "hibrida",
+   "horario_fijo": true,
+   "costo_cop": 250000,
+   "competencias": [
+    "seguridad"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-20",
+   "titulo": "Curso de estadística aplicada con R",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "5 semanas",
+   "dedicacion_semanal_horas": 4,
+   "modalidad": "presencial",
+   "horario_fijo": true,
+   "costo_cop": 150000,
+   "competencias": [
+    "estadística"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-21",
+   "titulo": "Curso de comunicación efectiva en equipos técnicos",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "10 horas",
+   "dedicacion_semanal_horas": null,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "comunicación"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-22",
+   "titulo": "Curso de inglés técnico para TI",
+   "proveedor": "Santander Open Academy (nombre ilustrativo)",
+   "tipo_oferta": "curso",
+   "duracion": "2 meses",
+   "dedicacion_semanal_horas": 3,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Comunicación"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-23",
+   "titulo": "Curso de introducción a la ciencia de datos",
+   "proveedor": "Santander Open Academy (nombre ilustrativo)",
+   "tipo_oferta": "curso",
+   "duracion": "15 horas",
+   "dedicacion_semanal_horas": null,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 0,
+   "competencias": [
+    "Estadística y análisis",
+    "machine learning"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-24",
+   "titulo": "Curso de JavaScript moderno",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "24 horas",
+   "dedicacion_semanal_horas": 4,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 140000,
+   "competencias": [
+    "desarrollo web",
+    "programación"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-25",
+   "titulo": "Curso de Terraform e infraestructura como código",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "3 semanas",
+   "dedicacion_semanal_horas": 6,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 220000,
+   "competencias": [
+    "nube",
+    "Ingeniería de software y ágil"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-26",
+   "titulo": "Curso de Power BI básico",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "16 horas",
+   "dedicacion_semanal_horas": 4,
+   "modalidad": "hibrida",
+   "horario_fijo": true,
+   "costo_cop": 100000,
+   "competencias": [
+    "visualización y bi"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-27",
+   "titulo": "Curso de gestión ágil de proyectos con Jira",
+   "proveedor": "Academia aliada (simulada)",
+   "tipo_oferta": "curso",
+   "duracion": "12 horas",
+   "dedicacion_semanal_horas": null,
+   "modalidad": "virtual",
+   "horario_fijo": false,
+   "costo_cop": 90000,
+   "competencias": [
+    "gestión de proyectos"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-28",
+   "titulo": "Diplomado en analítica de datos",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "diplomado",
+   "duracion": "120 horas",
+   "dedicacion_semanal_horas": 8,
+   "modalidad": "hibrida",
+   "horario_fijo": true,
+   "costo_cop": 1800000,
+   "competencias": [
+    "estadística y análisis",
+    "Bases de datos",
+    "visualización y BI"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-29",
+   "titulo": "Diplomado en ciberseguridad",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "diplomado",
+   "duracion": "4 meses",
+   "dedicacion_semanal_horas": 8,
+   "modalidad": "presencial",
+   "horario_fijo": true,
+   "costo_cop": 2200000,
+   "competencias": [
+    "seguridad",
+    "redes"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-30",
+   "titulo": "Diplomado en desarrollo full stack",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "diplomado",
+   "duracion": "160 horas",
+   "dedicacion_semanal_horas": 10,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "costo_cop": 2000000,
+   "competencias": [
+    "desarrollo web",
+    "programación",
+    "bases de datos"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-31",
+   "titulo": "Diplomado en DevOps y nube",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "diplomado",
+   "duracion": "3 meses",
+   "dedicacion_semanal_horas": 8,
+   "modalidad": "virtual",
+   "horario_fijo": true,
+   "costo_cop": 2100000,
+   "competencias": [
+    "nube",
+    "ingeniería de software y ágil"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-32",
+   "titulo": "Diplomado en inteligencia artificial aplicada",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "diplomado",
+   "duracion": "5 meses",
+   "dedicacion_semanal_horas": 8,
+   "modalidad": "hibrida",
+   "horario_fijo": true,
+   "costo_cop": 2400000,
+   "competencias": [
+    "machine learning",
+    "programación"
+   ],
+   "duracion_aproximada": true
+  },
+  {
+   "codigo": "OF-33",
+   "titulo": "Diplomado en gerencia de proyectos de TI",
+   "proveedor": "Unidad de Extensión (simulada)",
+   "tipo_oferta": "diplomado",
+   "duracion": "100 horas",
+   "dedicacion_semanal_horas": 6,
+   "modalidad": "presencial",
+   "horario_fijo": true,
+   "costo_cop": 1600000,
+   "competencias": [
+    "gestión de proyectos",
+    "comunicación"
+   ],
+   "duracion_aproximada": true
+  }
+ ]
+}

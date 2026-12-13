@@ -1,0 +1,19 @@
+[project]
+name = "kairo"
+version = "0.1.0"
+description = "Kairo: el momento justo para tu futuro profesional"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["backend", "mock-apis"]
+testpaths = ["backend/tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 160
+target-version = "py311"
+extend-exclude = ["frontend", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "B008", "SIM108"]

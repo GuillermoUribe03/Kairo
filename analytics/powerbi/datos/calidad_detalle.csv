@@ -1,0 +1,20 @@
+﻿fuente,regla,campo,accion,registros,ejemplo
+api-academica,código de asignatura con formato mixto,codigo_asignatura,corregido,1375,IS 102 → IS-102
+api-academica,registro duplicado,historial,descartado,91,EST-0001 IS-204
+api-academica,"nota fuera de rango [0, 5]",nota,descartado,36,5.8
+api-encuestas,texto libre normalizado a perfil,interes_profesional,corregido,134,quiero ser desarrollador → SOFT
+api-encuestas,modalidad sin normalizar,modalidad_preferida,corregido,118,'Virtual' → virtual
+api-encuestas,interés sin perfil reconocible (texto libre),interes_profesional,imputado,35,no sé
+api-encuestas,campo vacío: modalidad,modalidad_preferida,imputado,14,''
+api-encuestas,campo vacío: horas disponibles,horas_semana_disponibles,imputado,12,''
+api-encuestas,campo vacío: trabaja,trabaja,imputado,9,''
+api-encuestas,estudiante sin encuesta (valores por defecto),respuesta,imputado,9,EST-0007
+api-encuestas,"horas fuera de rango [0, 60]",horas_semana_disponibles,imputado,2,80
+api-eventos,fecha en formato distinto a ISO 8601,fecha,corregido,11,02/10/2026 → 2026-10-02
+api-eventos,nombre de competencia sin normalizar,competencias,corregido,1,análisis de datos → EST
+api-mercado-laboral,habilidad normalizada (contenido),habilidades,corregido,66,buena comunicación → COM
+api-mercado-laboral,habilidad sin equivalente en la taxonomía,habilidades,no_mapeado,29,K8s
+api-mercado-laboral,habilidad normalizada (difusa),habilidades,corregido,9,PowerBI → BI
+api-oferta-formativa,duración en unidades distintas (semanas/meses),duracion,corregido,17,6 meses → 260 h
+api-oferta-formativa,nombre de competencia sin normalizar,competencias,corregido,5,Análisis de datos → EST
+api-oferta-formativa,campo vacío: dedicación semanal,dedicacion_semanal_horas,imputado,5,OF-09

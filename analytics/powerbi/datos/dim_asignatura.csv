@@ -1,0 +1,45 @@
+﻿codigo,nombre,semestre,creditos
+IS-101,Fundamentos de programación,1,4
+IS-102,Cálculo diferencial,1,4
+IS-103,Introducción a la ingeniería de sistemas,1,2
+IS-104,Lectoescritura académica,1,2
+IS-105,Matemáticas discretas,1,3
+IS-201,Programación orientada a objetos,2,4
+IS-202,Cálculo integral,2,4
+IS-203,Álgebra lineal,2,3
+IS-204,Arquitectura de computadores,2,3
+IS-205,Ética y humanismo,2,2
+IS-301,Estructuras de datos,3,4
+IS-302,Bases de datos I,3,4
+IS-303,Probabilidad y estadística,3,3
+IS-304,Física mecánica,3,3
+IS-305,Comunicación oral y escrita,3,2
+IS-401,Bases de datos II,4,4
+IS-402,Desarrollo web I,4,4
+IS-403,Sistemas operativos,4,3
+IS-404,Estadística inferencial,4,3
+IS-405,Ingeniería de requisitos,4,3
+IS-501,Ingeniería de software I,5,4
+IS-502,Redes de computadores I,5,4
+IS-503,Desarrollo web II,5,4
+IS-504,Investigación de operaciones,5,3
+IS-505,Electiva complementaria I,5,2
+IS-601,Ingeniería de software II,6,4
+IS-602,Redes de computadores II,6,4
+IS-603,Inteligencia artificial,6,4
+IS-604,Gestión de proyectos,6,3
+IS-605,Electiva complementaria II,6,2
+IS-701,Seguridad informática,7,4
+IS-702,Bodegas de datos,7,4
+IS-703,Computación en la nube,7,3
+IS-704,Metodologías ágiles,7,3
+IS-705,Emprendimiento,7,2
+IS-801,Arquitectura de software,8,4
+IS-802,Auditoría de sistemas,8,3
+IS-803,Electiva profesional I,8,3
+IS-804,Proyecto de grado I,8,3
+IS-901,Gerencia de TI,9,3
+IS-902,Proyecto de grado II,9,4
+IS-903,Electiva profesional II,9,3
+IS-1001,Práctica profesional,10,8
+IS-1002,Seminario de grado,10,2

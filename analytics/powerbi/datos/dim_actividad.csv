@@ -1,0 +1,54 @@
+﻿id_actividad,nombre,proveedor,tipo,origen,horas_totales,semanas,horas_semana,modalidad,horario_fijo,costo_cop,fecha,cupos,fuente
+OF-01,Google Data Analytics Professional Certificate,Google (Coursera),certificacion,oferta,260.0,26.0,10.0,virtual,0,0,,,api-oferta-formativa
+OF-02,AWS Certified Cloud Practitioner (preparación),AWS Academy,certificacion,oferta,40.0,8.0,5.0,virtual,0,0,,,api-oferta-formativa
+OF-03,Microsoft Azure Fundamentals AZ-900,Microsoft Learn,certificacion,oferta,16.0,4.0,4.0,virtual,0,0,,,api-oferta-formativa
+OF-04,Microsoft Power BI Data Analyst PL-300,Microsoft Learn,certificacion,oferta,52.0,8.7,6.0,virtual,0,0,,,api-oferta-formativa
+OF-05,Cisco CCNA: Introducción a redes,Cisco Networking Academy,certificacion,oferta,70.0,11.7,6.0,hibrida,1,0,,,api-oferta-formativa
+OF-06,Cisco CyberOps Associate,Cisco Networking Academy,certificacion,oferta,78.0,13.0,6.0,virtual,0,0,,,api-oferta-formativa
+OF-07,Google Cybersecurity Professional Certificate,Google (Coursera),certificacion,oferta,182.0,26.0,7.0,virtual,0,0,,,api-oferta-formativa
+OF-08,Microsoft Azure AI Fundamentals AI-900,Microsoft Learn,certificacion,oferta,20.0,5.0,4.0,virtual,0,0,,,api-oferta-formativa
+OF-09,Scrum Foundation Professional Certificate (SFPC),CertiProf,certificacion,oferta,16.0,3.2,5.0,virtual,0,0,,,api-oferta-formativa
+OF-10,IBM Data Science Professional Certificate,IBM (Coursera),certificacion,oferta,173.0,21.6,8.0,virtual,0,0,,,api-oferta-formativa
+OF-11,AWS Certified Solutions Architect Associate (preparación),AWS Academy,certificacion,oferta,104.0,13.0,8.0,virtual,0,0,,,api-oferta-formativa
+OF-12,Meta Front-End Developer Professional Certificate,Meta (Coursera),certificacion,oferta,212.0,30.3,7.0,virtual,0,0,,,api-oferta-formativa
+OF-13,Curso de Python para análisis de datos,Academia aliada (simulada),curso,oferta,32.0,8.0,4.0,virtual,0,150000,,,api-oferta-formativa
+OF-14,Curso de SQL práctico,Academia aliada (simulada),curso,oferta,20.0,4.0,5.0,virtual,0,120000,,,api-oferta-formativa
+OF-15,Curso de Git y GitHub,Santander Open Academy (nombre ilustrativo),curso,oferta,12.0,3.0,4.0,virtual,0,0,,,api-oferta-formativa
+OF-16,Curso de React desde cero,Academia aliada (simulada),curso,oferta,30.0,6.0,5.0,virtual,0,180000,,,api-oferta-formativa
+OF-17,Curso de Docker y contenedores,Academia aliada (simulada),curso,oferta,20.0,4.0,5.0,virtual,0,160000,,,api-oferta-formativa
+OF-18,Curso de Linux para administradores,Unidad de Extensión (simulada),curso,oferta,26.0,4.3,6.0,presencial,1,200000,,,api-oferta-formativa
+OF-19,Curso de hacking ético introductorio,Academia aliada (simulada),curso,oferta,30.0,6.0,5.0,hibrida,1,250000,,,api-oferta-formativa
+OF-20,Curso de estadística aplicada con R,Unidad de Extensión (simulada),curso,oferta,20.0,5.0,4.0,presencial,1,150000,,,api-oferta-formativa
+OF-21,Curso de comunicación efectiva en equipos técnicos,Unidad de Extensión (simulada),curso,oferta,10.0,2.5,4.0,virtual,0,0,,,api-oferta-formativa
+OF-22,Curso de inglés técnico para TI,Santander Open Academy (nombre ilustrativo),curso,oferta,26.0,8.7,3.0,virtual,0,0,,,api-oferta-formativa
+OF-23,Curso de introducción a la ciencia de datos,Santander Open Academy (nombre ilustrativo),curso,oferta,15.0,3.8,3.9,virtual,0,0,,,api-oferta-formativa
+OF-24,Curso de JavaScript moderno,Academia aliada (simulada),curso,oferta,24.0,6.0,4.0,virtual,0,140000,,,api-oferta-formativa
+OF-25,Curso de Terraform e infraestructura como código,Academia aliada (simulada),curso,oferta,18.0,3.0,6.0,virtual,0,220000,,,api-oferta-formativa
+OF-26,Curso de Power BI básico,Unidad de Extensión (simulada),curso,oferta,16.0,4.0,4.0,hibrida,1,100000,,,api-oferta-formativa
+OF-27,Curso de gestión ágil de proyectos con Jira,Academia aliada (simulada),curso,oferta,12.0,3.0,4.0,virtual,0,90000,,,api-oferta-formativa
+OF-28,Diplomado en analítica de datos,Unidad de Extensión (simulada),diplomado,oferta,120.0,15.0,8.0,hibrida,1,1800000,,,api-oferta-formativa
+OF-29,Diplomado en ciberseguridad,Unidad de Extensión (simulada),diplomado,oferta,138.0,17.3,8.0,presencial,1,2200000,,,api-oferta-formativa
+OF-30,Diplomado en desarrollo full stack,Unidad de Extensión (simulada),diplomado,oferta,160.0,16.0,10.0,virtual,1,2000000,,,api-oferta-formativa
+OF-31,Diplomado en DevOps y nube,Unidad de Extensión (simulada),diplomado,oferta,104.0,13.0,8.0,virtual,1,2100000,,,api-oferta-formativa
+OF-32,Diplomado en inteligencia artificial aplicada,Unidad de Extensión (simulada),diplomado,oferta,173.0,21.6,8.0,hibrida,1,2400000,,,api-oferta-formativa
+OF-33,Diplomado en gerencia de proyectos de TI,Unidad de Extensión (simulada),diplomado,oferta,100.0,16.7,6.0,presencial,1,1600000,,,api-oferta-formativa
+EV-01,Cómo se trabaja con datos en una fintech,Experto 01 (sector fintech),charla,evento,2.0,1.0,2.0,virtual,1,0,2027-01-11,50.0,api-eventos
+EV-02,Un día como desarrollador backend,Experto 02 (sector retail),charla,evento,2.0,1.0,2.0,virtual,1,0,2026-10-02,30.0,api-eventos
+EV-03,Ciberseguridad en el sector salud,Experto 03 (sector gobierno),charla,evento,2.0,1.0,2.0,presencial,1,0,2027-01-21,30.0,api-eventos
+EV-04,De soporte técnico a ingeniero cloud,Experto 04 (sector educación),charla,evento,2.0,1.0,2.0,virtual,1,0,2026-08-08,40.0,api-eventos
+EV-05,IA generativa en la industria: mitos y realidades,Experto 05 (sector educación),charla,evento,2.0,1.0,2.0,hibrida,1,0,2026-12-08,100.0,api-eventos
+EV-06,Diseño de tableros que la gerencia sí lee,Experto 06 (sector logística),charla,evento,2.0,1.0,2.0,virtual,1,0,2026-11-16,100.0,api-eventos
+EV-07,Front-end moderno: lo que piden las empresas,Experto 07 (sector retail),charla,evento,2.0,1.0,2.0,virtual,1,0,2026-10-11,80.0,api-eventos
+EV-08,Cómo es un equipo ágil por dentro,Experto 08 (sector retail),charla,evento,2.0,1.0,2.0,presencial,1,0,2026-10-27,40.0,api-eventos
+EV-09,Redes que no se caen: experiencias de un operador,Experto 09 (sector salud),charla,evento,2.0,1.0,2.0,virtual,1,0,2027-02-12,30.0,api-eventos
+EV-10,Hoja de vida y LinkedIn para perfiles TI,Experto 10 (sector telecomunicaciones),charla,evento,2.0,1.0,2.0,virtual,1,0,2026-11-06,50.0,api-eventos
+EV-11,Mentoría: primeros pasos en ciencia de datos,Experto 11 (sector fintech),mentoria,evento,6.0,3.0,2.0,virtual,0,0,2027-01-02,20.0,api-eventos
+EV-12,Mentoría: preparar una entrevista técnica,Experto 12 (sector gobierno),mentoria,evento,4.0,2.0,2.0,virtual,0,0,2026-12-16,8.0,api-eventos
+EV-13,Mentoría: ruta hacia ciberseguridad,Experto 13 (sector telecomunicaciones),mentoria,evento,6.0,3.0,2.0,virtual,0,0,2026-12-20,10.0,api-eventos
+EV-14,Mentoría: certificarse en nube,Experto 14 (sector fintech),mentoria,evento,6.0,3.0,2.0,virtual,0,0,2027-01-28,10.0,api-eventos
+EV-15,Reto: tablero de deserción estudiantil,Experto 15 (sector salud),reto,evento,40.0,4.0,10.0,hibrida,0,0,2027-02-14,10.0,api-eventos
+EV-16,Reto: API para reservas de laboratorios,Experto 16 (sector gobierno),reto,evento,48.0,6.0,8.0,virtual,0,0,2027-03-10,15.0,api-eventos
+EV-17,Reto: análisis de vulnerabilidades de una app,Experto 17 (sector retail),reto,evento,32.0,4.0,8.0,presencial,1,0,2026-11-25,15.0,api-eventos
+EV-18,Reto: migrar un servicio a contenedores,Experto 18 (sector manufactura),reto,evento,40.0,5.0,8.0,virtual,0,0,2026-10-30,8.0,api-eventos
+EV-19,Reto: modelo de predicción de demanda,Experto 19 (sector educación),reto,evento,48.0,6.0,8.0,virtual,0,0,2027-01-03,10.0,api-eventos
+EV-20,Reto: tablero de proyectos de extensión,Experto 20 (sector manufactura),reto,evento,24.0,3.0,8.0,hibrida,0,0,2026-11-27,10.0,api-eventos

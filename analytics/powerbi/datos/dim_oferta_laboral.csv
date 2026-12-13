@@ -1,0 +1,153 @@
+﻿id_oferta,cargo,perfil,empresa,nivel,ciudad,publicada
+OL-0148,Ingeniero DevOps junior,CLOUD,Empresa simulada 25,practicante,Medellín,2026-10-17
+OL-0115,Administrador de infraestructura,CLOUD,Empresa simulada 06,junior,Bogotá,2026-10-16
+OL-0075,Desarrollador backend,SOFT,Empresa simulada 23,semi-senior,Itagüí,2026-08-26
+OL-0030,Analista de datos,DATOS,Empresa simulada 24,semi-senior,Medellín,2026-07-13
+OL-0139,Ingeniero de plataformas,CLOUD,Empresa simulada 21,practicante,Medellín,2026-09-23
+OL-0091,Analista SOC,CIBER,Empresa simulada 01,practicante,Remoto,2026-07-06
+OL-0132,Administrador de infraestructura,CLOUD,Empresa simulada 11,practicante,Envigado,2026-10-01
+OL-0017,Científico de datos junior,DATOS,Empresa simulada 29,junior,Medellín,2026-10-21
+OL-0041,Desarrollador full stack,SOFT,Empresa simulada 16,practicante,Medellín,2026-10-06
+OL-0027,Practicante de analítica,DATOS,Empresa simulada 15,practicante,Medellín,2026-10-18
+OL-0056,Desarrollador front-end,SOFT,Empresa simulada 02,practicante,Bogotá,2026-08-21
+OL-0128,Ingeniero DevOps junior,CLOUD,Empresa simulada 19,semi-senior,Bogotá,2026-09-29
+OL-0081,Analista de seguridad,CIBER,Empresa simulada 28,practicante,Medellín,2026-08-01
+OL-0141,Administrador de infraestructura,CLOUD,Empresa simulada 07,semi-senior,Remoto,2026-09-28
+OL-0046,Desarrollador backend,SOFT,Empresa simulada 06,practicante,Remoto,2026-07-02
+OL-0037,Practicante de analítica,DATOS,Empresa simulada 04,junior,Medellín,2026-08-09
+OL-0005,Científico de datos junior,DATOS,Empresa simulada 18,junior,Bogotá,2026-10-15
+OL-0032,Analista de datos,DATOS,Empresa simulada 22,semi-senior,Medellín,2026-10-09
+OL-0118,Ingeniero de plataformas,CLOUD,Empresa simulada 03,practicante,Medellín,2026-09-14
+OL-0007,Analista de datos,DATOS,Empresa simulada 26,practicante,Itagüí,2026-08-19
+OL-0105,Analista de seguridad,CIBER,Empresa simulada 18,junior,Medellín,2026-08-02
+OL-0042,Desarrollador backend,SOFT,Empresa simulada 07,semi-senior,Itagüí,2026-10-12
+OL-0107,Analista de seguridad,CIBER,Empresa simulada 13,practicante,Itagüí,2026-09-25
+OL-0121,Ingeniero de plataformas,CLOUD,Empresa simulada 08,practicante,Itagüí,2026-07-22
+OL-0033,Analista de datos,DATOS,Empresa simulada 08,semi-senior,Itagüí,2026-10-26
+OL-0140,Practicante cloud,CLOUD,Empresa simulada 28,semi-senior,Medellín,2026-09-18
+OL-0068,Desarrollador backend,SOFT,Empresa simulada 22,practicante,Medellín,2026-08-08
+OL-0113,Analista de seguridad,CIBER,Empresa simulada 20,practicante,Bogotá,2026-07-25
+OL-0026,Practicante de analítica,DATOS,Empresa simulada 11,junior,Itagüí,2026-07-27
+OL-0114,Practicante de ciberseguridad,CIBER,Empresa simulada 07,practicante,Remoto,2026-09-05
+OL-0089,Practicante de ciberseguridad,CIBER,Empresa simulada 03,junior,Itagüí,2026-07-09
+OL-0062,Desarrollador backend,SOFT,Empresa simulada 19,practicante,Bogotá,2026-09-07
+OL-0080,Analista de seguridad,CIBER,Empresa simulada 18,semi-senior,Bogotá,2026-07-17
+OL-0147,Ingeniero DevOps junior,CLOUD,Empresa simulada 27,semi-senior,Remoto,2026-10-11
+OL-0043,Desarrollador full stack,SOFT,Empresa simulada 26,practicante,Bogotá,2026-10-27
+OL-0040,Desarrollador front-end,SOFT,Empresa simulada 09,practicante,Medellín,2026-07-25
+OL-0149,Practicante cloud,CLOUD,Empresa simulada 03,junior,Medellín,2026-09-28
+OL-0051,Desarrollador backend,SOFT,Empresa simulada 01,semi-senior,Remoto,2026-07-21
+OL-0152,Ingeniero DevOps junior,CLOUD,Empresa simulada 30,junior,Remoto,2026-09-08
+OL-0108,Analista de seguridad,CIBER,Empresa simulada 24,junior,Envigado,2026-09-03
+OL-0122,Administrador de infraestructura,CLOUD,Empresa simulada 09,practicante,Medellín,2026-08-17
+OL-0044,Desarrollador full stack,SOFT,Empresa simulada 30,semi-senior,Medellín,2026-09-08
+OL-0104,Analista de seguridad,CIBER,Empresa simulada 27,semi-senior,Itagüí,2026-07-10
+OL-0039,Desarrollador backend,SOFT,Empresa simulada 26,junior,Remoto,2026-10-26
+OL-0023,Analista BI,DATOS,Empresa simulada 24,junior,Bogotá,2026-10-05
+OL-0078,Practicante de ciberseguridad,CIBER,Empresa simulada 05,junior,Medellín,2026-07-04
+OL-0125,Ingeniero DevOps junior,CLOUD,Empresa simulada 11,semi-senior,Medellín,2026-10-26
+OL-0055,Desarrollador front-end,SOFT,Empresa simulada 06,junior,Bogotá,2026-07-23
+OL-0064,Practicante de desarrollo,SOFT,Empresa simulada 08,junior,Bogotá,2026-10-05
+OL-0031,Analista BI,DATOS,Empresa simulada 17,practicante,Bogotá,2026-07-18
+OL-0131,Administrador de infraestructura,CLOUD,Empresa simulada 24,junior,Remoto,2026-09-20
+OL-0079,Auditor de TI junior,CIBER,Empresa simulada 05,practicante,Remoto,2026-09-17
+OL-0146,Administrador de infraestructura,CLOUD,Empresa simulada 08,semi-senior,Medellín,2026-07-05
+OL-0074,Desarrollador full stack,SOFT,Empresa simulada 15,junior,Medellín,2026-07-02
+OL-0123,Ingeniero DevOps junior,CLOUD,Empresa simulada 24,practicante,Remoto,2026-09-20
+OL-0060,Practicante de desarrollo,SOFT,Empresa simulada 18,practicante,Bogotá,2026-08-09
+OL-0127,Ingeniero DevOps junior,CLOUD,Empresa simulada 08,junior,Itagüí,2026-08-05
+OL-0124,Ingeniero DevOps junior,CLOUD,Empresa simulada 03,junior,Medellín,2026-10-29
+OL-0072,Desarrollador full stack,SOFT,Empresa simulada 21,junior,Envigado,2026-08-05
+OL-0102,Analista de seguridad,CIBER,Empresa simulada 17,practicante,Bogotá,2026-08-28
+OL-0010,Analista de datos,DATOS,Empresa simulada 16,junior,Itagüí,2026-07-19
+OL-0067,Desarrollador backend,SOFT,Empresa simulada 22,semi-senior,Itagüí,2026-09-07
+OL-0009,Analista de datos,DATOS,Empresa simulada 01,practicante,Envigado,2026-09-27
+OL-0021,Analista BI,DATOS,Empresa simulada 10,practicante,Medellín,2026-08-14
+OL-0045,Desarrollador front-end,SOFT,Empresa simulada 02,practicante,Itagüí,2026-08-25
+OL-0016,Practicante de analítica,DATOS,Empresa simulada 13,semi-senior,Envigado,2026-09-19
+OL-0101,Auditor de TI junior,CIBER,Empresa simulada 01,junior,Medellín,2026-07-27
+OL-0065,Desarrollador full stack,SOFT,Empresa simulada 06,practicante,Bogotá,2026-08-22
+OL-0025,Analista BI,DATOS,Empresa simulada 05,practicante,Medellín,2026-07-10
+OL-0022,Analista BI,DATOS,Empresa simulada 04,practicante,Medellín,2026-08-29
+OL-0096,Auditor de TI junior,CIBER,Empresa simulada 14,junior,Itagüí,2026-09-30
+OL-0109,Practicante de ciberseguridad,CIBER,Empresa simulada 10,practicante,Medellín,2026-07-10
+OL-0086,Analista SOC,CIBER,Empresa simulada 22,junior,Remoto,2026-09-08
+OL-0019,Analista de datos,DATOS,Empresa simulada 17,practicante,Medellín,2026-07-12
+OL-0069,Desarrollador full stack,SOFT,Empresa simulada 09,practicante,Remoto,2026-10-25
+OL-0119,Practicante cloud,CLOUD,Empresa simulada 27,practicante,Envigado,2026-10-14
+OL-0063,Desarrollador front-end,SOFT,Empresa simulada 28,junior,Medellín,2026-09-25
+OL-0013,Practicante de analítica,DATOS,Empresa simulada 27,practicante,Itagüí,2026-08-08
+OL-0035,Analista BI,DATOS,Empresa simulada 14,junior,Itagüí,2026-07-20
+OL-0142,Administrador de infraestructura,CLOUD,Empresa simulada 07,junior,Bogotá,2026-09-09
+OL-0077,Auditor de TI junior,CIBER,Empresa simulada 06,practicante,Medellín,2026-08-18
+OL-0070,Desarrollador backend,SOFT,Empresa simulada 04,junior,Envigado,2026-10-17
+OL-0150,Ingeniero DevOps junior,CLOUD,Empresa simulada 06,semi-senior,Remoto,2026-10-11
+OL-0053,Desarrollador full stack,SOFT,Empresa simulada 25,practicante,Remoto,2026-09-14
+OL-0126,Practicante cloud,CLOUD,Empresa simulada 10,junior,Itagüí,2026-08-19
+OL-0087,Analista SOC,CIBER,Empresa simulada 25,junior,Bogotá,2026-07-06
+OL-0099,Analista de seguridad,CIBER,Empresa simulada 10,practicante,Medellín,2026-08-08
+OL-0014,Practicante de analítica,DATOS,Empresa simulada 16,junior,Medellín,2026-09-22
+OL-0144,Ingeniero de plataformas,CLOUD,Empresa simulada 26,practicante,Remoto,2026-10-07
+OL-0097,Practicante de ciberseguridad,CIBER,Empresa simulada 08,junior,Itagüí,2026-08-30
+OL-0136,Administrador de infraestructura,CLOUD,Empresa simulada 30,practicante,Envigado,2026-08-11
+OL-0106,Practicante de ciberseguridad,CIBER,Empresa simulada 11,junior,Envigado,2026-08-29
+OL-0112,Analista de seguridad,CIBER,Empresa simulada 19,semi-senior,Medellín,2026-07-18
+OL-0024,Científico de datos junior,DATOS,Empresa simulada 16,practicante,Medellín,2026-07-31
+OL-0151,Ingeniero de plataformas,CLOUD,Empresa simulada 04,semi-senior,Medellín,2026-07-22
+OL-0083,Analista SOC,CIBER,Empresa simulada 25,junior,Bogotá,2026-08-25
+OL-0066,Desarrollador full stack,SOFT,Empresa simulada 27,practicante,Envigado,2026-08-28
+OL-0138,Ingeniero DevOps junior,CLOUD,Empresa simulada 26,practicante,Medellín,2026-08-01
+OL-0001,Analista de datos,DATOS,Empresa simulada 04,semi-senior,Medellín,2026-10-09
+OL-0029,Analista de datos,DATOS,Empresa simulada 03,practicante,Itagüí,2026-08-05
+OL-0143,Ingeniero DevOps junior,CLOUD,Empresa simulada 04,junior,Itagüí,2026-09-04
+OL-0036,Científico de datos junior,DATOS,Empresa simulada 25,junior,Bogotá,2026-10-07
+OL-0117,Practicante cloud,CLOUD,Empresa simulada 19,semi-senior,Medellín,2026-10-13
+OL-0129,Ingeniero DevOps junior,CLOUD,Empresa simulada 05,practicante,Medellín,2026-09-26
+OL-0011,Científico de datos junior,DATOS,Empresa simulada 07,junior,Remoto,2026-09-13
+OL-0006,Analista de datos,DATOS,Empresa simulada 14,junior,Bogotá,2026-08-03
+OL-0085,Analista SOC,CIBER,Empresa simulada 23,junior,Medellín,2026-10-23
+OL-0003,Analista BI,DATOS,Empresa simulada 03,junior,Envigado,2026-08-07
+OL-0061,Practicante de desarrollo,SOFT,Empresa simulada 24,practicante,Bogotá,2026-10-16
+OL-0002,Analista de datos,DATOS,Empresa simulada 10,junior,Medellín,2026-10-21
+OL-0049,Practicante de desarrollo,SOFT,Empresa simulada 25,semi-senior,Bogotá,2026-08-10
+OL-0034,Analista de datos,DATOS,Empresa simulada 20,semi-senior,Itagüí,2026-07-29
+OL-0004,Analista de datos,DATOS,Empresa simulada 28,practicante,Remoto,2026-09-15
+OL-0137,Ingeniero DevOps junior,CLOUD,Empresa simulada 11,practicante,Itagüí,2026-09-14
+OL-0120,Administrador de infraestructura,CLOUD,Empresa simulada 29,semi-senior,Envigado,2026-10-28
+OL-0047,Desarrollador full stack,SOFT,Empresa simulada 08,practicante,Medellín,2026-07-01
+OL-0084,Analista SOC,CIBER,Empresa simulada 20,practicante,Remoto,2026-10-10
+OL-0098,Practicante de ciberseguridad,CIBER,Empresa simulada 11,practicante,Itagüí,2026-07-21
+OL-0018,Practicante de analítica,DATOS,Empresa simulada 22,junior,Medellín,2026-10-28
+OL-0052,Desarrollador full stack,SOFT,Empresa simulada 12,junior,Itagüí,2026-07-17
+OL-0050,Desarrollador front-end,SOFT,Empresa simulada 11,semi-senior,Itagüí,2026-07-13
+OL-0020,Científico de datos junior,DATOS,Empresa simulada 29,practicante,Itagüí,2026-07-18
+OL-0059,Desarrollador full stack,SOFT,Empresa simulada 26,junior,Remoto,2026-08-07
+OL-0012,Analista de datos,DATOS,Empresa simulada 21,junior,Bogotá,2026-07-19
+OL-0093,Practicante de ciberseguridad,CIBER,Empresa simulada 10,junior,Itagüí,2026-08-12
+OL-0082,Practicante de ciberseguridad,CIBER,Empresa simulada 03,junior,Medellín,2026-07-08
+OL-0058,Desarrollador backend,SOFT,Empresa simulada 07,practicante,Itagüí,2026-08-22
+OL-0048,Desarrollador backend,SOFT,Empresa simulada 08,junior,Remoto,2026-09-03
+OL-0038,Practicante de analítica,DATOS,Empresa simulada 29,junior,Medellín,2026-09-10
+OL-0076,Desarrollador front-end,SOFT,Empresa simulada 14,practicante,Medellín,2026-07-17
+OL-0145,Practicante cloud,CLOUD,Empresa simulada 20,practicante,Bogotá,2026-07-18
+OL-0133,Administrador de infraestructura,CLOUD,Empresa simulada 30,junior,Medellín,2026-08-18
+OL-0094,Auditor de TI junior,CIBER,Empresa simulada 01,junior,Medellín,2026-08-07
+OL-0054,Desarrollador front-end,SOFT,Empresa simulada 23,junior,Medellín,2026-08-21
+OL-0103,Auditor de TI junior,CIBER,Empresa simulada 24,practicante,Medellín,2026-09-12
+OL-0090,Auditor de TI junior,CIBER,Empresa simulada 27,semi-senior,Bogotá,2026-07-01
+OL-0116,Ingeniero de plataformas,CLOUD,Empresa simulada 20,semi-senior,Remoto,2026-10-16
+OL-0111,Auditor de TI junior,CIBER,Empresa simulada 05,junior,Medellín,2026-07-20
+OL-0088,Practicante de ciberseguridad,CIBER,Empresa simulada 06,practicante,Medellín,2026-09-15
+OL-0028,Científico de datos junior,DATOS,Empresa simulada 07,junior,Medellín,2026-10-11
+OL-0095,Analista de seguridad,CIBER,Empresa simulada 05,practicante,Medellín,2026-08-08
+OL-0008,Científico de datos junior,DATOS,Empresa simulada 07,semi-senior,Itagüí,2026-09-20
+OL-0015,Analista BI,DATOS,Empresa simulada 09,junior,Remoto,2026-08-24
+OL-0057,Desarrollador backend,SOFT,Empresa simulada 30,semi-senior,Medellín,2026-08-29
+OL-0130,Administrador de infraestructura,CLOUD,Empresa simulada 27,junior,Medellín,2026-08-05
+OL-0073,Desarrollador full stack,SOFT,Empresa simulada 30,junior,Medellín,2026-09-25
+OL-0100,Practicante de ciberseguridad,CIBER,Empresa simulada 04,practicante,Medellín,2026-09-30
+OL-0110,Analista SOC,CIBER,Empresa simulada 15,practicante,Medellín,2026-08-22
+OL-0092,Practicante de ciberseguridad,CIBER,Empresa simulada 28,practicante,Remoto,2026-09-22
+OL-0135,Administrador de infraestructura,CLOUD,Empresa simulada 14,junior,Medellín,2026-08-12
+OL-0134,Administrador de infraestructura,CLOUD,Empresa simulada 17,practicante,Medellín,2026-07-13
+OL-0071,Desarrollador backend,SOFT,Empresa simulada 15,practicante,Bogotá,2026-07-20

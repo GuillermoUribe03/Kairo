@@ -1,0 +1,17 @@
+﻿tabla,fuente,endpoint,transformaciones
+dim_competencia,taxonomia-competencias,/competencias,copia directa
+dim_perfil,taxonomia-competencias + api-mercado-laboral,"/perfiles, /ofertas",n_ofertas = ofertas clasificadas por cargo
+dim_asignatura,api-academica,/asignaturas,copia directa
+puente_asignatura_competencia,api-academica,/asignaturas,aportes del microcurrículo
+dim_estudiante,api-academica + api-encuestas,"/estudiantes, /respuestas",interés por palabras clave; horas y modalidad normalizadas; imputación por defecto
+fact_historial,api-academica,/historial (paginado),códigos normalizados; duplicados y notas fuera de rango descartados
+fact_actividad_completada,api-academica,/extension,integridad referencial con dim_actividad
+dim_actividad,api-oferta-formativa + api-eventos,"/catalogo, /eventos",duración a horas y semanas; fechas a ISO 8601
+puente_actividad_competencia,api-oferta-formativa + api-eventos,"/catalogo, /eventos",nombre → código de competencia; aporte según tipo (APORTE_POR_TIPO)
+dim_oferta_laboral,api-mercado-laboral,/ofertas (paginado),perfil por palabras clave del cargo
+puente_oferta_competencia,api-mercado-laboral,/ofertas,"habilidad → competencia (exacta, contenido o difusa)"
+fact_requerimiento_perfil,api-mercado-laboral,/ofertas,"requerido = redondeo a 0,5 de 3 × frecuencia"
+fact_nivel_competencia,motor Kairo,-,"nivel = mín(3, Σ aportes)"
+fact_afinidad,motor Kairo,-,"afinidad = Σ mín(nivel, requerido) ÷ Σ requerido"
+fact_recomendacion,motor Kairo,-,puntaje = cierre × etapa × modalidad × carga
+fact_brecha,motor Kairo,-,"requerido − nivel, si es positivo"

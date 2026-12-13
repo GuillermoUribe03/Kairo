@@ -1,0 +1,1373 @@
+{
+ "aviso": "DATOS SIMULADOS con fines de demostración (Kairo). No representan personas ni registros reales.",
+ "ofertas": [
+  {
+   "id_oferta": "OL-0148",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 25",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "AWS, Redes, Consultas SQL",
+   "publicada": "2026-10-17"
+  },
+  {
+   "id_oferta": "OL-0115",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 06",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "K8s, metodología scrum, tcp/ip",
+   "publicada": "2026-10-16"
+  },
+  {
+   "id_oferta": "OL-0075",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 23",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "go, metodologías ágiles, arquitectura de software, nube, presentaciones, buena comunicación",
+   "publicada": "2026-08-26"
+  },
+  {
+   "id_oferta": "OL-0030",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 24",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "programación, Análisis de datos, inteligencia de negocios, SCRUM, arquitectura de software",
+   "publicada": "2026-07-13"
+  },
+  {
+   "id_oferta": "OL-0139",
+   "cargo": "Ingeniero de plataformas",
+   "empresa": "Empresa simulada 21",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "K8s, Git, enrutamiento, Cisco CCNA, c#, buena comunicación",
+   "publicada": "2026-09-23"
+  },
+  {
+   "id_oferta": "OL-0091",
+   "cargo": "Analista SOC",
+   "empresa": "Empresa simulada 01",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "iso 27001, enrutamiento, nube, escritura técnica",
+   "publicada": "2026-07-06"
+  },
+  {
+   "id_oferta": "OL-0132",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 11",
+   "nivel": "practicante",
+   "ciudad": "Envigado",
+   "habilidades": "google cloud, K8s, devops, python, Excel",
+   "publicada": "2026-10-01"
+  },
+  {
+   "id_oferta": "OL-0017",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 29",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "poo, modelado de datos, r, inteligencia artificial, deep learning, PowerBI, English B2",
+   "publicada": "2026-10-21"
+  },
+  {
+   "id_oferta": "OL-0041",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 16",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "poo, programación, angular, css, mongodb, control de versiones Git, terraform, pmp, jira",
+   "publicada": "2026-10-06"
+  },
+  {
+   "id_oferta": "OL-0027",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 15",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "programacion orientada a objetos, bases de datos, pandas, excel avanzado, aprendizaje automático, machine-learning, Microsoft Azure",
+   "publicada": "2026-10-18"
+  },
+  {
+   "id_oferta": "OL-0056",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 02",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "algoritmos, html, Consultas SQL, ci/cd",
+   "publicada": "2026-08-21"
+  },
+  {
+   "id_oferta": "OL-0128",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 19",
+   "nivel": "semi-senior",
+   "ciudad": "Bogotá",
+   "habilidades": "aws, git/GitHub, arquitectura de software, tcp/ip, networking, liderazgo",
+   "publicada": "2026-09-29"
+  },
+  {
+   "id_oferta": "OL-0081",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 28",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "iso 27001, seguridad informatica, redes de datos, go, trabajo en equipo, presentaciones",
+   "publicada": "2026-08-01"
+  },
+  {
+   "id_oferta": "OL-0141",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 07",
+   "nivel": "semi-senior",
+   "ciudad": "Remoto",
+   "habilidades": "cloud computing, Git, Cisco CCNA, tcp/ip",
+   "publicada": "2026-09-28"
+  },
+  {
+   "id_oferta": "OL-0046",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 06",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "programacion orientada a objetos, modelado de datos, ci/cd, K8s, aws, trabajo en equipo, presentaciones",
+   "publicada": "2026-07-02"
+  },
+  {
+   "id_oferta": "OL-0037",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 04",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "Python 3, SQL Server, pandas, estadistica",
+   "publicada": "2026-08-09"
+  },
+  {
+   "id_oferta": "OL-0005",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 18",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "programacion orientada a objetos, programación, estadistica, pandas, ia generativa, deep learning",
+   "publicada": "2026-10-15"
+  },
+  {
+   "id_oferta": "OL-0032",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 22",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "python, poo, SQL Server, r, Estadística, ia generativa, PowerBI, ci/cd, proactividad",
+   "publicada": "2026-10-09"
+  },
+  {
+   "id_oferta": "OL-0118",
+   "cargo": "Ingeniero de plataformas",
+   "empresa": "Empresa simulada 03",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "Amazon Web Services, contenedores Docker, metodología scrum, pruebas unitarias, redes de datos, Cisco CCNA, programación, algoritmos",
+   "publicada": "2026-09-14"
+  },
+  {
+   "id_oferta": "OL-0007",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 26",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "python, algoritmos, modelado de datos, excel avanzado, inteligencia de negocios, buena comunicación",
+   "publicada": "2026-08-19"
+  },
+  {
+   "id_oferta": "OL-0105",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 18",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "iso 27001, siem, CCNA, docker, programación, pmp",
+   "publicada": "2026-08-02"
+  },
+  {
+   "id_oferta": "OL-0042",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 07",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "poo, angular, mongodb, pruebas unitarias, SCRUM, gestion de proyectos",
+   "publicada": "2026-10-12"
+  },
+  {
+   "id_oferta": "OL-0107",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 13",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "siem, ciber seguridad, networking, enrutamiento, escritura técnica, bases de datos, nosql",
+   "publicada": "2026-09-25"
+  },
+  {
+   "id_oferta": "OL-0121",
+   "cargo": "Ingeniero de plataformas",
+   "empresa": "Empresa simulada 08",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "cloud computing, terraform, SCRUM, networking, liderazgo",
+   "publicada": "2026-07-22"
+  },
+  {
+   "id_oferta": "OL-0033",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 08",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "python, go, bases de datos, Análisis de datos, MS Power BI, dashboards, planeación",
+   "publicada": "2026-10-26"
+  },
+  {
+   "id_oferta": "OL-0140",
+   "cargo": "Practicante cloud",
+   "empresa": "Empresa simulada 28",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "K8s, Azure, pruebas unitarias, liderazgo",
+   "publicada": "2026-09-18"
+  },
+  {
+   "id_oferta": "OL-0068",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 22",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "Java SE, typescript, node.js, nosql, ci/cd, cloud computing, Azure",
+   "publicada": "2026-08-08"
+  },
+  {
+   "id_oferta": "OL-0113",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 20",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "ciber seguridad, CCNA, buena comunicación",
+   "publicada": "2026-07-25"
+  },
+  {
+   "id_oferta": "OL-0026",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 11",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "mysql, r, ia generativa, tableau, visualización de datos, escritura técnica",
+   "publicada": "2026-07-27"
+  },
+  {
+   "id_oferta": "OL-0114",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 07",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "ciber seguridad, enrutamiento, networking, manejo de SQL",
+   "publicada": "2026-09-05"
+  },
+  {
+   "id_oferta": "OL-0089",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 03",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "pentesting, tcp/ip, networking, Amazon Web Services, presentaciones, escritura técnica",
+   "publicada": "2026-07-09"
+  },
+  {
+   "id_oferta": "OL-0062",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 19",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "Python 3, css, metodología scrum, devops, K8s, planeación, pmp",
+   "publicada": "2026-09-07"
+  },
+  {
+   "id_oferta": "OL-0080",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 18",
+   "nivel": "semi-senior",
+   "ciudad": "Bogotá",
+   "habilidades": "pentesting, siem, tcp/ip, Cisco CCNA, inglés intermedio, escritura técnica, liderazgo",
+   "publicada": "2026-07-17"
+  },
+  {
+   "id_oferta": "OL-0147",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 27",
+   "nivel": "semi-senior",
+   "ciudad": "Remoto",
+   "habilidades": "Azure, SCRUM, devops, networking, seguridad informática, trabajo en equipo, escritura técnica",
+   "publicada": "2026-10-11"
+  },
+  {
+   "id_oferta": "OL-0043",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 26",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "c#, SCRUM, cloud computing, seguridad informatica, hacking ético",
+   "publicada": "2026-10-27"
+  },
+  {
+   "id_oferta": "OL-0040",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 09",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "programación, typescript, mongodb, devops, Git",
+   "publicada": "2026-07-25"
+  },
+  {
+   "id_oferta": "OL-0149",
+   "cargo": "Practicante cloud",
+   "empresa": "Empresa simulada 03",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "AWS, devops, Python, poo, ciber seguridad, postgresql, mongodb",
+   "publicada": "2026-09-28"
+  },
+  {
+   "id_oferta": "OL-0051",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 01",
+   "nivel": "semi-senior",
+   "ciudad": "Remoto",
+   "habilidades": "programacion orientada a objetos, React.js, mysql, bases de datos, arquitectura de software, google cloud",
+   "publicada": "2026-07-21"
+  },
+  {
+   "id_oferta": "OL-0152",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 30",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "Microsoft Azure, metodología scrum, tcp/ip, programacion orientada a objetos, poo, pentesting, hacking ético, trabajo en equipo, presentaciones, planeación",
+   "publicada": "2026-09-08"
+  },
+  {
+   "id_oferta": "OL-0108",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 24",
+   "nivel": "junior",
+   "ciudad": "Envigado",
+   "habilidades": "hacking ético, enrutamiento, tcp/ip, trabajo en equipo, gestion de proyectos, pmp, metodologías ágiles",
+   "publicada": "2026-09-03"
+  },
+  {
+   "id_oferta": "OL-0122",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 09",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "nube, Amazon Web Services, arquitectura de software, CCNA",
+   "publicada": "2026-08-17"
+  },
+  {
+   "id_oferta": "OL-0044",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 30",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "poo, bases de datos, git/GitHub, buena comunicación",
+   "publicada": "2026-09-08"
+  },
+  {
+   "id_oferta": "OL-0104",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 27",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "iso 27001, Networking",
+   "publicada": "2026-07-10"
+  },
+  {
+   "id_oferta": "OL-0039",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 26",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "programación en Python, html, nosql, devops, trabajo en equipo, escritura técnica, liderazgo, jira",
+   "publicada": "2026-10-26"
+  },
+  {
+   "id_oferta": "OL-0023",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 24",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "Python 3, SQL, r, ML, inteligencia de negocios, Inglés B1",
+   "publicada": "2026-10-05"
+  },
+  {
+   "id_oferta": "OL-0078",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 05",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "iso 27001, seguridad informática, enrutamiento, networking, Python 3, escritura técnica, jira, modelado de datos",
+   "publicada": "2026-07-04"
+  },
+  {
+   "id_oferta": "OL-0125",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 11",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "terraform, redes de datos, poo, nosql, bases de datos, escritura técnica",
+   "publicada": "2026-10-26"
+  },
+  {
+   "id_oferta": "OL-0055",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 06",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "algoritmos, html, angular, arquitectura de software, contenedores Docker, Azure, Comunicación asertiva",
+   "publicada": "2026-07-23"
+  },
+  {
+   "id_oferta": "OL-0064",
+   "cargo": "Practicante de desarrollo",
+   "empresa": "Empresa simulada 08",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "programacion orientada a objetos, reactjs, nosql, modelado de datos, arquitectura de software, presentaciones, escritura técnica",
+   "publicada": "2026-10-05"
+  },
+  {
+   "id_oferta": "OL-0031",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 17",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "go, visualización de datos, Comunicación asertiva",
+   "publicada": "2026-07-18"
+  },
+  {
+   "id_oferta": "OL-0131",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 24",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "google cloud, Microsoft Azure, devops, c#, bases de datos",
+   "publicada": "2026-09-20"
+  },
+  {
+   "id_oferta": "OL-0079",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 05",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "pentesting, enrutamiento, networking, programación, programacion orientada a objetos, ci/cd",
+   "publicada": "2026-09-17"
+  },
+  {
+   "id_oferta": "OL-0146",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 08",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "cloud computing, Amazon Web Services, Redes, networking, iso 27001, mysql",
+   "publicada": "2026-07-05"
+  },
+  {
+   "id_oferta": "OL-0074",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 15",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "algoritmos, node.js, typescript, nosql, mysql, arquitectura de software, pruebas unitarias, nube",
+   "publicada": "2026-07-02"
+  },
+  {
+   "id_oferta": "OL-0123",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 24",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "SCRUM, Networking, seguridad informática, trabajo en equipo, buena comunicación",
+   "publicada": "2026-09-20"
+  },
+  {
+   "id_oferta": "OL-0060",
+   "cargo": "Practicante de desarrollo",
+   "empresa": "Empresa simulada 18",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "algoritmos, manejo de SQL, SCRUM, Excel",
+   "publicada": "2026-08-09"
+  },
+  {
+   "id_oferta": "OL-0127",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 08",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "cloud computing, nube, ci/cd, pruebas unitarias, Java, programación, seguridad informática, manejo de SQL, mysql",
+   "publicada": "2026-08-05"
+  },
+  {
+   "id_oferta": "OL-0124",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 03",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "terraform, Cisco CCNA, networking, programacion orientada a objetos, mongodb",
+   "publicada": "2026-10-29"
+  },
+  {
+   "id_oferta": "OL-0072",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 21",
+   "nivel": "junior",
+   "ciudad": "Envigado",
+   "habilidades": "programacion orientada a objetos, algoritmos, arquitectura de software",
+   "publicada": "2026-08-05"
+  },
+  {
+   "id_oferta": "OL-0102",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 17",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "seguridad informática, networking, cloud computing, Azure, presentaciones, planeación",
+   "publicada": "2026-08-28"
+  },
+  {
+   "id_oferta": "OL-0010",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 16",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "algoritmos, python, mongodb, probabilidad, aprendizaje automático, ia generativa, inteligencia de negocios, dashboards",
+   "publicada": "2026-07-19"
+  },
+  {
+   "id_oferta": "OL-0067",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 22",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "programacion orientada a objetos, go, Javascript ES6, mongodb, devops, jira",
+   "publicada": "2026-09-07"
+  },
+  {
+   "id_oferta": "OL-0009",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 01",
+   "nivel": "practicante",
+   "ciudad": "Envigado",
+   "habilidades": "pandas, machine-learning, tableau, proactividad",
+   "publicada": "2026-09-27"
+  },
+  {
+   "id_oferta": "OL-0021",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 10",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "Java SE, poo, pandas, r, aprendizaje automático, power bi, dashboards",
+   "publicada": "2026-08-14"
+  },
+  {
+   "id_oferta": "OL-0045",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 02",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "programación en Python, poo, typescript, bases de datos, nosql, devops, google cloud",
+   "publicada": "2026-08-25"
+  },
+  {
+   "id_oferta": "OL-0016",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 13",
+   "nivel": "semi-senior",
+   "ciudad": "Envigado",
+   "habilidades": "programacion orientada a objetos, java 17, manejo de SQL, pandas, aprendizaje automático, deep learning, visualización de datos, Comunicación asertiva",
+   "publicada": "2026-09-19"
+  },
+  {
+   "id_oferta": "OL-0101",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 01",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "seguridad informática, enrutamiento, liderazgo",
+   "publicada": "2026-07-27"
+  },
+  {
+   "id_oferta": "OL-0065",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 06",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "poo, angular, Git, liderazgo",
+   "publicada": "2026-08-22"
+  },
+  {
+   "id_oferta": "OL-0025",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 05",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "java 17, excel avanzado, tableau, contenedores Docker",
+   "publicada": "2026-07-10"
+  },
+  {
+   "id_oferta": "OL-0022",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 04",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "sql, Data analysis, r, ia generativa, licencia de conducción",
+   "publicada": "2026-08-29"
+  },
+  {
+   "id_oferta": "OL-0096",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 14",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "iso 27001, Cisco CCNA, redes de datos, poo",
+   "publicada": "2026-09-30"
+  },
+  {
+   "id_oferta": "OL-0109",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 10",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "pentesting, enrutamiento, Cisco CCNA, algoritmos, Comunicación asertiva",
+   "publicada": "2026-07-10"
+  },
+  {
+   "id_oferta": "OL-0086",
+   "cargo": "Analista SOC",
+   "empresa": "Empresa simulada 22",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "pentesting, ciber seguridad, Networking, tcp/ip, AWS",
+   "publicada": "2026-09-08"
+  },
+  {
+   "id_oferta": "OL-0019",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 17",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "go, poo, postgresql, mongodb, visualización de datos, buena comunicación, pmp",
+   "publicada": "2026-07-12"
+  },
+  {
+   "id_oferta": "OL-0069",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 09",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "Python 3, go, mysql, escritura técnica",
+   "publicada": "2026-10-25"
+  },
+  {
+   "id_oferta": "OL-0119",
+   "cargo": "Practicante cloud",
+   "empresa": "Empresa simulada 27",
+   "nivel": "practicante",
+   "ciudad": "Envigado",
+   "habilidades": "google cloud, buena comunicación, English B2",
+   "publicada": "2026-10-14"
+  },
+  {
+   "id_oferta": "OL-0063",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 28",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "programacion orientada a objetos, programación en Python, sql, Postgres, pruebas unitarias, devops, contenedores Docker, Amazon Web Services",
+   "publicada": "2026-09-25"
+  },
+  {
+   "id_oferta": "OL-0013",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 27",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "algoritmos, probabilidad, escritura técnica, pruebas unitarias",
+   "publicada": "2026-08-08"
+  },
+  {
+   "id_oferta": "OL-0035",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 14",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "algoritmos, PostgreSQL, estadistica, probabilidad, scikit-learn, visualización de datos, dashboards, K8s, Azure, Scrum",
+   "publicada": "2026-07-20"
+  },
+  {
+   "id_oferta": "OL-0142",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 07",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "google cloud, enrutamiento, pentesting, mysql, nosql",
+   "publicada": "2026-09-09"
+  },
+  {
+   "id_oferta": "OL-0077",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 06",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "siem, networking, enrutamiento, cloud computing, terraform, algoritmos, modelado de datos, metodologías ágiles",
+   "publicada": "2026-08-18"
+  },
+  {
+   "id_oferta": "OL-0070",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 04",
+   "nivel": "junior",
+   "ciudad": "Envigado",
+   "habilidades": "programación, reactjs, css, mongodb, SQL Server, Microsoft Azure",
+   "publicada": "2026-10-17"
+  },
+  {
+   "id_oferta": "OL-0150",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 06",
+   "nivel": "semi-senior",
+   "ciudad": "Remoto",
+   "habilidades": "Azure, nube, Cisco CCNA, java 17, programacion orientada a objetos, hacking ético, inglés intermedio",
+   "publicada": "2026-10-11"
+  },
+  {
+   "id_oferta": "OL-0053",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 25",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "programación, typescript, angular, terraform, nube",
+   "publicada": "2026-09-14"
+  },
+  {
+   "id_oferta": "OL-0126",
+   "cargo": "Practicante cloud",
+   "empresa": "Empresa simulada 10",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "google cloud, SCRUM, hacking ético, proactividad",
+   "publicada": "2026-08-19"
+  },
+  {
+   "id_oferta": "OL-0087",
+   "cargo": "Analista SOC",
+   "empresa": "Empresa simulada 25",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "pentesting, redes de datos, nube, Inglés B1, jira",
+   "publicada": "2026-07-06"
+  },
+  {
+   "id_oferta": "OL-0099",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 10",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "siem, enrutamiento, presentaciones, Inglés B1, Project management, SQL Server, mongodb",
+   "publicada": "2026-08-08"
+  },
+  {
+   "id_oferta": "OL-0014",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 16",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "c#, mysql, Consultas SQL, excel avanzado, conocimientos en estadística, inteligencia de negocios, trabajo en equipo, control de versiones Git, metodologías ágiles",
+   "publicada": "2026-09-22"
+  },
+  {
+   "id_oferta": "OL-0144",
+   "cargo": "Ingeniero de plataformas",
+   "empresa": "Empresa simulada 26",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "terraform, AWS, metodologías ágiles, tcp/ip, siem, hacking ético, Comunicación asertiva",
+   "publicada": "2026-10-07"
+  },
+  {
+   "id_oferta": "OL-0097",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 08",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "siem, networking, terraform",
+   "publicada": "2026-08-30"
+  },
+  {
+   "id_oferta": "OL-0136",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 30",
+   "nivel": "practicante",
+   "ciudad": "Envigado",
+   "habilidades": "contenedores Docker, git/GitHub, Cybersecurity, pentesting, Comunicación asertiva, pmp",
+   "publicada": "2026-08-11"
+  },
+  {
+   "id_oferta": "OL-0106",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 11",
+   "nivel": "junior",
+   "ciudad": "Envigado",
+   "habilidades": "seguridad informatica, seguridad informática, tcp/ip",
+   "publicada": "2026-08-29"
+  },
+  {
+   "id_oferta": "OL-0112",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 19",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "seguridad informática, networking, terraform, go, mysql",
+   "publicada": "2026-07-18"
+  },
+  {
+   "id_oferta": "OL-0024",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 16",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "algoritmos, c#, analisis de datos, ia generativa, Power BI, presentaciones",
+   "publicada": "2026-07-31"
+  },
+  {
+   "id_oferta": "OL-0151",
+   "cargo": "Ingeniero de plataformas",
+   "empresa": "Empresa simulada 04",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "Azure, metodologías ágiles, arquitectura de software, Networking, go, bases de datos, buena comunicación",
+   "publicada": "2026-07-22"
+  },
+  {
+   "id_oferta": "OL-0083",
+   "cargo": "Analista SOC",
+   "empresa": "Empresa simulada 25",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "iso 27001, Azure, Comunicación asertiva, mongodb",
+   "publicada": "2026-08-25"
+  },
+  {
+   "id_oferta": "OL-0066",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 27",
+   "nivel": "practicante",
+   "ciudad": "Envigado",
+   "habilidades": "algoritmos, angular, desarrollo web, nosql, ci/cd, google cloud, K8s, presentaciones",
+   "publicada": "2026-08-28"
+  },
+  {
+   "id_oferta": "OL-0138",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 26",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "google cloud, Amazon Web Services, metodología scrum, postgresql, escritura técnica, pmp, planeación",
+   "publicada": "2026-08-01"
+  },
+  {
+   "id_oferta": "OL-0001",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 04",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "poo, mysql, conocimientos en estadística, inteligencia de negocios, Power BI, licencia de conducción",
+   "publicada": "2026-10-09"
+  },
+  {
+   "id_oferta": "OL-0029",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 03",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "Python, postgresql, pandas, estadistica, ia generativa, inteligencia artificial, Inglés B1",
+   "publicada": "2026-08-05"
+  },
+  {
+   "id_oferta": "OL-0143",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 04",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "contenedores Docker, Azure, metodologías ágiles, networking, planeación",
+   "publicada": "2026-09-04"
+  },
+  {
+   "id_oferta": "OL-0036",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 25",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "programacion orientada a objetos, go, postgresql, mongodb, pandas, aprendizaje automático, dashboards, power bi, buena comunicación, Docker, Amazon Web Services",
+   "publicada": "2026-10-07"
+  },
+  {
+   "id_oferta": "OL-0117",
+   "cargo": "Practicante cloud",
+   "empresa": "Empresa simulada 19",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "google cloud, control de versiones Git, devops, networking, Redes, Pyhton, go, hacking ético, Postgres, mysql, liderazgo",
+   "publicada": "2026-10-13"
+  },
+  {
+   "id_oferta": "OL-0129",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 05",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "nube, metodología scrum, trabajo en equipo",
+   "publicada": "2026-09-26"
+  },
+  {
+   "id_oferta": "OL-0011",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 07",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "algoritmos, manejo de SQL, Estadística, deep learning, ML, tableau, Inglés B1, Comunicación asertiva, nube",
+   "publicada": "2026-09-13"
+  },
+  {
+   "id_oferta": "OL-0006",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 14",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "Java, modelado de datos, SQL Server, deep learning, inteligencia de negocios, presentaciones, nube, cloud computing",
+   "publicada": "2026-08-03"
+  },
+  {
+   "id_oferta": "OL-0085",
+   "cargo": "Analista SOC",
+   "empresa": "Empresa simulada 23",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "pentesting, redes de datos, trabajo en equipo, presentaciones, mongodb, metodología scrum",
+   "publicada": "2026-10-23"
+  },
+  {
+   "id_oferta": "OL-0003",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 03",
+   "nivel": "junior",
+   "ciudad": "Envigado",
+   "habilidades": "go, nosql, analisis de datos, scikit-learn, inteligencia artificial, inteligencia de negocios",
+   "publicada": "2026-08-07"
+  },
+  {
+   "id_oferta": "OL-0061",
+   "cargo": "Practicante de desarrollo",
+   "empresa": "Empresa simulada 24",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "java 17, typescript, devops, metodologías ágiles",
+   "publicada": "2026-10-16"
+  },
+  {
+   "id_oferta": "OL-0002",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 10",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "programación, scikit-learn, ia generativa, escritura técnica",
+   "publicada": "2026-10-21"
+  },
+  {
+   "id_oferta": "OL-0049",
+   "cargo": "Practicante de desarrollo",
+   "empresa": "Empresa simulada 25",
+   "nivel": "semi-senior",
+   "ciudad": "Bogotá",
+   "habilidades": "algoritmos, poo, PostgreSQL, ci/cd, aws, google cloud, presentaciones",
+   "publicada": "2026-08-10"
+  },
+  {
+   "id_oferta": "OL-0034",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 20",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "Consultas SQL, pandas, dashboards, buena comunicación",
+   "publicada": "2026-07-29"
+  },
+  {
+   "id_oferta": "OL-0004",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 28",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "Java SE, mongodb, r, Aprendizaje automático, inteligencia de negocios",
+   "publicada": "2026-09-15"
+  },
+  {
+   "id_oferta": "OL-0137",
+   "cargo": "Ingeniero DevOps junior",
+   "empresa": "Empresa simulada 11",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "google cloud, redes de datos, java 17, hacking ético, mysql, escritura técnica, Inglés B1",
+   "publicada": "2026-09-14"
+  },
+  {
+   "id_oferta": "OL-0120",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 29",
+   "nivel": "semi-senior",
+   "ciudad": "Envigado",
+   "habilidades": "contenedores Docker, programación en Python, modelado de datos",
+   "publicada": "2026-10-28"
+  },
+  {
+   "id_oferta": "OL-0047",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 08",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "c#, typescript, pruebas unitarias",
+   "publicada": "2026-07-01"
+  },
+  {
+   "id_oferta": "OL-0084",
+   "cargo": "Analista SOC",
+   "empresa": "Empresa simulada 20",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "iso 27001, siem, Networking, Comunicación asertiva, trabajo en equipo, pmp, jira",
+   "publicada": "2026-10-10"
+  },
+  {
+   "id_oferta": "OL-0098",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 11",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "iso 27001, Networking, K8s, escritura técnica, pmp, jira",
+   "publicada": "2026-07-21"
+  },
+  {
+   "id_oferta": "OL-0018",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 22",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "Python, modelado de datos, mysql, pandas, inteligencia de negocios, trabajo en equipo, contenedores Docker",
+   "publicada": "2026-10-28"
+  },
+  {
+   "id_oferta": "OL-0052",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 12",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "algoritmos, c#, React, mongodb, SCRUM, Azure, buena comunicación, trabajo en equipo",
+   "publicada": "2026-07-17"
+  },
+  {
+   "id_oferta": "OL-0050",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 11",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "c#, python, node.js, postgresql, Scrum",
+   "publicada": "2026-07-13"
+  },
+  {
+   "id_oferta": "OL-0020",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 29",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "poo, go, mongodb, PostgreSQL, probabilidad, scikit-learn, MS Power BI, escritura técnica, presentaciones, Gestión de proyectos",
+   "publicada": "2026-07-18"
+  },
+  {
+   "id_oferta": "OL-0059",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 26",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "algoritmos, c#, React.js, sql, metodologías ágiles, licencia de conducción",
+   "publicada": "2026-08-07"
+  },
+  {
+   "id_oferta": "OL-0012",
+   "cargo": "Analista de datos",
+   "empresa": "Empresa simulada 21",
+   "nivel": "junior",
+   "ciudad": "Bogotá",
+   "habilidades": "go, SQL, excel avanzado, aprendizaje automático, dashboards, English B2",
+   "publicada": "2026-07-19"
+  },
+  {
+   "id_oferta": "OL-0093",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 10",
+   "nivel": "junior",
+   "ciudad": "Itagüí",
+   "habilidades": "Ciberseguridad, enrutamiento, redes de datos, cloud computing, c#, escritura técnica, presentaciones, Project management, manejo de SQL, nosql",
+   "publicada": "2026-08-12"
+  },
+  {
+   "id_oferta": "OL-0082",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 03",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "siem, CCNA, metodologías ágiles",
+   "publicada": "2026-07-08"
+  },
+  {
+   "id_oferta": "OL-0058",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 07",
+   "nivel": "practicante",
+   "ciudad": "Itagüí",
+   "habilidades": "poo, node.js, mongodb, arquitectura de software, K8s, Azure, buena comunicación",
+   "publicada": "2026-08-22"
+  },
+  {
+   "id_oferta": "OL-0048",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 08",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "javascript, Comunicación asertiva",
+   "publicada": "2026-09-03"
+  },
+  {
+   "id_oferta": "OL-0038",
+   "cargo": "Practicante de analítica",
+   "empresa": "Empresa simulada 29",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "mysql, r, PowerBI",
+   "publicada": "2026-09-10"
+  },
+  {
+   "id_oferta": "OL-0076",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 14",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "python, ci/cd, git/GitHub",
+   "publicada": "2026-07-17"
+  },
+  {
+   "id_oferta": "OL-0145",
+   "cargo": "Practicante cloud",
+   "empresa": "Empresa simulada 20",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "Docker, devops",
+   "publicada": "2026-07-18"
+  },
+  {
+   "id_oferta": "OL-0133",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 30",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "algoritmos, bases de datos, modelado de datos",
+   "publicada": "2026-08-18"
+  },
+  {
+   "id_oferta": "OL-0094",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 01",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "seguridad informática, CCNA, tcp/ip, programacion orientada a objetos, programación",
+   "publicada": "2026-08-07"
+  },
+  {
+   "id_oferta": "OL-0054",
+   "cargo": "Desarrollador front-end",
+   "empresa": "Empresa simulada 23",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "typescript, nosql, K8s, terraform",
+   "publicada": "2026-08-21"
+  },
+  {
+   "id_oferta": "OL-0103",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 24",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "iso 27001, tcp/ip, programación",
+   "publicada": "2026-09-12"
+  },
+  {
+   "id_oferta": "OL-0090",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 27",
+   "nivel": "semi-senior",
+   "ciudad": "Bogotá",
+   "habilidades": "Cybersecurity, iso 27001, enrutamiento, c#, trabajo en equipo, Comunicación asertiva, manejo de SQL",
+   "publicada": "2026-07-01"
+  },
+  {
+   "id_oferta": "OL-0116",
+   "cargo": "Ingeniero de plataformas",
+   "empresa": "Empresa simulada 20",
+   "nivel": "semi-senior",
+   "ciudad": "Remoto",
+   "habilidades": "nube, AWS, metodologías ágiles, Java, c#, trabajo en equipo",
+   "publicada": "2026-10-16"
+  },
+  {
+   "id_oferta": "OL-0111",
+   "cargo": "Auditor de TI junior",
+   "empresa": "Empresa simulada 05",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "pentesting, hacking ético, Redes, Kubernetes, terraform, algoritmos, poo, Comunicación asertiva, trabajo en equipo",
+   "publicada": "2026-07-20"
+  },
+  {
+   "id_oferta": "OL-0088",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 06",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "iso 27001, siem, Networking, networking, c#, presentaciones",
+   "publicada": "2026-09-15"
+  },
+  {
+   "id_oferta": "OL-0028",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 07",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "algoritmos, mongodb, postgresql, excel avanzado, r, visualización de datos",
+   "publicada": "2026-10-11"
+  },
+  {
+   "id_oferta": "OL-0095",
+   "cargo": "Analista de seguridad",
+   "empresa": "Empresa simulada 05",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "seguridad informática, siem, redes de datos, programación, buena comunicación, Consultas SQL",
+   "publicada": "2026-08-08"
+  },
+  {
+   "id_oferta": "OL-0008",
+   "cargo": "Científico de datos junior",
+   "empresa": "Empresa simulada 07",
+   "nivel": "semi-senior",
+   "ciudad": "Itagüí",
+   "habilidades": "python, modelado de datos, r, scikit-learn, inteligencia artificial, dashboards, Comunicación asertiva",
+   "publicada": "2026-09-20"
+  },
+  {
+   "id_oferta": "OL-0015",
+   "cargo": "Analista BI",
+   "empresa": "Empresa simulada 09",
+   "nivel": "junior",
+   "ciudad": "Remoto",
+   "habilidades": "Pyhton, mongodb, estadistica, Machine Learning, inteligencia de negocios, MS Power BI",
+   "publicada": "2026-08-24"
+  },
+  {
+   "id_oferta": "OL-0057",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 30",
+   "nivel": "semi-senior",
+   "ciudad": "Medellín",
+   "habilidades": "PYTHON (deseable), html, nosql, ci/cd, nube, escritura técnica, siem, pmp, liderazgo",
+   "publicada": "2026-08-29"
+  },
+  {
+   "id_oferta": "OL-0130",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 27",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "cloud computing, arquitectura de software, go, mongodb",
+   "publicada": "2026-08-05"
+  },
+  {
+   "id_oferta": "OL-0073",
+   "cargo": "Desarrollador full stack",
+   "empresa": "Empresa simulada 30",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "programación en Python, devops, docker, Comunicación asertiva, Inglés B1",
+   "publicada": "2026-09-25"
+  },
+  {
+   "id_oferta": "OL-0100",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 04",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "iso 27001, terraform, google cloud, poo, planeación",
+   "publicada": "2026-09-30"
+  },
+  {
+   "id_oferta": "OL-0110",
+   "cargo": "Analista SOC",
+   "empresa": "Empresa simulada 15",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "pentesting, Cisco CCNA, terraform, google cloud, jira, mongodb",
+   "publicada": "2026-08-22"
+  },
+  {
+   "id_oferta": "OL-0092",
+   "cargo": "Practicante de ciberseguridad",
+   "empresa": "Empresa simulada 28",
+   "nivel": "practicante",
+   "ciudad": "Remoto",
+   "habilidades": "ciber seguridad, CCNA, Kubernetes",
+   "publicada": "2026-09-22"
+  },
+  {
+   "id_oferta": "OL-0135",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 14",
+   "nivel": "junior",
+   "ciudad": "Medellín",
+   "habilidades": "terraform, Microsoft Azure, pruebas unitarias, go, seguridad informatica, Comunicación asertiva",
+   "publicada": "2026-08-12"
+  },
+  {
+   "id_oferta": "OL-0134",
+   "cargo": "Administrador de infraestructura",
+   "empresa": "Empresa simulada 17",
+   "nivel": "practicante",
+   "ciudad": "Medellín",
+   "habilidades": "Microsoft Azure, google cloud, git/GitHub, networking, poo, Ciberseguridad, pentesting, mysql",
+   "publicada": "2026-07-13"
+  },
+  {
+   "id_oferta": "OL-0071",
+   "cargo": "Desarrollador backend",
+   "empresa": "Empresa simulada 15",
+   "nivel": "practicante",
+   "ciudad": "Bogotá",
+   "habilidades": "c#, programacion orientada a objetos, JavaScript, bases de datos, mysql, Git",
+   "publicada": "2026-07-20"
+  }
+ ]
+}

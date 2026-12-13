@@ -1,0 +1,189 @@
+{
+ "aviso": "Taxonomía de referencia de Kairo, inspirada en la estructura de ESCO (competencias y ocupaciones). Las etiquetas son propias.",
+ "escala": {
+  "0": "Sin evidencia",
+  "1": "Básico",
+  "2": "Intermedio",
+  "3": "Avanzado"
+ },
+ "competencias": [
+  {
+   "codigo": "PROG",
+   "nombre": "Programación",
+   "descripcion": "Escribir y depurar programas",
+   "sinonimos": [
+    "python",
+    "java",
+    "c#",
+    "programación",
+    "algoritmos",
+    "poo",
+    "programacion orientada a objetos",
+    "go"
+   ]
+  },
+  {
+   "codigo": "BD",
+   "nombre": "Bases de datos",
+   "descripcion": "Modelar y consultar datos",
+   "sinonimos": [
+    "sql",
+    "bases de datos",
+    "postgresql",
+    "mysql",
+    "modelado de datos",
+    "nosql",
+    "mongodb"
+   ]
+  },
+  {
+   "codigo": "EST",
+   "nombre": "Estadística y análisis",
+   "descripcion": "Analizar datos con métodos estadísticos",
+   "sinonimos": [
+    "estadística",
+    "análisis de datos",
+    "excel avanzado",
+    "pandas",
+    "r",
+    "probabilidad"
+   ]
+  },
+  {
+   "codigo": "ML",
+   "nombre": "Machine learning",
+   "descripcion": "Construir modelos predictivos",
+   "sinonimos": [
+    "machine learning",
+    "aprendizaje automático",
+    "scikit-learn",
+    "deep learning",
+    "inteligencia artificial",
+    "ia generativa"
+   ]
+  },
+  {
+   "codigo": "WEB",
+   "nombre": "Desarrollo web",
+   "descripcion": "Construir aplicaciones web",
+   "sinonimos": [
+    "javascript",
+    "react",
+    "html",
+    "css",
+    "desarrollo web",
+    "typescript",
+    "node.js",
+    "angular"
+   ]
+  },
+  {
+   "codigo": "RED",
+   "nombre": "Redes",
+   "descripcion": "Diseñar y operar redes",
+   "sinonimos": [
+    "redes",
+    "tcp/ip",
+    "ccna",
+    "enrutamiento",
+    "networking"
+   ]
+  },
+  {
+   "codigo": "SEG",
+   "nombre": "Seguridad",
+   "descripcion": "Proteger sistemas e información",
+   "sinonimos": [
+    "ciberseguridad",
+    "seguridad informática",
+    "pentesting",
+    "siem",
+    "iso 27001",
+    "hacking ético"
+   ]
+  },
+  {
+   "codigo": "NUBE",
+   "nombre": "Nube",
+   "descripcion": "Desplegar y operar servicios en la nube",
+   "sinonimos": [
+    "aws",
+    "azure",
+    "google cloud",
+    "nube",
+    "cloud computing",
+    "kubernetes",
+    "docker",
+    "terraform"
+   ]
+  },
+  {
+   "codigo": "ISW",
+   "nombre": "Ingeniería de software y ágil",
+   "descripcion": "Construir software con métodos y calidad",
+   "sinonimos": [
+    "scrum",
+    "git",
+    "pruebas unitarias",
+    "metodologías ágiles",
+    "ci/cd",
+    "arquitectura de software",
+    "devops"
+   ]
+  },
+  {
+   "codigo": "BI",
+   "nombre": "Visualización y BI",
+   "descripcion": "Comunicar datos con tableros",
+   "sinonimos": [
+    "power bi",
+    "tableau",
+    "visualización de datos",
+    "dashboards",
+    "inteligencia de negocios"
+   ]
+  },
+  {
+   "codigo": "COM",
+   "nombre": "Comunicación",
+   "descripcion": "Comunicar ideas con claridad",
+   "sinonimos": [
+    "comunicación asertiva",
+    "inglés",
+    "presentaciones",
+    "trabajo en equipo",
+    "escritura técnica"
+   ]
+  },
+  {
+   "codigo": "GP",
+   "nombre": "Gestión de proyectos",
+   "descripcion": "Planear y coordinar proyectos",
+   "sinonimos": [
+    "gestión de proyectos",
+    "pmp",
+    "planeación",
+    "liderazgo",
+    "jira"
+   ]
+  }
+ ],
+ "perfiles": [
+  {
+   "codigo": "DATOS",
+   "nombre": "Analista o científico de datos"
+  },
+  {
+   "codigo": "SOFT",
+   "nombre": "Desarrollador de software"
+  },
+  {
+   "codigo": "CIBER",
+   "nombre": "Especialista en ciberseguridad"
+  },
+  {
+   "codigo": "CLOUD",
+   "nombre": "Ingeniero cloud y DevOps"
+  }
+ ]
+}
