@@ -389,7 +389,7 @@ def main(seed: int = 42, out: Path = OUT) -> None:
         "api-mercado-laboral": generar_mercado(rng),
     }
     for nombre, contenido in fuentes.items():
-        (out / f"{nombre}.json").write_text(json.dumps(contenido, ensure_ascii=False, indent=1), encoding="utf-8")
+        (out / f"{nombre}.json").write_bytes(json.dumps(contenido, ensure_ascii=False, indent=1).encode("utf-8"))  # LF en todo SO
     print(f"Fuentes simuladas generadas en {out} (semilla {seed}).")
 
 
