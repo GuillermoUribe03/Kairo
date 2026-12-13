@@ -16,5 +16,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 RUN python run.py --solo-pipeline
 COPY --from=frontend /app/frontend/dist ./frontend/dist
+# El snapshot (respaldo si la API falla) se genera en esta etapa: se copia dentro de dist.
+RUN cp -r frontend/public/snapshot frontend/dist/snapshot
 EXPOSE 8000
 CMD ["python", "-m", "uvicorn", "kairo.api.main:app", "--host", "0.0.0.0", "--port", "8000"]

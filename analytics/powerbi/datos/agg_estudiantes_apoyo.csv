@@ -1,0 +1,68 @@
+﻿id,semestre,perfil,afinidad,horas,motivos,prioridad
+EST-0065,6,DATOS,0.375,4.0,afinidad con su perfil de 38%; solo 4 h/semana; trabaja y tiene hogar a cargo,0.935
+EST-0188,5,CIBER,0.3542,3.0,afinidad con su perfil de 35%; solo 3 h/semana,0.846
+EST-0021,5,DATOS,0.4821,2.0,afinidad con su perfil de 48%; solo 2 h/semana; trabaja y tiene hogar a cargo,0.818
+EST-0097,7,CIBER,0.5208,1.0,afinidad con su perfil de 52%; solo 1 h/semana; trabaja y tiene hogar a cargo,0.799
+EST-0142,5,CLOUD,0.4783,1.0,afinidad con su perfil de 48%; solo 1 h/semana,0.722
+EST-0189,7,SOFT,0.5,0.0,afinidad con su perfil de 50%; solo 0 h/semana,0.72
+EST-0020,5,DATOS,0.375,8.0,afinidad con su perfil de 38%,0.675
+EST-0172,6,CIBER,0.3958,9.0,afinidad con su perfil de 40%,0.664
+EST-0153,6,DATOS,0.5536,2.0,afinidad con su perfil de 55%; solo 2 h/semana,0.656
+EST-0046,5,CIBER,0.3958,8.0,afinidad con su perfil de 40%,0.654
+EST-0064,5,CIBER,0.3958,6.0,afinidad con su perfil de 40%,0.654
+EST-0069,5,CIBER,0.3958,6.0,afinidad con su perfil de 40%,0.654
+EST-0180,5,CLOUD,0.413,7.0,afinidad con su perfil de 41%,0.637
+EST-0071,10,DATOS,0.6429,0.0,solo 0 h/semana,0.607
+EST-0060,5,DATOS,0.4464,7.0,afinidad con su perfil de 45%,0.604
+EST-0187,7,CLOUD,0.7174,2.0,solo 2 h/semana; trabaja y tiene hogar a cargo; sin perfil definido,0.603
+EST-0169,6,CIBER,0.4583,6.0,afinidad con su perfil de 46%,0.602
+EST-0093,6,CLOUD,0.6087,0.0,solo 0 h/semana; sin perfil definido,0.601
+EST-0111,5,SOFT,0.6,4.0,solo 4 h/semana,0.6
+EST-0127,5,SOFT,0.46,13.0,afinidad con su perfil de 46%; sin perfil definido,0.59
+EST-0118,5,DATOS,0.4643,9.0,afinidad con su perfil de 46%,0.586
+EST-0015,5,SOFT,0.48,9.0,afinidad con su perfil de 48%,0.57
+EST-0090,5,SOFT,0.48,11.0,afinidad con su perfil de 48%,0.57
+EST-0036,5,DATOS,0.4821,8.0,afinidad con su perfil de 48%,0.568
+EST-0157,5,DATOS,0.4821,7.0,afinidad con su perfil de 48%,0.568
+EST-0014,6,SOFT,0.5,6.0,afinidad con su perfil de 50%,0.56
+EST-0106,6,DATOS,0.5,10.0,afinidad con su perfil de 50%,0.56
+EST-0146,6,CIBER,0.5,10.0,afinidad con su perfil de 50%,0.56
+EST-0026,5,DATOS,0.5,8.0,afinidad con su perfil de 50%,0.55
+EST-0033,5,CLOUD,0.5,13.0,afinidad con su perfil de 50%,0.55
+EST-0067,5,DATOS,0.5,6.0,afinidad con su perfil de 50%,0.55
+EST-0173,5,CLOUD,0.5,6.0,afinidad con su perfil de 50%; sin perfil definido,0.55
+EST-0054,8,CIBER,0.6875,0.0,solo 0 h/semana,0.542
+EST-0004,6,CIBER,0.5208,5.0,afinidad con su perfil de 52%,0.539
+EST-0050,6,CLOUD,0.6304,7.0,trabaja y tiene hogar a cargo,0.53
+EST-0101,8,SOFT,0.8,0.0,solo 0 h/semana; trabaja y tiene hogar a cargo,0.53
+EST-0012,10,CIBER,0.7292,4.0,solo 4 h/semana,0.521
+EST-0158,5,SOFT,0.68,4.0,solo 4 h/semana,0.52
+EST-0182,9,SOFT,0.82,1.0,solo 1 h/semana; trabaja y tiene hogar a cargo,0.52
+EST-0042,7,CIBER,0.5625,8.0,afinidad con su perfil de 56%,0.508
+EST-0085,5,CLOUD,0.5435,8.0,afinidad con su perfil de 54%,0.507
+EST-0099,7,CLOUD,0.7174,4.0,solo 4 h/semana,0.503
+EST-0137,5,DATOS,0.5536,12.0,afinidad con su perfil de 55%,0.496
+EST-0047,8,CIBER,0.6875,5.0,trabaja y tiene hogar a cargo,0.493
+EST-0145,6,SOFT,0.58,11.0,afinidad con su perfil de 58%,0.48
+EST-0091,6,CIBER,0.5833,8.0,afinidad con su perfil de 58%,0.477
+EST-0070,7,SOFT,0.76,4.0,solo 4 h/semana,0.46
+EST-0103,9,SOFT,0.88,2.0,solo 2 h/semana; trabaja y tiene hogar a cargo,0.46
+EST-0049,7,DATOS,0.7321,5.0,trabaja y tiene hogar a cargo,0.438
+EST-0078,9,CLOUD,0.8043,4.0,solo 4 h/semana,0.436
+EST-0138,10,SOFT,0.82,3.0,solo 3 h/semana,0.43
+EST-0023,9,DATOS,0.7679,6.0,trabaja y tiene hogar a cargo,0.422
+EST-0102,7,SOFT,0.8,3.0,solo 3 h/semana,0.42
+EST-0032,8,CLOUD,0.913,0.0,solo 0 h/semana; trabaja y tiene hogar a cargo,0.417
+EST-0181,7,SOFT,0.76,6.0,trabaja y tiene hogar a cargo,0.41
+EST-0022,9,CLOUD,0.8478,0.0,solo 0 h/semana,0.392
+EST-0081,9,SOFT,0.88,3.0,solo 3 h/semana,0.36
+EST-0150,6,CLOUD,0.7174,6.0,sin perfil definido,0.343
+EST-0028,9,CLOUD,0.8478,10.0,trabaja y tiene hogar a cargo,0.342
+EST-0018,9,SOFT,0.9,4.0,solo 4 h/semana; sin perfil definido,0.34
+EST-0200,6,CLOUD,0.7391,10.0,sin perfil definido,0.321
+EST-0074,9,CLOUD,0.8696,9.0,trabaja y tiene hogar a cargo,0.32
+EST-0034,8,SOFT,0.84,9.0,sin perfil definido,0.24
+EST-0072,8,SOFT,0.86,8.0,sin perfil definido,0.22
+EST-0083,9,SOFT,0.9,12.0,sin perfil definido,0.19
+EST-0105,8,CLOUD,0.8913,6.0,sin perfil definido,0.189
+EST-0009,7,CIBER,0.9167,9.0,sin perfil definido,0.153

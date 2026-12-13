@@ -98,6 +98,8 @@ class Recomendador:
             etapa = self.estrategia.ajuste_etapa(act)
             modalidad, razon_mod = ajuste_modalidad(estudiante, act)
             carga, excede = ajuste_carga(estudiante, act)
+            if excede and act.fecha is not None:
+                continue  # un evento con fecha fija no se puede aplazar: si no cabe, no se recomienda
             rec = Recomendacion(
                 id_actividad=act.id, nombre=act.nombre, tipo=act.tipo, proveedor=act.proveedor, modalidad=act.modalidad,
                 horario_fijo=act.horario_fijo, horas_semana=act.horas_semana, semanas=act.semanas, costo_cop=act.costo_cop, fecha=act.fecha,
@@ -122,8 +124,8 @@ class Recomendador:
             elegidas = self._diversificar(evaluadas, n - len(reservadas), previas=reservadas)
         else:
             elegidas = evaluadas[: n - len(reservadas)]
-        self._planificar(estudiante, reservadas + elegidas)  # los encuentros con expertos (2 h) entran primero al plan
-        return sorted(reservadas + elegidas, key=lambda r: (-r.puntaje, r.id_actividad))
+        finales = self._planificar(estudiante, reservadas + elegidas)
+        return sorted(finales, key=lambda r: (-r.puntaje, r.id_actividad))
 
     def _diversificar(self, ordenadas: list[Recomendacion], n: int, previas: list[Recomendacion] | None = None) -> list[Recomendacion]:
         """Selección voraz: cada actividad extra que favorece al mismo perfil pierde 25 %."""
@@ -147,16 +149,24 @@ class Recomendador:
             restantes.remove(mejor)
         return elegidas
 
-    def _planificar(self, estudiante: Estudiante, recs: list[Recomendacion]) -> None:
-        """Arma un plan que cabe en las horas semanales: lo que no cabe pasa al siguiente semestre."""
+    def _planificar(self, estudiante: Estudiante, recs: list[Recomendacion]) -> list[Recomendacion]:
+        """Arma un plan que cabe en las horas semanales.
+
+        Primero entran los eventos con fecha fija (no habrá otra edición); si uno ya no cabe, se descarta.
+        Después, las actividades flexibles: las que no caben pasan al siguiente semestre.
+        """
         libres = estudiante.horas_disponibles
-        for r in recs:
+        finales: list[Recomendacion] = []
+        for r in sorted(recs, key=lambda r: r.fecha is None):  # estable: fechadas primero, mismo orden relativo
             if r.periodo == "intersemestral":
-                continue
-            if r.horas_semana <= libres:
+                finales.append(r)
+            elif r.horas_semana <= libres:
                 libres -= r.horas_semana
-            else:
+                finales.append(r)
+            elif r.fecha is None:
                 r.periodo = "siguiente_semestre"
+                finales.append(r)
+        return finales
 
     def _razones(self, est: Estudiante, r: Recomendacion, razon_mod: str | None, excede: bool) -> list[str]:
         razones = []

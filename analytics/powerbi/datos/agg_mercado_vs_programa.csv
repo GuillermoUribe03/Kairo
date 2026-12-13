@@ -1,0 +1,13 @@
+﻿competencia,nombre,demanda_mercado,formacion_programa
+PROG,Programación,0.6842,1.0
+BD,Bases de datos,0.5461,0.6667
+NUBE,Nube,0.4934,0.25
+ISW,Ingeniería de software y ágil,0.4671,1.0
+COM,Comunicación,0.4474,0.9167
+RED,Redes,0.3816,0.5833
+SEG,Seguridad,0.3618,0.3333
+EST,Estadística y análisis,0.2237,0.6667
+BI,Visualización y BI,0.2039,0.1667
+GP,Gestión de proyectos,0.1908,0.6667
+WEB,Desarrollo web,0.1776,0.5
+ML,Machine learning,0.1513,0.1667

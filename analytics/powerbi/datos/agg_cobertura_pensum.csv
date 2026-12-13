@@ -1,0 +1,30 @@
+﻿perfil,nombre_perfil,cobertura_perfil,competencia,nombre,requerido,pensum,brecha
+SOFT,Desarrollador de software,0.9,PROG,Programación,3.0,3.0,0.0
+SOFT,Desarrollador de software,0.9,ISW,Ingeniería de software y ágil,2.5,3.0,0.0
+SOFT,Desarrollador de software,0.9,BD,Bases de datos,2.0,2.0,0.0
+SOFT,Desarrollador de software,0.9,WEB,Desarrollo web,2.0,1.5,0.5
+SOFT,Desarrollador de software,0.9,NUBE,Nube,1.5,0.75,0.75
+SOFT,Desarrollador de software,0.9,COM,Comunicación,1.0,2.75,0.0
+SOFT,Desarrollador de software,0.9,GP,Gestión de proyectos,0.5,2.0,0.0
+CLOUD,Ingeniero cloud y DevOps,0.8478,NUBE,Nube,2.5,0.75,1.75
+CLOUD,Ingeniero cloud y DevOps,0.8478,ISW,Ingeniería de software y ágil,2.0,3.0,0.0
+CLOUD,Ingeniero cloud y DevOps,0.8478,BD,Bases de datos,1.5,2.0,0.0
+CLOUD,Ingeniero cloud y DevOps,0.8478,PROG,Programación,1.5,3.0,0.0
+CLOUD,Ingeniero cloud y DevOps,0.8478,RED,Redes,1.5,1.75,0.0
+CLOUD,Ingeniero cloud y DevOps,0.8478,COM,Comunicación,1.0,2.75,0.0
+CLOUD,Ingeniero cloud y DevOps,0.8478,SEG,Seguridad,1.0,1.0,0.0
+CLOUD,Ingeniero cloud y DevOps,0.8478,GP,Gestión de proyectos,0.5,2.0,0.0
+CIBER,Especialista en ciberseguridad,0.7083,RED,Redes,3.0,1.75,1.25
+CIBER,Especialista en ciberseguridad,0.7083,SEG,Seguridad,3.0,1.0,2.0
+CIBER,Especialista en ciberseguridad,0.7083,COM,Comunicación,1.5,2.75,0.0
+CIBER,Especialista en ciberseguridad,0.7083,PROG,Programación,1.5,3.0,0.0
+CIBER,Especialista en ciberseguridad,0.7083,BD,Bases de datos,1.0,2.0,0.0
+CIBER,Especialista en ciberseguridad,0.7083,GP,Gestión de proyectos,1.0,2.0,0.0
+CIBER,Especialista en ciberseguridad,0.7083,NUBE,Nube,1.0,0.75,0.25
+DATOS,Analista o científico de datos,0.6786,BD,Bases de datos,2.5,2.0,0.5
+DATOS,Analista o científico de datos,0.6786,BI,Visualización y BI,2.5,0.5,2.0
+DATOS,Analista o científico de datos,0.6786,EST,Estadística y análisis,2.5,2.0,0.5
+DATOS,Analista o científico de datos,0.6786,PROG,Programación,2.5,3.0,0.0
+DATOS,Analista o científico de datos,0.6786,ML,Machine learning,2.0,0.5,1.5
+DATOS,Analista o científico de datos,0.6786,COM,Comunicación,1.5,2.75,0.0
+DATOS,Analista o científico de datos,0.6786,NUBE,Nube,0.5,0.75,0.0

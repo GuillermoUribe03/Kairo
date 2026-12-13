@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import shutil
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 
 import pandas as pd
@@ -31,13 +32,13 @@ def exportar_powerbi(ruta_db: Path, destino: Path = config.POWERBI_DIR) -> list[
     salida = destino / "datos"
     salida.mkdir(parents=True, exist_ok=True)
     archivos = []
-    with sqlite3.connect(ruta_db) as con:
+    with closing(sqlite3.connect(ruta_db)) as con, con:
         for t in TABLAS_POWERBI:
             df = pd.read_sql_query(f'SELECT * FROM "{t}"', con)  # noqa: S608
             if t == "fact_historial":
                 df = df.drop(columns=["nota"])  # Power BI del director no necesita notas individuales
             ruta = salida / f"{t}.csv"
-            df.to_csv(ruta, index=False, encoding="utf-8-sig")
+            df.to_csv(ruta, index=False, encoding="utf-8-sig", lineterminator="\n")
             archivos.append(ruta)
     return archivos
 
@@ -65,6 +66,22 @@ def exportar_snapshot(ruta_db: Path, destino: Path = config.SNAPSHOT_DIR) -> int
     return len(lista)
 
 
+def exportar_metricas_director(ruta_db: Path, destino: Path = config.POWERBI_DIR) -> None:
+    """Métricas agregadas que calcula el motor (para no reimplementarlas en DAX)."""
+    repo = RepositorioSQLite(ruta_db)
+    director = s.ServicioDirector(repo, MotorKairo(repo.catalogo()))
+    salida = destino / "datos"
+    filas = [{"perfil": c["perfil"], "nombre_perfil": c["nombre"], "cobertura_perfil": c["cobertura"], **d} for c in director.cobertura_pensum() for d in c["detalle"]]
+    tablas = {
+        "agg_cobertura_pensum": pd.DataFrame(filas),
+        "agg_mercado_vs_programa": pd.DataFrame(director.mercado_vs_programa()),
+        "agg_estudiantes_apoyo": pd.DataFrame([{**a, "motivos": "; ".join(a["motivos"])} for a in director.estudiantes_apoyo(n=200)]),
+    }
+    for nombre, df in tablas.items():
+        df.to_csv(salida / f"{nombre}.csv", index=False, encoding="utf-8-sig", lineterminator="\n")
+
+
 def exportar_todo(ruta_db: Path = config.WAREHOUSE_PATH) -> None:
     exportar_powerbi(ruta_db)
+    exportar_metricas_director(ruta_db)
     exportar_snapshot(ruta_db)

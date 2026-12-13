@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import sqlite3
 from collections import defaultdict
+from contextlib import closing
 from datetime import date
 from functools import cached_property
 from pathlib import Path
@@ -37,11 +38,11 @@ class RepositorioSQLite:
         self.ruta = Path(ruta)
 
     def tabla(self, nombre: str) -> pd.DataFrame:
-        with sqlite3.connect(self.ruta) as con:
+        with closing(sqlite3.connect(self.ruta)) as con, con:
             return pd.read_sql_query(f'SELECT * FROM "{nombre}"', con)  # noqa: S608 (nombre interno, no viene del usuario)
 
     def tablas(self) -> list[str]:
-        with sqlite3.connect(self.ruta) as con:
+        with closing(sqlite3.connect(self.ruta)) as con, con:
             return [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name")]
 
     @cached_property

@@ -11,6 +11,7 @@ import logging
 import sqlite3
 import time
 from abc import ABC, abstractmethod
+from contextlib import closing
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -157,7 +158,7 @@ class PasoCargar(Paso):
         ctx.ruta_almacen.parent.mkdir(parents=True, exist_ok=True)
         if ctx.ruta_almacen.exists():
             ctx.ruta_almacen.unlink()
-        with sqlite3.connect(ctx.ruta_almacen) as con:
+        with closing(sqlite3.connect(ctx.ruta_almacen)) as con, con:
             for nombre, filas in ctx.tablas.items():
                 pd.DataFrame(filas).to_sql(nombre, con, index=False)
             pd.DataFrame(ctx.reporte.resumen()).to_sql("calidad_fuente", con, index=False)
@@ -191,7 +192,7 @@ class PasoHechosAnaliticos(Paso):
                              "periodo": r["periodo"], "perfil_beneficiado": r["perfil_beneficiado"]})
             for b in ruta["objetivo"]["brecha"]:
                 brechas.append({"id_estudiante": est.id, "perfil": obj, "competencia": b["competencia"], "falta": b["falta"]})
-        with sqlite3.connect(ctx.ruta_almacen) as con:
+        with closing(sqlite3.connect(ctx.ruta_almacen)) as con, con:
             pd.DataFrame(niveles).to_sql("fact_nivel_competencia", con, index=False)
             pd.DataFrame(afin).to_sql("fact_afinidad", con, index=False)
             pd.DataFrame(recs).to_sql("fact_recomendacion", con, index=False)

@@ -18,6 +18,8 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 | BIT-012 | 2026-12-13 | 2 | El generador no simula que un estudiante repita una asignatura reprobada | Aceptado como limitación |
 | BIT-013 | 2026-12-13 | 4 | Una prueba esperaba coincidencia "por contenido" y salía "difusa" | Resuelto |
 | BIT-014 | 2026-12-13 | 1 | `run.py` creaba otro entorno virtual dentro de CI y Docker | Resuelto |
+| BIT-015 | 2026-12-13 | 5 | La API dejaba bloqueado `kairo.db` en Windows | Resuelto |
+| BIT-016 | 2026-12-13 | 5 | Revisión de Codex: privacidad de empresas, eventos fechados y Docker | Resuelto |
 
 ## BIT-001: Inicio del modo autónomo
 - **Fecha:** 2026-12-13    **Fase:** 0    **Estado:** Aceptado como limitación
@@ -148,3 +150,21 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 - **Problema:** `run.py` crea `.venv` si no se está ejecutando dentro de él; en GitHub Actions y Docker las dependencias ya están instaladas.
 - **Decisión:** se omite el entorno si existen las variables `CI` o `KAIRO_SIN_VENV`.
 - **Lección:** el comando único debe funcionar igual en la máquina del humano, en CI y en un contenedor.
+
+## BIT-015: La API dejaba bloqueado `kairo.db` en Windows
+- **Fecha:** 2026-12-13    **Fase:** 5    **Estado:** Resuelto
+- **Tipo:** entorno
+- **Problema:** con el servidor encendido, `python run.py --solo-pipeline` fallaba con `PermissionError: [WinError 32]` al reescribir el almacén.
+- **Causa:** `with sqlite3.connect(...)` confirma la transacción, pero **no cierra** la conexión; en Windows un archivo abierto no se puede borrar.
+- **Decisión:** `with closing(sqlite3.connect(...)) as con, con:` en el pipeline, el repositorio y la exportación.
+- **Resultado:** el pipeline se puede volver a correr sin apagar la API.
+- **Lección:** el administrador de contexto de `sqlite3` no hace lo que su nombre sugiere; conviene leer la documentación.
+
+## BIT-016: Revisión de Codex de las fases 1 a 5 (privacidad, eventos y Docker)
+- **Fecha:** 2026-12-13    **Fase:** 5    **Estado:** Resuelto
+- **Tipo:** colaboración entre agentes
+- **Problema:** Codex encontró 4 DEBE: la vista de empresas exponía el semestre, el interés y la modalidad; el umbral de nivel 1 borraba niveles parciales de la coincidencia; Docker servía el frontend sin snapshot; los eventos con fecha fija se aplazaban a un periodo en el que no existen.
+- **Decisión:** proyección mínima para empresas (banda de avance) con prueba de claves permitidas; niveles parciales en el cálculo; snapshot copiado en `dist`; eventos fechados primero en el plan y descartados si no caben. Una observación DEBERÍA (redondeo de la frecuencia) se escala al humano.
+- **Resultado:** 115 pruebas en verde; ningún evento queda fuera de "este semestre" en `fact_recomendacion`.
+- **Relacionado:** mensajes 05 y 06 de `docs/colaboracion/mensajes/`.
+- **Lección:** la privacidad no es solo filtrar quién aparece, también qué campos se muestran.

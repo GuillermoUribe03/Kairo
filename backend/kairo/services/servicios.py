@@ -180,7 +180,17 @@ class ServicioDirector(BaseServicio):
 
 # ---------------------------------------------------------------------------
 class ServicioEmpresas(BaseServicio):
-    """Solo estudiantes con consentimiento (Ley 1581 de 2012), solo competencias y logros: nunca notas."""
+    """Solo estudiantes con consentimiento (Ley 1581 de 2012), solo competencias y logros: nunca notas.
+
+    Minimización de datos: no se comparten el semestre exacto, el interés declarado, la modalidad,
+    las horas ni la situación laboral o de hogar. Solo una banda de avance.
+    """
+
+    CAMPOS_PERMITIDOS = frozenset({"id", "avance", "competencias", "afinidades", "certificaciones", "retos"})
+
+    @staticmethod
+    def banda_avance(semestre: int) -> str:
+        return "Semestres 5 a 7 (prácticas)" if semestre < 8 else "Semestres 8 a 10 (por graduarse)"
 
     def talento(self) -> list[dict]:
         filas = []
@@ -191,12 +201,11 @@ class ServicioEmpresas(BaseServicio):
             afin = self.motor.afinidades(niv)
             completadas = [self.cat.actividades[a] for a in est.actividades_completadas if a in self.cat.actividades]
             filas.append({
-                "id": est.id, "semestre": est.semestre, "interes": est.interes,
-                "competencias": {c: n for c, n in niv.items() if n >= 1.0},
+                "id": est.id, "avance": self.banda_avance(est.semestre),
+                "competencias": {c: n for c, n in niv.items() if n > 0},  # niveles parciales cuentan; el umbral es solo visual
                 "afinidades": afin,
                 "certificaciones": [a.nombre for a in completadas if a.tipo in ("certificacion", "diplomado")],
                 "retos": [a.nombre for a in completadas if a.tipo == "reto"],
-                "modalidad_preferida": est.modalidad_preferida,
             })
         return sorted(filas, key=lambda f: -max(f["afinidades"].values()))
 

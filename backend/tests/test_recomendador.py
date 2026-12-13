@@ -176,3 +176,12 @@ def test_fabrica_de_estrategias():
 def test_fecha_corte_filtra_eventos(catalogo):
     rec = Recomendador(EstrategiaConsolidacion(), {}, {}, date(2028, 1, 1))
     assert "CHARLA-Z" not in {a.id for a in rec.candidatas(estudiante(), catalogo.actividades)}
+
+
+def test_eventos_con_fecha_fija_no_se_aplazan(catalogo):
+    """Un evento fechado no tiene otra edición: nunca va al intersemestral ni al siguiente semestre."""
+    for horas in (0, 1, 2, 3):
+        est = estudiante(semestre=3, interes=None, horas=horas)
+        for r in recomendar(catalogo, est, objetivo=None, etapa="exploracion"):
+            if r.fecha is not None:
+                assert r.periodo == "este_semestre", (horas, r.id_actividad, r.periodo)

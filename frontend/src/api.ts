@@ -4,7 +4,8 @@
 import { useEffect, useState } from "react";
 
 export type Fuente = "api" | "snapshot";
-const MODO = (import.meta.env.VITE_DATA_MODE as string | undefined) ?? "auto";
+// En GitHub Pages (vite build --mode pages) no hay backend: se usa el snapshot directamente.
+const MODO = (import.meta.env.VITE_DATA_MODE as string | undefined) ?? (import.meta.env.MODE === "pages" ? "snapshot" : "auto");
 const BASE = import.meta.env.BASE_URL;
 let apiCaida = MODO === "snapshot";
 const oyentes = new Set<(f: Fuente) => void>();

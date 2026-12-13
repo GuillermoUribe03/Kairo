@@ -57,6 +57,14 @@ def test_empresas_solo_ven_consentimiento_y_nunca_notas(cliente):
     assert len(datos["talento"]) == datos["privacidad"]["con_consentimiento"]
     texto = str(datos["talento"]).lower()
     assert "nota" not in texto and "promedio" not in texto
+    from kairo.services.servicios import ServicioEmpresas
+    for t in datos["talento"]:
+        assert set(t) <= ServicioEmpresas.CAMPOS_PERMITIDOS  # minimización: nada fuera de lo autorizado
+
+
+def test_empresas_conservan_niveles_parciales(cliente):
+    talento = cliente.get("/api/empresas/resumen").json()["talento"]
+    assert any(0 < n < 1 for t in talento for n in t["competencias"].values())
 
 
 @pytest.mark.parametrize("rol", ["director", "academias", "expertos", "admin"])
