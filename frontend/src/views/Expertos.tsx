@@ -28,7 +28,7 @@ export default function Expertos() {
               <div className="tiny muted">{e.experto} · {e.competencias.join(", ")}</div>
               <Barra etiqueta="Interés / cupos" valor={Math.min(1, e.ocupacion_proyectada ?? 0)} texto={`${e.interes_proyectado} / ${e.cupos}`}
                 color={(e.ocupacion_proyectada ?? 0) > 1 ? "var(--accent)" : "var(--p-cloud)"} />
-              {(e.ocupacion_proyectada ?? 0) > 1 && <span className="chip ambar">Demanda supera los cupos ({pct(e.ocupacion_proyectada)}): considera otra sesión</span>}
+              {(e.ocupacion_proyectada ?? 0) > 1 && <span className="chip ambar" style={{ whiteSpace: "normal" }}>Demanda supera los cupos ({pct(e.ocupacion_proyectada)}): considera otra sesión</span>}
             </article>
           ))}
         </div>

@@ -228,7 +228,9 @@ class ServicioAcademias(BaseServicio):
         oferta_por_comp = Counter(c for a in self.cat.actividades.values() for c in a.aportes)
         br = self.repo.tabla("fact_brecha").groupby("competencia")["id_estudiante"].nunique().to_dict()
         sin_oferta = sorted([{"competencia": c, "nombre": x.nombre, "estudiantes_con_brecha": int(br.get(c, 0)), "actividades_que_la_cubren": oferta_por_comp.get(c, 0)}
-                             for c, x in self.cat.competencias.items()], key=lambda f: (f["actividades_que_la_cubren"] - f["estudiantes_con_brecha"] / 20))
+                             for c, x in self.cat.competencias.items()],
+                            # prioridad = estudiantes con brecha por cada actividad que la cubre (+1 para no dividir por cero)
+                            key=lambda f: -f["estudiantes_con_brecha"] / (f["actividades_que_la_cubren"] + 1))
         return {"catalogo": sorted(catalogo, key=lambda f: -f["demanda_proyectada"]), "oportunidades": sin_oferta[:6],
                 "aviso": "Demanda proyectada = estudiantes a quienes Kairo recomienda la actividad. Datos SIMULADOS."}
 

@@ -12,9 +12,9 @@ api-encuestas,estudiante sin encuesta (valores por defecto),respuesta,imputado,9
 api-encuestas,"horas fuera de rango [0, 60]",horas_semana_disponibles,imputado,2,80
 api-eventos,fecha en formato distinto a ISO 8601,fecha,corregido,11,02/10/2026 → 2026-10-02
 api-eventos,nombre de competencia sin normalizar,competencias,corregido,1,análisis de datos → EST
-api-mercado-laboral,habilidad normalizada (contenido),habilidades,corregido,66,buena comunicación → COM
+api-mercado-laboral,habilidad normalizada (contenido),habilidades,corregido,69,buena comunicación → COM
 api-mercado-laboral,habilidad sin equivalente en la taxonomía,habilidades,no_mapeado,29,K8s
-api-mercado-laboral,habilidad normalizada (difusa),habilidades,corregido,9,PowerBI → BI
+api-mercado-laboral,habilidad normalizada (difusa),habilidades,corregido,6,reactjs → WEB
 api-oferta-formativa,duración en unidades distintas (semanas/meses),duracion,corregido,17,6 meses → 260 h
 api-oferta-formativa,nombre de competencia sin normalizar,competencias,corregido,5,Análisis de datos → EST
 api-oferta-formativa,campo vacío: dedicación semanal,dedicacion_semanal_horas,imputado,5,OF-09
