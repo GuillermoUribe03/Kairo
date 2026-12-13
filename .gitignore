@@ -1,0 +1,79 @@
+# ============================================================
+# Kairo: .gitignore
+# ============================================================
+
+# --- Agentes de IA e instrucciones (solo locales) -----------
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.claude/
+.codex/
+**/skills/
+*.skill
+.mcp.json
+
+# --- Documentos privados -------------------------------------
+privado/
+*.pdf
+!docs/**/*.pdf
+
+# --- Secretos y credenciales ---------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials*.json
+auth.json
+service-account*.json
+
+# --- Python --------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Node / frontend -----------------------------------------
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-error.log*
+
+# --- Datos y bases locales -----------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+data/raw/
+data/tmp/
+
+# --- Power BI ------------------------------------------------
+*.pbix.bak
+analytics/powerbi/.pbi/localSettings.json
+analytics/powerbi/**/cache.abf
+
+# --- Docker --------------------------------------------------
+docker-compose.override.yml
+
+# --- Sistema operativo y editores ----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
