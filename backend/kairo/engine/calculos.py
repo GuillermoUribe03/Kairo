@@ -106,8 +106,10 @@ def derivar_requisitos(ofertas: Iterable[OfertaLaboral], perfiles: Iterable[str]
         for o in lista:
             for comp in o.requeridos:
                 conteo[comp] += 1
-        frec = {c: round(k / n, 3) for c, k in conteo.items()} if n else {}
-        req = {c: redondear_medio(reglas.NIVEL_MAXIMO * f) for c, f in frec.items() if f >= reglas.UMBRAL_FRECUENCIA}
+        exacta = {c: k / n for c, k in conteo.items()} if n else {}
+        # el nivel se calcula con la proporción exacta; el redondeo a 3 decimales es solo para mostrarla
+        req = {c: redondear_medio(reglas.NIVEL_MAXIMO * f) for c, f in exacta.items() if f >= reglas.UMBRAL_FRECUENCIA}
+        frec = {c: round(f, 3) for c, f in exacta.items()}
         req = {c: v for c, v in req.items() if v > 0}
         resultado[p] = RequisitosPerfil(p, n, frec, req)
     return resultado

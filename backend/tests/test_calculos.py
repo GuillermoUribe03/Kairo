@@ -67,3 +67,10 @@ def test_perfil_sin_ofertas_no_exige_nada():
 @pytest.mark.parametrize(("semestre", "etapa"), [(1, "exploracion"), (4, "exploracion"), (5, "consolidacion"), (10, "consolidacion")])
 def test_etapa_por_semestre(semestre, etapa):
     assert etapa_de(estudiante(semestre=semestre)) == etapa
+
+
+def test_requisito_usa_la_frecuencia_exacta():
+    """7 de 12 ofertas: 3 × 0,58333 = 1,75 → 2 (con 0,583 redondeado daría 1,749 → 1,5)."""
+    ofertas = [OfertaLaboral(id=f"O{i}", cargo="c", empresa="e", nivel="junior", ciudad="x", perfil="P",
+                             requeridos={"A": 2.0} if i < 7 else {"B": 2.0}) for i in range(12)]
+    assert derivar_requisitos(ofertas, ["P"])["P"].requeridos["A"] == 2.0

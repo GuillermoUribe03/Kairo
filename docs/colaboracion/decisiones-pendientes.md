@@ -17,4 +17,4 @@ Observación 5 de Codex (revisión de las fases 1 a 5). `derivar_requisitos()` r
 | **A. Usar la proporción exacta** (recomendada por Codex y por Claude Code) | 10 min + regenerar datos | Más correcto. Pueden cambiar algunos requisitos y las afinidades de la demo |
 | B. Dejarlo y documentarlo | 0 min | La demo no cambia. Con los datos actuales ningún requisito está en el límite exacto |
 
-**Recomendación:** A, después de revisar la demo, para no cambiar los números mientras el humano no ha visto la versión actual.
+**Resuelto en modo autónomo: A.** Se verificó que con los datos actuales ningún requisito cambia (ningún caso queda en el límite), así que aplicarlo no altera la demo. Prueba `test_requisito_usa_la_frecuencia_exacta`. El humano puede revertirlo si lo prefiere.
