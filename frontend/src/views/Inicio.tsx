@@ -2,7 +2,10 @@ export default function Inicio({ ir }: { ir: (rol: string, p?: string) => void }
   const ejemplos = [
     { id: "EST-0003", texto: "Semestre 4, explorando, trabaja", nota: "Exploración: variedad y encuentros con expertos" },
     { id: "EST-0010", texto: "Semestre 6, quiere datos", nota: "Consolidación: cerrar la brecha con su perfil" },
-    { id: "EST-0001", texto: "Semestre 6, trabaja, 8 h/semana", nota: "Carga ajustada: lo que no cabe va al intersemestral" },
+    { id: "EST-0049", texto: "Semestre 7, pasó de cloud a datos", nota: "Cambio de interés: lo ganado se transfiere" },
+    { id: "EST-0023", texto: "Semestre 9, con un diplomado", nota: "Perfil profesional exportable y ofertas compatibles" },
+    { id: "EST-0032", texto: "Semestre 8, trabaja, hogar, 0 h libres", nota: "Carga ajustada: todo va al intersemestral" },
+    { id: "EST-0001", texto: "Semestre 6, trabaja, 8 h/semana", nota: "Penaliza lo presencial y con horario fijo" },
   ];
   return (
     <div className="stack">

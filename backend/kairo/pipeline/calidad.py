@@ -44,7 +44,7 @@ class ReporteCalidad:
         for f in fuentes:
             incs = [i for i in self.incidencias.values() if i.fuente == f]
 
-            def contar(pred) -> int:
+            def contar(pred, incs=incs) -> int:
                 return sum(i.registros for i in incs if pred(i))
 
             filas.append({

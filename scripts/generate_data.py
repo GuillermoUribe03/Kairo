@@ -375,9 +375,9 @@ def generar_taxonomia() -> dict:
             "perfiles": [{"codigo": p, "nombre": n} for p, n in PERFILES]}
 
 
-def main(seed: int = 42) -> None:
+def main(seed: int = 42, out: Path = OUT) -> None:
     rng = random.Random(seed)
-    OUT.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     eventos, eventos_pasados = generar_eventos(rng)
     academica, semestres = generar_academica(rng, eventos_pasados)
     fuentes = {
@@ -389,8 +389,8 @@ def main(seed: int = 42) -> None:
         "api-mercado-laboral": generar_mercado(rng),
     }
     for nombre, contenido in fuentes.items():
-        (OUT / f"{nombre}.json").write_text(json.dumps(contenido, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"Fuentes simuladas generadas en {OUT} (semilla {seed}).")
+        (out / f"{nombre}.json").write_text(json.dumps(contenido, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Fuentes simuladas generadas en {out} (semilla {seed}).")
 
 
 if __name__ == "__main__":

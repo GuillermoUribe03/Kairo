@@ -1,0 +1,8 @@
+.venv
+frontend/node_modules
+frontend/dist
+frontend/public/snapshot
+data/warehouse
+privado
+.claude
+.git

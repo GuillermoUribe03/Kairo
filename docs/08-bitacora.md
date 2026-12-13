@@ -6,6 +6,18 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 |---|---|---|---|---|
 | BIT-001 | 2026-12-13 | 0 | Inicio del modo autónomo: excepciones temporales a CLAUDE.md | Aceptado como limitación |
 | BIT-002 | 2026-12-13 | 0 | El equipo del humano no tiene `make` | Resuelto |
+| BIT-003 | 2026-12-13 | 0 | La primera revisión de Codex no se ejecutó (carpeta temporal inexistente) | Resuelto |
+| BIT-004 | 2026-12-13 | 2 | Codex detectó 3 errores en el generador (aportes, eventos futuros, periodos) | Resuelto |
+| BIT-005 | 2026-12-13 | 3 | La consola de Windows no imprime tildes ni flechas (cp1252) | Resuelto |
+| BIT-006 | 2026-12-13 | 3 | "BI" como palabra clave de interés coincidía con "bien" | Resuelto |
+| BIT-007 | 2026-12-13 | 3 | Errores de digitación ("Pyhton") y formas compactas ("PowerBI") no se mapeaban | Resuelto |
+| BIT-008 | 2026-12-13 | 3 | Abreviaturas del mercado (K8s, ML, JS) quedan sin mapear | Aceptado como limitación |
+| BIT-009 | 2026-12-13 | 4 | En exploración se recomendaba una certificación larga de AWS | Resuelto |
+| BIT-010 | 2026-12-13 | 4 | Las charlas con expertos nunca aparecían en exploración | Resuelto |
+| BIT-011 | 2026-12-13 | 4 | El plan llenaba las horas con cursos y dejaba fuera las mentorías de 2 h | Resuelto |
+| BIT-012 | 2026-12-13 | 2 | El generador no simula que un estudiante repita una asignatura reprobada | Aceptado como limitación |
+| BIT-013 | 2026-12-13 | 4 | Una prueba esperaba coincidencia "por contenido" y salía "difusa" | Resuelto |
+| BIT-014 | 2026-12-13 | 1 | `run.py` creaba otro entorno virtual dentro de CI y Docker | Resuelto |
 
 ## BIT-001: Inicio del modo autónomo
 - **Fecha:** 2026-12-13    **Fase:** 0    **Estado:** Aceptado como limitación
@@ -32,3 +44,107 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 - **Resultado:** el orquestador funciona sin herramientas adicionales.
 - **Relacionado:** ADR-0002.
 - **Lección:** verificar el entorno real antes de elegir herramientas evita que la demo dependa de algo que no está instalado.
+
+## BIT-003: La primera revisión de Codex no se ejecutó
+- **Fecha:** 2026-12-13    **Fase:** 0    **Estado:** Resuelto
+- **Tipo:** colaboración entre agentes
+- **Problema:** la orden de revisión terminó con código 0, pero no había salida de Codex.
+- **Causa:** la salida se redirigía a una carpeta temporal que todavía no existía, así que el comando nunca llegó a ejecutarse.
+- **Decisión:** crear la carpeta y relanzar. Como la primera vez Codex no revisó nada, la segunda ejecución sigue siendo la única revisión de la fase.
+- **Resultado:** revisión registrada en `docs/colaboracion/mensajes/2026-12-13-02-codex-revision-fase-0.md`.
+- **Lección:** verificar la salida, no solo el código de salida.
+
+## BIT-004: Codex detectó 3 errores en el generador
+- **Fecha:** 2026-12-13    **Fase:** 2    **Estado:** Resuelto
+- **Tipo:** datos
+- **Problema:** (1) los aportes de las asignaturas no salían en ninguna fuente; (2) se acreditaban eventos posteriores a la fecha de la demo; (3) los periodos académicos mezclaban la paridad del semestre con el calendario.
+- **Causa:** el primer borrador del generador se escribió pensando en el motor y no en el contrato de cada fuente.
+- **Decisión:** exponer `aportes_competencias` en `api-academica /asignaturas`; fecha de corte fija (2026-12-13) para acreditar y recomendar eventos; periodos calculados desde un índice común.
+- **Resultado:** pruebas `test_ninguna_actividad_completada_es_futura` y `test_periodos_coherentes`.
+- **Relacionado:** mensajes 02 y 03 de `docs/colaboracion/mensajes/`.
+- **Lección:** un revisor externo encuentra fallas de coherencia temporal que el constructor no ve.
+
+## BIT-005: La consola de Windows no imprime tildes ni flechas
+- **Fecha:** 2026-12-13    **Fase:** 3    **Estado:** Resuelto
+- **Tipo:** entorno
+- **Problema:** `UnicodeEncodeError: 'charmap'` al imprimir el reporte de calidad.
+- **Causa:** la consola de Windows usa cp1252 por defecto.
+- **Decisión:** `run.py` reconfigura la salida a UTF-8 y define `PYTHONIOENCODING=utf-8`.
+- **Resultado:** el reporte se imprime bien en Windows.
+- **Lección:** probar en el sistema operativo de la demo, no solo en el de desarrollo.
+
+## BIT-006: "BI" como palabra clave de interés coincidía con "bien"
+- **Fecha:** 2026-12-13    **Fase:** 3    **Estado:** Resuelto
+- **Tipo:** datos
+- **Problema:** la normalización del interés en texto libre buscaba subcadenas, así que "bien" o "híbrida" podían leerse como BI (perfil de datos).
+- **Causa:** búsqueda con `in` en lugar de límites de palabra.
+- **Decisión:** expresiones regulares con límite de palabra (`\bbi\b`).
+- **Resultado:** prueba `test_interes_no_confunde_subcadenas`.
+- **Lección:** el texto libre necesita reglas más estrictas que los campos cerrados.
+
+## BIT-007: Errores de digitación y formas compactas no se mapeaban
+- **Fecha:** 2026-12-13    **Fase:** 3    **Estado:** Resuelto
+- **Tipo:** datos
+- **Problema:** "Pyhton" no llegaba al umbral difuso de 0,85 y "PowerBI" no coincidía con el sinónimo "power bi".
+- **Causa:** umbral demasiado estricto para palabras cortas; la comparación compacta no quitaba espacios al sinónimo.
+- **Decisión:** umbral 0,8 y comparación sin espacios en ambos lados.
+- **Resultado:** 13 casos en `test_normalizador_de_habilidades`.
+- **Lección:** cada regla de limpieza necesita casos de prueba con los datos sucios reales.
+
+## BIT-008: Abreviaturas del mercado quedan sin mapear
+- **Fecha:** 2026-12-13    **Fase:** 3    **Estado:** Aceptado como limitación
+- **Tipo:** datos
+- **Problema:** 29 menciones (K8s, ML, JS, "English B2", habilidades blandas) no se reconocen.
+- **Causa:** la coincidencia difusa no puede adivinar abreviaturas.
+- **Decisión:** no inventar el mapeo: se reportan como "no mapeadas" en el panel de datos para que una persona amplíe los sinónimos (ADR-0006). Un agente de IA etiquetador queda en la hoja de ruta.
+- **Resultado:** visible en el panel de admin, pestaña "Reglas aplicadas".
+- **Lección:** reportar lo que no se entiende es mejor que adivinar.
+
+## BIT-009: En exploración se recomendaba una certificación larga de AWS
+- **Fecha:** 2026-12-13    **Fase:** 4    **Estado:** Resuelto
+- **Tipo:** código
+- **Problema:** a un estudiante de semestre 4 sin perfil definido, la primera sugerencia era AWS Solutions Architect (3 meses).
+- **Causa:** en exploración el cierre de brecha se promedia sobre todos los perfiles, y una certificación que sube 3 competencias gana aunque el peso de etapa la baje.
+- **Decisión:** en exploración solo se admiten charlas, mentorías, cursos o actividades de hasta 40 horas (B3: "charlas y cursos cortos"). Alternativa descartada: dividir el puntaje por las horas, más difícil de explicar.
+- **Resultado:** prueba `test_exploracion_solo_actividades_cortas_y_con_expertos`.
+- **Lección:** la fórmula debe respetar la intención de la etapa, no solo optimizar un número.
+
+## BIT-010: Las charlas con expertos nunca aparecían en exploración
+- **Fecha:** 2026-12-13    **Fase:** 4    **Estado:** Resuelto
+- **Tipo:** código
+- **Problema:** una charla aporta 0,25 a una competencia, así que su cierre de brecha es muy pequeño y nunca entraba en el top 6.
+- **Causa:** el cierre de brecha mide competencias, pero el valor de una charla en exploración es descubrir un perfil.
+- **Decisión:** se reservan 2 cupos de la lista para charlas o mentorías (las mejor puntuadas, diversificadas por perfil), con una razón explícita.
+- **Resultado:** cada estudiante en exploración ve al menos 2 encuentros con expertos.
+- **Lección:** no todo valor se mide en la misma escala: a veces se resuelve con una regla explícita, no con un peso.
+
+## BIT-011: El plan dejaba fuera las mentorías de 2 horas
+- **Fecha:** 2026-12-13    **Fase:** 4    **Estado:** Resuelto
+- **Tipo:** código
+- **Problema:** el plan semanal se llenaba en orden de puntaje, así que los cursos agotaban las horas antes de llegar a las mentorías.
+- **Decisión:** los encuentros con expertos entran primero al plan (son cortos y de alto valor en exploración).
+- **Resultado:** el plan de EST-0003 incluye mentorías y cursos dentro de sus 10 h.
+- **Lección:** el orden de asignación también es una decisión de diseño.
+
+## BIT-012: El generador no simula asignaturas repetidas
+- **Fecha:** 2026-12-13    **Fase:** 2    **Estado:** Aceptado como limitación
+- **Tipo:** datos
+- **Problema:** un estudiante que reprueba una asignatura no la vuelve a cursar en los datos simulados.
+- **Causa:** simplificación del generador para el tiempo disponible.
+- **Decisión:** se documenta; el motor solo cuenta las asignaturas aprobadas, así que el resultado es conservador.
+- **Lección:** declarar las simplificaciones evita que el jurado las encuentre como errores.
+
+## BIT-013: Una prueba esperaba coincidencia "por contenido" y salía "difusa"
+- **Fecha:** 2026-12-13    **Fase:** 4    **Estado:** Resuelto
+- **Tipo:** código
+- **Problema:** "PowerBI" se mapeaba bien a BI, pero por el método difuso.
+- **Causa:** ver BIT-007 (comparación compacta incompleta). La prueba encontró el error.
+- **Resultado:** 113 pruebas en verde.
+- **Lección:** probar el método, no solo el resultado, muestra si la regla correcta es la que actúa.
+
+## BIT-014: `run.py` creaba otro entorno virtual dentro de CI y Docker
+- **Fecha:** 2026-12-13    **Fase:** 1    **Estado:** Resuelto
+- **Tipo:** entorno
+- **Problema:** `run.py` crea `.venv` si no se está ejecutando dentro de él; en GitHub Actions y Docker las dependencias ya están instaladas.
+- **Decisión:** se omite el entorno si existen las variables `CI` o `KAIRO_SIN_VENV`.
+- **Lección:** el comando único debe funcionar igual en la máquina del humano, en CI y en un contenedor.

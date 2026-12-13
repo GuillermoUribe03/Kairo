@@ -34,9 +34,9 @@ def paso(msg: str) -> None:
 
 def asegurar_entorno() -> None:
     """Crea .venv e instala dependencias si faltan; luego se re-ejecuta dentro del entorno."""
-    if Path(sys.prefix).resolve() == VENV.resolve():
-        return
-    if sys.version_info < (3, 11):
+    if Path(sys.prefix).resolve() == VENV.resolve() or os.getenv("CI") or os.getenv("KAIRO_SIN_VENV"):
+        return  # ya estamos en el entorno, o en CI/Docker con dependencias instaladas
+    if sys.version_info < (3, 11):  # noqa: UP036 (mensaje claro si alguien usa un Python viejo)
         sys.exit("Kairo necesita Python 3.11 o superior.")
     if not PY_VENV.exists():
         paso("Creando entorno virtual .venv")

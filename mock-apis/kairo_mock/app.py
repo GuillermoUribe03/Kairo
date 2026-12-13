@@ -16,7 +16,7 @@ Todos los datos son SIMULADOS (``scripts/generate_data.py``).
 from __future__ import annotations
 
 import json
-from functools import lru_cache
+from functools import cache
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query
@@ -24,7 +24,7 @@ from fastapi import FastAPI, HTTPException, Query
 SOURCES_DIR = Path(__file__).resolve().parents[2] / "data" / "sources"
 
 
-@lru_cache(maxsize=None)
+@cache
 def _load(nombre: str) -> dict:
     ruta = SOURCES_DIR / f"{nombre}.json"
     if not ruta.exists():

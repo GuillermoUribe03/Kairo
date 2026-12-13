@@ -165,7 +165,7 @@ class NormalizadorHabilidades:
             return self._sinonimo_a_comp[t], "exacta"
         t_compacto = t.replace(" ", "")
         for sin, comp in self._sinonimo_a_comp.items():
-            if len(sin) >= 2 and (sin == t_compacto or re.search(rf"\b{re.escape(sin)}\b", t)):
+            if len(sin) >= 2 and (sin.replace(" ", "") == t_compacto or re.search(rf"\b{re.escape(sin)}\b", t)):
                 return comp, "contenido"
         cand = difflib.get_close_matches(t, self._sinonimo_a_comp.keys(), n=1, cutoff=self.UMBRAL_DIFUSO)
         if cand:

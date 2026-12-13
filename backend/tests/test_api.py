@@ -1,0 +1,80 @@
+"""API por rol: contratos, privacidad y errores."""
+
+from __future__ import annotations
+
+import pytest
+from fastapi.testclient import TestClient
+
+from kairo.api import dependencias as dep
+from kairo.api.main import crear_app
+from kairo.engine.motor import MotorKairo
+from kairo.repositories.repositorio import RepositorioSQLite
+from kairo.services import servicios as s
+
+
+@pytest.fixture(scope="module")
+def cliente(tmp_path_factory):
+    from kairo.pipeline.pasos import ContextoPipeline, Pipeline, pasos_estandar
+    from kairo_mock.app import create_mock_app, reset_cache
+
+    reset_cache()
+    ruta = tmp_path_factory.mktemp("api") / "kairo.db"
+    Pipeline(pasos_estandar()).ejecutar(ContextoPipeline(cliente=TestClient(create_mock_app()), ruta_almacen=ruta))
+    repo = RepositorioSQLite(ruta)
+    motor = MotorKairo(repo.catalogo())
+    app = crear_app(con_frontend=False)
+    for fabrica, clase in [(dep.servicio_estudiante, s.ServicioEstudiante), (dep.servicio_director, s.ServicioDirector),
+                           (dep.servicio_empresas, s.ServicioEmpresas), (dep.servicio_academias, s.ServicioAcademias),
+                           (dep.servicio_expertos, s.ServicioExpertos), (dep.servicio_admin, s.ServicioAdmin)]:
+        app.dependency_overrides[fabrica] = lambda clase=clase: clase(repo, motor)
+    return TestClient(app)
+
+
+def test_salud(cliente):
+    assert cliente.get("/api/salud").json()["estado"] == "ok"
+
+
+def test_lista_y_ruta_de_estudiante(cliente):
+    lista = cliente.get("/api/estudiantes").json()
+    assert len(lista) == 200
+    ruta = cliente.get(f"/api/estudiantes/{lista[0]['id']}/ruta").json()
+    assert {"progreso", "competencias", "afinidades", "objetivo", "recomendaciones", "plan", "transferencia"} <= ruta.keys()
+    assert len(ruta["competencias"]) == 12
+
+
+def test_simulador_de_horas_valida_el_rango(cliente):
+    assert cliente.get("/api/estudiantes/EST-0001/ruta?horas=12").json()["estudiante"]["horas_disponibles"] == 12
+    assert cliente.get("/api/estudiantes/EST-0001/ruta?horas=-1").status_code == 422
+
+
+def test_estudiante_inexistente(cliente):
+    assert cliente.get("/api/estudiantes/NO-EXISTE/ruta").status_code == 404
+
+
+def test_empresas_solo_ven_consentimiento_y_nunca_notas(cliente):
+    datos = cliente.get("/api/empresas/resumen").json()
+    assert datos["talento"]
+    assert len(datos["talento"]) == datos["privacidad"]["con_consentimiento"]
+    texto = str(datos["talento"]).lower()
+    assert "nota" not in texto and "promedio" not in texto
+
+
+@pytest.mark.parametrize("rol", ["director", "academias", "expertos", "admin"])
+def test_resumenes_por_rol(cliente, rol):
+    assert cliente.get(f"/api/{rol}/resumen").status_code == 200
+
+
+def test_director_tiene_las_metricas_minimas(cliente):
+    d = cliente.get("/api/director/resumen").json()
+    for clave in ("cobertura_pensum", "brechas", "intereses", "disponibilidad", "demanda_oferta", "mercado_vs_programa", "apoyo"):
+        assert d[clave], clave
+
+
+def test_fuentes_simuladas_montadas(cliente):
+    assert cliente.get("/mock/api-eventos/eventos").status_code == 200
+    assert "next" in cliente.get("/mock/api-mercado-laboral/ofertas").json()
+
+
+def test_openapi_documentado(cliente):
+    esquema = cliente.get("/openapi.json").json()
+    assert "/api/estudiantes/{id_estudiante}/ruta" in esquema["paths"]

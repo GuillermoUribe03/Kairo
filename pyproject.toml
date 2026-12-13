@@ -7,7 +7,7 @@ requires-python = ">=3.11"
 [tool.pytest.ini_options]
 pythonpath = ["backend", "mock-apis"]
 testpaths = ["backend/tests"]
-filterwarnings = ["ignore::DeprecationWarning"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore:Using `httpx`:Warning"]
 
 [tool.ruff]
 line-length = 160
@@ -17,3 +17,6 @@ extend-exclude = ["frontend", ".venv"]
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM"]
 ignore = ["E501", "B008", "SIM108"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["kairo", "kairo_mock", "tests"]
