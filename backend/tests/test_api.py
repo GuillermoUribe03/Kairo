@@ -94,11 +94,14 @@ def test_frontend_sin_cache_y_sin_salir_de_dist(tmp_path, monkeypatch):
 
     from kairo import config
 
-    (tmp_path / "assets").mkdir()
-    (tmp_path / "index.html").write_text("<html>kairo</html>", encoding="utf-8")
-    monkeypatch.setattr(config, "FRONTEND_DIST", tmp_path)
+    dist = tmp_path / "dist"
+    (dist / "assets").mkdir(parents=True)
+    (dist / "index.html").write_text("<html>kairo</html>", encoding="utf-8")
+    (tmp_path / "secreto.txt").write_text("SECRETO", encoding="utf-8")  # existe, pero fuera de dist
+    monkeypatch.setattr(config, "FRONTEND_DIST", dist)
     c = TestClient(crear_app(con_mock=False, con_frontend=True))
     r = c.get("/estudiante/EST-0001")
-    assert r.status_code == 200 and "kairo" in r.text
+    assert r.status_code == 200 and r.text == "<html>kairo</html>"
     assert r.headers["cache-control"] == "no-cache"
-    assert "kairo" in c.get("/..%2F..%2Fpyproject.toml").text  # intento de salir de dist → index.html
+    r = c.get("/..%2Fsecreto.txt")  # intento de salir de dist
+    assert "SECRETO" not in r.text and r.text == "<html>kairo</html>"
