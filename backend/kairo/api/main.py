@@ -98,10 +98,13 @@ def crear_app(con_mock: bool = True, con_frontend: bool = True) -> FastAPI:
 
         @app.get("/{ruta:path}", include_in_schema=False)
         def spa(ruta: str):
+            # index.html y el snapshot cambian en cada build: el navegador debe revalidarlos.
+            # Los archivos de /assets llevan un hash en el nombre, así que sí se pueden guardar en caché.
+            sin_cache = {"Cache-Control": "no-cache"}
             archivo = config.FRONTEND_DIST / ruta
-            if ruta and archivo.is_file() and config.FRONTEND_DIST in archivo.resolve().parents:
-                return FileResponse(archivo)
-            return FileResponse(config.FRONTEND_DIST / "index.html")
+            if ruta and archivo.is_file() and config.FRONTEND_DIST.resolve() in archivo.resolve().parents:
+                return FileResponse(archivo, headers=sin_cache)
+            return FileResponse(config.FRONTEND_DIST / "index.html", headers=sin_cache)
 
     return app
 

@@ -20,6 +20,7 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 | BIT-014 | 2026-12-13 | 1 | `run.py` creaba otro entorno virtual dentro de CI y Docker | Resuelto |
 | BIT-015 | 2026-12-13 | 5 | La API dejaba bloqueado `kairo.db` en Windows | Resuelto |
 | BIT-016 | 2026-12-13 | 5 | Revisión de Codex: privacidad de empresas, eventos fechados y Docker | Resuelto |
+| BIT-017 | 2026-12-13 | 9 | El navegador mostraba una versión vieja del frontend | Resuelto |
 
 ## BIT-001: Inicio del modo autónomo
 - **Fecha:** 2026-12-13    **Fase:** 0    **Estado:** Aceptado como limitación
@@ -168,3 +169,12 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 - **Resultado:** 115 pruebas en verde; ningún evento queda fuera de "este semestre" en `fact_recomendacion`.
 - **Relacionado:** mensajes 05 y 06 de `docs/colaboracion/mensajes/`.
 - **Lección:** la privacidad no es solo filtrar quién aparece, también qué campos se muestran.
+
+## BIT-017: El navegador mostraba una versión vieja del frontend
+- **Fecha:** 2026-12-13    **Fase:** 9    **Estado:** Resuelto
+- **Tipo:** código
+- **Problema:** después de recompilar, la vista de empresas aparecía vacía: el navegador usaba un `index.html` guardado que apuntaba al JavaScript anterior, incompatible con la nueva respuesta de la API.
+- **Causa:** el servidor entregaba `index.html` sin cabeceras de caché, y el navegador lo reutilizaba.
+- **Decisión:** `Cache-Control: no-cache` para `index.html` y el snapshot; los archivos de `/assets` llevan un hash en el nombre y se pueden guardar en caché.
+- **Resultado:** prueba `test_frontend_sin_cache_y_sin_salir_de_dist`, que además verifica que no se sirvan archivos fuera de `dist`.
+- **Lección:** en una demo se recompila muchas veces; la caché tiene que estar pensada desde el servidor.

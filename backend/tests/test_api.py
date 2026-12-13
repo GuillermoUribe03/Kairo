@@ -86,3 +86,19 @@ def test_fuentes_simuladas_montadas(cliente):
 def test_openapi_documentado(cliente):
     esquema = cliente.get("/openapi.json").json()
     assert "/api/estudiantes/{id_estudiante}/ruta" in esquema["paths"]
+
+
+def test_frontend_sin_cache_y_sin_salir_de_dist(tmp_path, monkeypatch):
+    """index.html se revalida en cada visita (evita ver una versión vieja en la demo) y no se sirven archivos fuera de dist."""
+    from fastapi.testclient import TestClient
+
+    from kairo import config
+
+    (tmp_path / "assets").mkdir()
+    (tmp_path / "index.html").write_text("<html>kairo</html>", encoding="utf-8")
+    monkeypatch.setattr(config, "FRONTEND_DIST", tmp_path)
+    c = TestClient(crear_app(con_mock=False, con_frontend=True))
+    r = c.get("/estudiante/EST-0001")
+    assert r.status_code == 200 and "kairo" in r.text
+    assert r.headers["cache-control"] == "no-cache"
+    assert "kairo" in c.get("/..%2F..%2Fpyproject.toml").text  # intento de salir de dist → index.html
