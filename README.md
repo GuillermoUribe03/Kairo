@@ -6,6 +6,10 @@ Kairo ayuda a cada estudiante a ver su trayectoria completa: su progreso en el p
 
 Es la propuesta para el reto técnico de la **Unidad de Estrategia del Dato y Analítica de la Universidad Católica Luis Amigó**.
 
+**Demo en línea:** https://guillermouribe03.github.io/Kairo/ (versión estática con datos precalculados; el simulador de horas necesita correrlo en local).
+
+> Desarrollado con ayuda de herramientas de inteligencia artificial: ver [Desarrollo con asistencia de inteligencia artificial](#desarrollo-con-asistencia-de-inteligencia-artificial).
+
 > **Todos los datos son simulados.** No hay personas, notas ni empresas reales. Los nombres de certificaciones son públicos y sus duraciones son aproximadas. El pensum de Ingeniería de Sistemas es ilustrativo.
 
 ## Cómo correrlo (un solo comando)
@@ -94,6 +98,18 @@ analytics/powerbi/         CSV del modelo dimensional y guía de Power BI
 frontend/                  React + Vite + TypeScript
 docs/                      Documentación, ADR y colaboración entre agentes
 ```
+
+## Desarrollo con asistencia de inteligencia artificial
+
+Este proyecto se desarrolló **con ayuda y asistencia de herramientas de inteligencia artificial**, que apoyaron la construcción de la aplicación bajo la dirección de su autor:
+
+- **Claude Code (Anthropic)** escribió buena parte del código, las pruebas y la documentación a partir del planteamiento, las instrucciones y las decisiones del autor.
+- **Codex (OpenAI)** actuó como revisor crítico: leyó planes y entregas, señaló riesgos y propuso correcciones, sin escribir código.
+- **El autor** definió el problema, el enfoque y el alcance, tomó y aprobó las decisiones, revisó los resultados y es quien sustenta el proyecto.
+
+El proceso es trazable: los planes, las revisiones y las respuestas están en [docs/colaboracion/](docs/colaboracion/), las decisiones en [docs/adr/](docs/adr/) y los problemas encontrados en la [bitácora](docs/08-bitacora.md). Las reglas de trabajo entre el autor y los agentes están en [CLAUDE.md](CLAUDE.md).
+
+La IA se usó para **construir** la aplicación, no dentro de ella: el motor de recomendación de Kairo es determinista y explicable, sin modelos de caja negra ([docs/07-logica-y-criterios.md](docs/07-logica-y-criterios.md)).
 
 ## Privacidad
 
