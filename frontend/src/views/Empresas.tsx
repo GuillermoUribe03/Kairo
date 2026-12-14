@@ -2,7 +2,7 @@
 // Privacidad (Ley 1581 de 2012): solo con consentimiento, solo competencias y logros, nunca notas.
 import { useMemo, useState } from "react";
 import { useDatos } from "../api";
-import { Barra, Cargando, ErrorCarga, Tarjeta, Vacio } from "../components";
+import { Barra, Cargando, Encabezado, ErrorCarga, Icono, Nota, Tarjeta, Vacio } from "../components";
 import { COLOR_PERFIL, pct } from "../types";
 
 // Minimización de datos: banda de avance en lugar del semestre exacto; sin interés, modalidad ni situación personal.
@@ -37,14 +37,12 @@ export default function Empresas() {
 
   return (
     <div className="stack">
-      <div>
-        <div className="pregunta">Talento por competencias</div>
-        <h1>¿Qué estudiantes tienen las competencias que busco?</h1>
-        <p className="small chip ok" style={{ whiteSpace: "normal" }}>
-          Solo ves a {r.privacidad.con_consentimiento} de {r.privacidad.elegibles} estudiantes de semestre 5 en adelante: los que autorizaron compartir su perfil.
-          Ves competencias y logros, nunca notas ni datos personales.
-        </p>
-      </div>
+      <Encabezado eyebrow="Talento por competencias" titulo="¿Qué estudiantes tienen las competencias que busco?"
+        lead="Elige un perfil o unas competencias y verás a los estudiantes que mejor coinciden." />
+      <Nota tono="ok" icono="escudo">
+        Solo ves a <strong>{r.privacidad.con_consentimiento} de {r.privacidad.elegibles}</strong> estudiantes de semestre 5 en adelante: los que autorizaron compartir su perfil.
+        Ves competencias y logros, nunca notas ni datos personales (Ley 1581 de 2012).
+      </Nota>
       <Tarjeta titulo="¿Qué buscas?" id="filtros">
         <div className="grid-3">
           <div className="campo">
@@ -61,8 +59,8 @@ export default function Empresas() {
             </select>
           </div>
         </div>
-        <fieldset style={{ border: 0, padding: 0, marginTop: "0.75rem" }}>
-          <legend className="small" style={{ fontWeight: 600, color: "var(--ink)" }}>O elige competencias específicas (opcional)</legend>
+        <fieldset style={{ border: 0, padding: 0, marginTop: "1.25rem" }}>
+          <legend style={{ fontWeight: 650, color: "var(--ink)", marginBottom: "0.5rem" }}>O elige competencias específicas (opcional)</legend>
           <div className="row">
             {Object.entries(r.competencias).map(([k, v]) => (
               <button key={k} className={`btn chico ${comps.includes(k) ? "" : "sec"}`} aria-pressed={comps.includes(k)} onClick={() => toggle(k)}>{v}</button>
@@ -75,12 +73,13 @@ export default function Empresas() {
         {resultados.length === 0 ? <Vacio>No hay estudiantes con consentimiento que cumplan el filtro.</Vacio> : (
           <div className="recs">
             {resultados.map((t) => (
-              <article key={t.id} className="rec" style={{ borderLeftColor: COLOR_PERFIL[perfil] }}>
-                <div className="row"><strong>{t.id}</strong><span className="chip">{t.avance}</span></div>
-                <Barra etiqueta="Coincidencia" valor={t.score} texto={pct(t.score)} color={COLOR_PERFIL[perfil]} />
-                <div className="tiny muted">Competencias con nivel 1 o más (escala 0 a 3): {Object.entries(t.competencias).filter(([, n]) => n >= 1).sort((a, b) => b[1] - a[1]).map(([c, n]) => `${r.competencias[c]} ${n}`).join(" · ")}</div>
-                {t.certificaciones.length > 0 && <div className="tiny"><strong>Certificaciones:</strong> {t.certificaciones.join(", ")}</div>}
-                {t.retos.length > 0 && <div className="tiny"><strong>Retos:</strong> {t.retos.join(", ")}</div>}
+              <article key={t.id} className="rec" style={{ borderTopColor: COLOR_PERFIL[perfil] }}>
+                <div className="row"><h3>{t.id}</h3><span className="chip right">{t.avance}</span></div>
+                <Barra gruesa etiqueta="Coincidencia" valor={t.score} texto={pct(t.score)} color={COLOR_PERFIL[perfil]} />
+                <div className="small" style={{ fontWeight: 650, color: "var(--ink)" }}>Competencias más fuertes (0 a 3)</div>
+                <div className="row" style={{ gap: "0.35rem" }}>{Object.entries(t.competencias).filter(([, n]) => n >= 1).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([c, n]) => <span key={c} className="chip">{r.competencias[c]} · {n}</span>)}</div>
+                {t.certificaciones.length > 0 && <div className="small"><Icono n="chispa" size={15} /> <strong>Certificaciones:</strong> {t.certificaciones.join(", ")}</div>}
+                {t.retos.length > 0 && <div className="small"><strong>Retos:</strong> {t.retos.join(", ")}</div>}
               </article>
             ))}
           </div>
@@ -89,7 +88,7 @@ export default function Empresas() {
 
       <Tarjeta pregunta="Pregunta 5" titulo="Propón un reto o publica una necesidad" id="reto">
         {enviado ? (
-          <p role="status" className="chip ok" style={{ whiteSpace: "normal" }}>Recibido (simulado): en la versión real, la Unidad de Extensión revisaría el reto y Kairo lo recomendaría a los estudiantes con brecha en esas competencias.</p>
+          <div role="status"><Nota tono="ok">Recibido (simulado): en la versión real, la Unidad de Extensión revisaría el reto y Kairo lo recomendaría a los estudiantes con brecha en esas competencias.</Nota></div>
         ) : (
           <form className="grid-2" onSubmit={(e) => { e.preventDefault(); setEnviado(true); }}>
             <div className="campo"><label htmlFor="r-t">Título del reto</label><input id="r-t" type="text" required value={reto.titulo} onChange={(e) => setReto({ ...reto, titulo: e.target.value })} placeholder="Ej.: tablero de inventarios" /></div>

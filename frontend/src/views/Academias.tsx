@@ -1,7 +1,7 @@
 // Catálogo y demanda. Pregunta: ¿qué de mi catálogo tiene demanda y qué competencias no tienen oferta?
 import { useState } from "react";
 import { useDatos } from "../api";
-import { Barra, Cargando, ErrorCarga, Tarjeta } from "../components";
+import { Barra, Cargando, Encabezado, ErrorCarga, Tarjeta } from "../components";
 import { TIPO, cop } from "../types";
 
 interface Item { id_actividad: string; nombre: string; tipo: string; proveedor: string; modalidad: string; horas_totales: number; semanas: number; horas_semana: number; costo_cop: number; competencias: string[]; demanda_proyectada: number; en_plan_semestre: number }
@@ -17,16 +17,17 @@ export default function Academias() {
   const max = Math.max(...r.catalogo.map((i) => i.demanda_proyectada), 1);
   return (
     <div className="stack">
-      <div>
-        <div className="pregunta">Catálogo y demanda</div>
-        <h1>¿Qué de mi catálogo tiene demanda y qué competencias no tienen oferta?</h1>
-      </div>
-      <Tarjeta pregunta="Oportunidad" titulo="Competencias con brecha y poca oferta" id="oportunidades">
+      <Encabezado eyebrow="Catálogo y demanda" titulo="¿Qué de mi catálogo tiene demanda y qué competencias no tienen oferta?"
+        lead="Arriba, dónde conviene crear oferta nueva; abajo, a cuántos estudiantes se les recomienda cada actividad." />
+      <Tarjeta pregunta="Oportunidad" titulo="Competencias con brecha y poca oferta" sub="Muchos estudiantes las necesitan y pocas actividades las cubren: ahí conviene abrir cursos." id="oportunidades">
         <div className="grid-3">
           {r.oportunidades.map((o) => (
-            <div key={o.competencia} className="card" style={{ boxShadow: "none" }}>
-              <strong>{o.nombre}</strong>
-              <div className="small">{o.estudiantes_con_brecha} estudiantes con brecha · {o.actividades_que_la_cubren} actividades la cubren</div>
+            <div key={o.competencia} className="card plano">
+              <h3 style={{ marginBottom: "0.75rem" }}>{o.nombre}</h3>
+              <div className="row" style={{ gap: "1.5rem" }}>
+                <div><div style={{ fontSize: "1.9rem", fontWeight: 800, color: "var(--bad)", lineHeight: 1 }}>{o.estudiantes_con_brecha}</div><div className="small muted">estudiantes con brecha</div></div>
+                <div><div style={{ fontSize: "1.9rem", fontWeight: 800, color: "var(--ink)", lineHeight: 1 }}>{o.actividades_que_la_cubren}</div><div className="small muted">actividades la cubren</div></div>
+              </div>
             </div>
           ))}
         </div>

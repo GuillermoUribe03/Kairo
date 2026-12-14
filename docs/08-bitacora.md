@@ -178,3 +178,12 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 - **Decisión:** `Cache-Control: no-cache` para `index.html` y el snapshot; los archivos de `/assets` llevan un hash en el nombre y se pueden guardar en caché.
 - **Resultado:** prueba `test_frontend_sin_cache_y_sin_salir_de_dist`, que además verifica que no se sirvan archivos fuera de `dist`.
 - **Lección:** en una demo se recompila muchas veces; la caché tiene que estar pensada desde el servidor.
+
+## BIT-018: Rediseño visual tras la revisión del humano
+- **Fecha:** 2026-12-13    **Fase:** 9    **Estado:** Resuelto
+- **Tipo:** UX/UI
+- **Problema:** al revisar la demo, el humano encontró letra muy pequeña, demasiado texto amontonado, tarjetas pequeñas o mal repartidas (la de presentación del inicio dejaba media tarjeta vacía), blanco puro que encandila, paleta sin criterio claro y gráficas pobres en los tableros.
+- **Causa:** se priorizó que todo funcionara de punta a punta; el sistema visual se quedó en un mínimo (letra de 12 a 14 px, ancho de 1120 px, blanco `#FFF`, barras con etiquetas que se partían en varias líneas).
+- **Decisión:** nuevo sistema visual sin dependencias nuevas: paleta complementaria azul noche y ámbar con fondos de papel (sin blanco puro), letra base de 17 px, ancho de hasta 1440 px, navegación por rol con iconos, ilustración chronos/kairós en el inicio, "Tu próximo paso" destacado, radar de competencias, gráfico de pesas para pensum frente a industria, columnas apiladas para intereses y guía de lectura en el tablero del director. Detalle en `docs/06-ux-ui.md`.
+- **Resultado:** las 7 vistas revisadas en el navegador a 1440 px y a 375 px, sin desbordes horizontales; 117 pruebas y ruff en verde; los dos builds (local y Pages) compilan.
+- **Lección:** que funcione no basta para una demo: si el jurado no entiende la pantalla en segundos, la lógica de fondo no se ve.

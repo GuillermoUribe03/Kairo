@@ -1,7 +1,7 @@
 // Panel de datos. Pregunta: ¿qué tan confiables son los datos y de dónde viene cada uno?
 import { useState } from "react";
 import { useDatos } from "../api";
-import { Cargando, ErrorCarga, Pestanas, Tarjeta } from "../components";
+import { Cargando, Encabezado, ErrorCarga, Kpi, Pestanas, Tarjeta } from "../components";
 
 interface Calidad { fuente: string; leidos: number; cargados: number; corregidos: number; imputados: number; descartados: number; no_mapeados: number; nulos: number; duplicados: number; fuera_de_rango: number }
 interface Resumen {
@@ -22,10 +22,13 @@ export default function Admin() {
   const r = d.datos;
   return (
     <div className="stack">
-      <div>
-        <div className="pregunta">Panel de datos · Unidad de Analítica</div>
-        <h1>¿Qué tan confiables son los datos y de dónde viene cada uno?</h1>
-        <p className="small muted">Última ejecución del pipeline: {r.meta.generado} · fecha de corte {r.meta.fecha_corte} · {r.meta.aviso}</p>
+      <Encabezado eyebrow="Panel de datos · Unidad de Analítica" titulo="¿Qué tan confiables son los datos y de dónde viene cada uno?"
+        lead={<>Última ejecución del pipeline: {r.meta.generado} · fecha de corte {r.meta.fecha_corte}. {r.meta.aviso}</>} />
+      <div className="grid-4">
+        <Kpi icono="admin" valor={r.calidad.length} etiqueta="fuentes simuladas consumidas" />
+        <Kpi icono="descarga" valor={r.calidad.reduce((s, c) => s + c.leidos, 0)} etiqueta="registros leídos" />
+        <Kpi icono="chispa" valor={r.calidad.reduce((s, c) => s + c.corregidos, 0)} etiqueta="correcciones aplicadas" />
+        <Kpi icono="escudo" valor={r.calidad.reduce((s, c) => s + c.descartados, 0)} etiqueta="registros descartados" />
       </div>
       <Pestanas etiqueta="Secciones del panel" valor={tab} onCambio={setTab}
         opciones={[{ id: "calidad", texto: "Calidad por fuente" }, { id: "detalle", texto: "Reglas aplicadas" }, { id: "linaje", texto: "Linaje" }, { id: "tablas", texto: "Modelo dimensional" }]} />

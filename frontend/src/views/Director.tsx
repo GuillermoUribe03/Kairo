@@ -2,7 +2,7 @@
 // Es el "tablero alternativo" de B8: las mismas métricas que se exportan a Power BI.
 import { useState } from "react";
 import { useDatos } from "../api";
-import { Barra, Cargando, ErrorCarga, Kpi, PuntoPerfil, Tarjeta } from "../components";
+import { Barra, Cargando, Columnas, Encabezado, ErrorCarga, Guia, Kpi, Leyenda, Medidor, Pesas, PuntoPerfil, SeccionTitulo, Tarjeta } from "../components";
 import { COLOR_PERFIL, PERFILES, TIPO, pct } from "../types";
 
 interface Resumen {
@@ -17,132 +17,137 @@ interface Resumen {
 }
 
 const POWERBI_URL = import.meta.env.VITE_POWERBI_URL as string | undefined;
+const CLAVES = ["DATOS", "SOFT", "CIBER", "CLOUD", "SIN_DEFINIR"];
+const num = (x: number) => (Number.isInteger(x) ? `${x}` : x.toFixed(2).replace(/0$/, "").replace(".", ","));
 
 export default function Director({ verEstudiante }: { verEstudiante: (id: string) => void }) {
   const d = useDatos<Resumen>("/director/resumen", "director.json");
   const [perfilSel, setPerfilSel] = useState<string | null>(null);
+  const [todasMercado, setTodasMercado] = useState(false);
   if (d.cargando && !d.datos) return <Cargando texto="Cargando el tablero del programa…" />;
   if (d.error || !d.datos) return <ErrorCarga mensaje={d.error ?? "sin datos"} reintentar={d.recargar} />;
   const r = d.datos;
   const k = r.kpis;
   const cob = r.cobertura_pensum.find((c) => c.perfil === perfilSel) ?? r.cobertura_pensum[r.cobertura_pensum.length - 1];
   const maxBrecha = Math.max(...r.brechas.map((b) => b.estudiantes), 1);
-  const maxRango = Math.max(...r.disponibilidad.por_rango.map((x) => x.estudiantes), 1);
-  const claves = ["DATOS", "SOFT", "CIBER", "CLOUD", "SIN_DEFINIR"];
+  const maxDemanda = Math.max(...r.demanda_oferta.map((a) => a.recomendada), 1);
+  const mercado = [...r.mercado_vs_programa].sort((a, b) => b.demanda_mercado - a.demanda_mercado);
+  const mercadoVista = todasMercado ? mercado : mercado.slice(0, 6);
 
   return (
     <div className="stack">
-      <div>
-        <div className="pregunta">Tablero del programa · Ingeniería de Sistemas (pensum ilustrativo)</div>
-        <h1>¿Qué cubre el pensum frente a la industria, qué oferta abrir y a quién apoyar?</h1>
-      </div>
+      <Encabezado eyebrow="Tablero del programa · Ingeniería de Sistemas (pensum ilustrativo)"
+        titulo="¿Qué cubre el pensum frente a la industria, qué oferta abrir y a quién apoyar?" />
+      <Guia pasos={[
+        <><strong>Pensum frente a industria:</strong> qué tanto forma el programa lo que piden las ofertas laborales.</>,
+        <><strong>Estudiantes:</strong> qué les interesa en cada semestre y cuánto tiempo libre tienen.</>,
+        <><strong>Acción:</strong> qué oferta abrir y a qué estudiantes apoyar primero.</>,
+      ]} />
 
       <div className="grid-4">
-        <Kpi valor={k.estudiantes} etiqueta={`estudiantes (${k.exploracion} explorando, ${k.consolidacion} consolidando)`} />
-        <Kpi valor={pct(k.con_interes / k.estudiantes)} etiqueta="con un perfil de interés definido" />
-        <Kpi valor={pct(k.afinidad_promedio_objetivo)} etiqueta="afinidad promedio con su perfil objetivo" />
-        <Kpi valor={pct(k.trabajan / k.estudiantes)} etiqueta="estudia y trabaja" />
+        <Kpi icono="personas" valor={k.estudiantes} etiqueta={<>estudiantes: {k.exploracion} explorando y {k.consolidacion} consolidando</>} />
+        <Kpi icono="objetivo" valor={pct(k.con_interes / k.estudiantes)} etiqueta="ya tienen un perfil de interés definido" />
+        <Kpi icono="director" valor={pct(k.afinidad_promedio_objetivo)} etiqueta="afinidad promedio con su perfil objetivo" />
+        <Kpi icono="trabajo" valor={pct(k.trabajan / k.estudiantes)} etiqueta="estudian y trabajan al mismo tiempo" />
       </div>
 
-      <div className="grid-2">
-        <Tarjeta pregunta="Pregunta 1 del reto" titulo="Cobertura del pensum por perfil" id="cobertura">
-          <p className="small muted">Qué parte de lo que pide la industria cubre un egresado que aprueba todo el pensum, sin actividades complementarias.</p>
-          <div className="barras">
-            {r.cobertura_pensum.map((c) => (
-              <button key={c.perfil} className="btn sec" style={{ display: "block", padding: "0.25rem 0.4rem", minHeight: 0, border: c.perfil === cob.perfil ? "2px solid var(--accent)" : "1px solid transparent", background: "transparent" }}
-                onClick={() => setPerfilSel(c.perfil)} aria-pressed={c.perfil === cob.perfil}>
-                <Barra etiqueta={<span className="row" style={{ gap: "0.35rem", flexWrap: "nowrap", color: "var(--text)", fontWeight: 400 }}><PuntoPerfil perfil={c.perfil} />{c.nombre}</span>}
-                  valor={c.cobertura} texto={pct(c.cobertura)} color={COLOR_PERFIL[c.perfil]} />
-              </button>
-            ))}
-          </div>
-          <h3 style={{ marginTop: "1rem" }}>Brecha del pensum para {cob.nombre}</h3>
-          <div className="barras">
-            {cob.detalle.map((x) => (
-              <Barra key={x.competencia} etiqueta={x.nombre} valor={x.pensum} max={3} marca={x.requerido} texto={`${x.pensum} / ${x.requerido}`}
-                color={x.brecha > 0 ? "var(--bad)" : "var(--ok)"} />
-            ))}
-          </div>
-          <div className="leyenda"><span><span className="dot" style={{ background: "var(--bad)" }} />Nivel que forma el pensum (rojo si no alcanza)</span><span>▮ Lo que pide la industria</span></div>
-        </Tarjeta>
-
-        <Tarjeta pregunta="Pregunta 1 del reto" titulo="Lo que pide el mercado frente a lo que forma el programa" id="mercado">
-          <p className="small muted">% de ofertas que piden cada competencia frente al nivel que alcanza el pensum (sobre 3).</p>
-          <div className="barras">
-            {r.mercado_vs_programa.map((m) => (
-              <div key={m.competencia}>
-                <div className="small" style={{ fontWeight: 600 }}>{m.nombre}</div>
-                <Barra etiqueta={<span className="tiny muted">Mercado</span>} valor={m.demanda_mercado} texto={pct(m.demanda_mercado)} color="var(--accent)" />
-                <Barra etiqueta={<span className="tiny muted">Programa</span>} valor={m.formacion_programa} texto={pct(m.formacion_programa)} color="var(--ink)" />
-              </div>
-            ))}
-          </div>
-        </Tarjeta>
-      </div>
-
-      <div className="grid-2">
-        <Tarjeta pregunta="Pregunta 2" titulo="Intereses por semestre" id="intereses">
-          <div className="stack" style={{ gap: "0.4rem" }}>
-            {r.intereses.map((fila) => {
-              const total = claves.reduce((s, c) => s + Number(fila[c] ?? 0), 0);
+      <SeccionTitulo num={1} titulo="¿El pensum forma lo que pide la industria?" />
+      <div className="grid-12">
+        <Tarjeta titulo="Cobertura por perfil" sub="Cuánto de lo que pide la industria cubre quien aprueba todo el pensum, sin actividades extra. Elige un perfil para ver su detalle." id="cobertura">
+          <div className="grid-2" style={{ gap: "0.75rem" }}>
+            {r.cobertura_pensum.map((c) => {
+              const activo = c.perfil === cob.perfil;
               return (
-                <div key={fila.semestre} className="row" style={{ flexWrap: "nowrap" }}>
-                  <span className="small" style={{ width: "4.5rem", flex: "none" }}>Sem. {fila.semestre}</span>
-                  <div className="apilada" style={{ flex: 1 }} role="img"
-                    aria-label={`Semestre ${fila.semestre}: ${claves.map((c) => `${PERFILES[c] ?? "sin definir"} ${fila[c] ?? 0}`).join(", ")}`}>
-                    {claves.map((c) => Number(fila[c] ?? 0) > 0 && (
-                      <span key={c} style={{ width: `${(Number(fila[c]) / total) * 100}%`, background: COLOR_PERFIL[c] }} title={`${PERFILES[c] ?? "Sin definir"}: ${fila[c]}`} />
-                    ))}
-                  </div>
-                  <span className="tiny muted" style={{ width: "2rem", textAlign: "right" }}>{total}</span>
-                </div>
+                <button key={c.perfil} className="card plano clicable" aria-pressed={activo} onClick={() => setPerfilSel(c.perfil)}
+                  style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.4rem", padding: "1rem 0.75rem", textAlign: "center", border: activo ? `2px solid ${COLOR_PERFIL[c.perfil]}` : "2px solid transparent", background: activo ? "var(--surface)" : undefined }}>
+                  <Medidor valor={c.cobertura} etiqueta={`Cobertura para ${c.nombre}`} color={COLOR_PERFIL[c.perfil]} size={86} grosor={10} />
+                  <span className="small" style={{ fontWeight: 650, color: "var(--ink)", lineHeight: 1.3 }}>{c.nombre}</span>
+                </button>
               );
             })}
           </div>
-          <div className="leyenda">{claves.map((c) => <span key={c}><PuntoPerfil perfil={c} />{PERFILES[c] ?? "Sin definir"}</span>)}</div>
-          <p className="tiny muted" style={{ marginTop: "0.5rem" }}>Semestres 1 a 4: exploración. Desde el 5: consolidación.</p>
         </Tarjeta>
-
-        <Tarjeta pregunta="Pregunta 3" titulo="Disponibilidad de tiempo" id="disp">
-          <div className="grid-2" style={{ marginBottom: "0.75rem" }}>
-            <div className="kpi"><span className="valor">{r.disponibilidad.poca_disponibilidad}</span><span className="etq">con 4 h/semana o menos</span></div>
-            <div className="kpi"><span className="valor">{r.disponibilidad.trabaja_y_hogar}</span><span className="etq">trabajan y tienen hogar a cargo</span></div>
-          </div>
-          <div className="barras">
-            {r.disponibilidad.por_rango.map((x) => <Barra key={x.rango} etiqueta={x.rango} valor={x.estudiantes} max={maxRango} texto={`${x.estudiantes}`} color="var(--p-cloud)" />)}
-          </div>
-          <p className="tiny muted" style={{ marginTop: "0.5rem" }}>{r.disponibilidad.horas_imputadas} estudiantes sin dato de horas: se supusieron 6 h/semana (ver calidad de datos).</p>
+        <Tarjeta titulo={`Dónde se queda corto el pensum: ${cob.nombre}`} id="brecha-pensum"
+          sub="Por competencia: el nivel que alcanza el pensum frente al que pide la industria (escala 0 a 3). El tramo rojo es la brecha.">
+          <Pesas max={3} colorA="var(--ink)" colorB="var(--accent)" etiquetaA="Lo que forma el pensum" etiquetaB="Lo que pide la industria" cortoA="forma" cortoB="pide" formato={num}
+            filas={[...cob.detalle].sort((a, b) => b.brecha - a.brecha).map((x) => ({ clave: x.competencia, etiqueta: x.nombre, a: x.pensum, b: x.requerido }))} />
         </Tarjeta>
       </div>
 
+      <Tarjeta titulo="Lo que pide el mercado frente a lo que forma el programa" id="mercado"
+        sub="Ordenado por demanda: % de ofertas laborales que piden cada competencia, frente al nivel que alcanza el pensum (sobre 3, en %)."
+        accion={<button className="btn sec chico" onClick={() => setTodasMercado(!todasMercado)} aria-expanded={todasMercado}>{todasMercado ? "Ver solo las 6 más pedidas" : `Ver las ${mercado.length} competencias`}</button>}>
+        <div className="grid-2" style={{ columnGap: "3rem" }}>
+          {[mercadoVista.slice(0, Math.ceil(mercadoVista.length / 2)), mercadoVista.slice(Math.ceil(mercadoVista.length / 2))].map((col, i) => (
+            <div key={i}>
+              <Pesas max={1} colorA="var(--ink)" colorB="var(--accent)" etiquetaA="Formación del programa" etiquetaB="Demanda del mercado" cortoA="programa" cortoB="mercado" leyenda={false} formato={(x) => pct(x)}
+                filas={col.map((m) => ({ clave: m.competencia, etiqueta: m.nombre, a: m.formacion_programa, b: m.demanda_mercado }))} />
+            </div>
+          ))}
+        </div>
+        <Leyenda colorA="var(--ink)" colorB="var(--accent)" etiquetaA="Formación del programa" etiquetaB="Demanda del mercado" />
+      </Tarjeta>
+
+      <SeccionTitulo num={2} titulo="¿Qué les interesa a los estudiantes y cuánto tiempo tienen?" />
+      <div className="grid-21">
+        <Tarjeta titulo="Intereses por semestre" sub="Cada columna es un semestre; los colores muestran el perfil que le interesa a cada estudiante." id="intereses">
+          <Columnas alto="15rem" datos={r.intereses.map((f) => ({
+            clave: `${f.semestre}`, etiqueta: `Sem. ${f.semestre}`,
+            partes: CLAVES.map((c) => ({ valor: Number(f[c] ?? 0), color: COLOR_PERFIL[c], nombre: PERFILES[c] ?? "Sin definir" })),
+          }))} />
+          <div className="bandas-etapa" aria-hidden="true">
+            <span style={{ flex: r.intereses.filter((f) => f.semestre <= 4).length, borderColor: "var(--accent)", color: "var(--accent-ink)" }}>Exploración</span>
+            <span style={{ flex: r.intereses.filter((f) => f.semestre > 4).length, borderColor: "var(--p-datos)", color: "var(--p-datos)" }}>Consolidación</span>
+          </div>
+          <div className="leyenda">{CLAVES.map((c) => <span key={c}><PuntoPerfil perfil={c} />{PERFILES[c] ?? "Sin definir"}</span>)}</div>
+        </Tarjeta>
+
+        <Tarjeta titulo="Tiempo libre por semana" sub="Pregunta 3 del reto: la carga debe ajustarse a quien estudia, trabaja y cuida su hogar." id="disp">
+          <div className="grid-2" style={{ gap: "0.75rem", marginBottom: "0.5rem" }}>
+            <div className="card plano kpi" style={{ padding: "0.9rem" }}><div><div className="valor" style={{ color: "var(--bad)" }}>{r.disponibilidad.poca_disponibilidad}</div><div className="etq">con 4 h o menos</div></div></div>
+            <div className="card plano kpi" style={{ padding: "0.9rem" }}><div><div className="valor">{r.disponibilidad.trabaja_y_hogar}</div><div className="etq">trabajan y tienen hogar a cargo</div></div></div>
+          </div>
+          <Columnas alto="12rem" datos={r.disponibilidad.por_rango.map((x, i) => ({
+            clave: x.rango, etiqueta: x.rango, partes: [{ valor: x.estudiantes, color: i < 2 ? "var(--bad)" : "var(--p-cloud)", nombre: "Estudiantes" }],
+          }))} />
+          <p className="tiny muted" style={{ marginTop: "0.75rem", marginBottom: 0 }}>{r.disponibilidad.horas_imputadas} estudiantes no respondieron sus horas: se supusieron 6 h/semana.</p>
+        </Tarjeta>
+      </div>
+
+      <SeccionTitulo num={3} titulo="¿Qué oferta abrir y a quién apoyar?" />
       <div className="grid-2">
-        <Tarjeta pregunta="Qué oferta abrir" titulo="Brechas más frecuentes (consolidación)" id="brechas">
+        <Tarjeta titulo="Brechas más frecuentes" sub="% de estudiantes en consolidación a quienes les falta cada competencia para su perfil." id="brechas">
           <div className="barras">
-            {r.brechas.map((b) => <Barra key={b.competencia} etiqueta={b.nombre} valor={b.estudiantes} max={maxBrecha} texto={`${pct(b.porcentaje)}`} color="var(--bad)" titulo={`Brecha promedio: ${b.brecha_promedio}`} />)}
+            {r.brechas.slice(0, 8).map((b) => <Barra key={b.competencia} etiqueta={b.nombre} valor={b.estudiantes} max={maxBrecha} texto={`${pct(b.porcentaje)} · ${b.estudiantes} est.`} color="var(--p-ciber)" titulo={`Brecha promedio: ${b.brecha_promedio}`} />)}
           </div>
-          <p className="tiny muted" style={{ marginTop: "0.5rem" }}>% de estudiantes en consolidación con brecha en la competencia, frente a su perfil objetivo.</p>
         </Tarjeta>
-        <Tarjeta pregunta="Demanda proyectada" titulo="Actividades más recomendadas" id="demanda">
-          <div className="tabla-wrap">
-            <table>
-              <thead><tr><th>Actividad</th><th className="num">Recomendada a</th><th className="num">En plan del semestre</th></tr></thead>
-              <tbody>{r.demanda_oferta.map((a) => (
-                <tr key={a.id_actividad}><td>{a.nombre}<div className="tiny muted">{TIPO[a.tipo]} · {a.proveedor}</div></td><td className="num">{a.recomendada}</td><td className="num">{a.en_plan_semestre}</td></tr>
-              ))}</tbody>
-            </table>
+        <Tarjeta titulo="Actividades con más demanda" sub="A cuántos estudiantes se les recomienda cada actividad y cuántos la tienen en su plan de este semestre." id="demanda">
+          <div className="barras">
+            {r.demanda_oferta.slice(0, 8).map((a) => (
+              <div key={a.id_actividad} className="barra">
+                <div className="cab"><span>{a.nombre} <span className="tiny muted">· {TIPO[a.tipo]}</span></span><span className="val">{a.recomendada}</span></div>
+                <div className="pista" role="img" aria-label={`${a.nombre}: recomendada a ${a.recomendada}, en plan de ${a.en_plan_semestre}`}>
+                  <div className="relleno" style={{ width: `${(a.recomendada / maxDemanda) * 100}%`, background: "#b9cde0" }} />
+                  <div className="relleno" style={{ width: `${(a.en_plan_semestre / maxDemanda) * 100}%`, background: "var(--p-datos)" }} />
+                </div>
+              </div>
+            ))}
           </div>
+          <div className="leyenda"><span><span className="dot" style={{ background: "#b9cde0" }} />Recomendada a</span><span><span className="dot" style={{ background: "var(--p-datos)" }} />En su plan de este semestre</span></div>
         </Tarjeta>
       </div>
 
-      <Tarjeta pregunta="Preguntas 3 y 5" titulo="Estudiantes que necesitan apoyo" id="apoyo">
-        <p className="small muted">Consolidación, ordenados por prioridad: baja afinidad con su perfil, poco tiempo y carga de trabajo y hogar.</p>
+      <Tarjeta titulo="Estudiantes que necesitan apoyo" id="apoyo"
+        sub="En consolidación y ordenados por prioridad: baja afinidad con su perfil, poco tiempo libre y carga de trabajo u hogar.">
         <div className="tabla-wrap">
           <table>
-            <thead><tr><th>Estudiante</th><th className="num">Semestre</th><th>Perfil</th><th className="num">Afinidad</th><th>Motivos</th><th /></tr></thead>
+            <thead><tr><th>Estudiante</th><th className="num">Semestre</th><th>Perfil</th><th style={{ minWidth: "9rem" }}>Afinidad</th><th>Por qué</th><th /></tr></thead>
             <tbody>{r.apoyo.map((a) => (
               <tr key={a.id}>
-                <td>{a.id}</td><td className="num">{a.semestre}</td><td>{a.perfil ? PERFILES[a.perfil] : "—"}</td><td className="num">{pct(a.afinidad)}</td>
-                <td className="small">{a.motivos.join(" · ")}</td>
+                <td style={{ fontWeight: 650 }}>{a.id}</td><td className="num">{a.semestre}</td>
+                <td><span className="row" style={{ gap: "0.4rem", flexWrap: "nowrap" }}><PuntoPerfil perfil={a.perfil} />{a.perfil ? PERFILES[a.perfil] : "Sin definir"}</span></td>
+                <td><Barra etiqueta="" valor={a.afinidad} texto={pct(a.afinidad)} color={a.afinidad < 0.4 ? "var(--bad)" : "var(--warn)"} /></td>
+                <td><div className="row" style={{ gap: "0.35rem" }}>{a.motivos.map((m) => <span key={m} className="chip">{m}</span>)}</div></td>
                 <td><button className="btn sec chico" onClick={() => verEstudiante(a.id)}>Ver ruta</button></td>
               </tr>
             ))}</tbody>
@@ -154,10 +159,10 @@ export default function Director({ verEstudiante }: { verEstudiante: (id: string
         {POWERBI_URL ? (
           <iframe title="Tablero del programa en Power BI (datos simulados)" src={POWERBI_URL} style={{ width: "100%", height: "70vh", border: 0 }} allowFullScreen />
         ) : (
-          <p className="small">
+          <p style={{ margin: 0 }}>
             Las tablas del modelo dimensional se exportan a <code>analytics/powerbi/datos/</code> y la guía <code>analytics/powerbi/README.md</code> explica cómo armar
-            el informe en Power BI Desktop en unos 30 minutos. Cuando se publique con "Publicar en la web" (solo datos simulados), basta con definir
-            <code> VITE_POWERBI_URL</code> para verlo aquí. Mientras tanto, este tablero muestra las mismas métricas.
+            el informe en Power BI Desktop en unos 30 minutos. Al publicarlo con "Publicar en la web" (solo datos simulados), basta con definir
+            <code>VITE_POWERBI_URL</code> para verlo aquí. Mientras tanto, este tablero muestra las mismas métricas.
           </p>
         )}
       </Tarjeta>

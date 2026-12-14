@@ -33,24 +33,29 @@ Aviso de privacidad → elige perfil o competencias → coincidencias con banda 
 
 | Decisión | Por qué |
 |---|---|
-| **Primero celular** (una columna; rejillas desde 720 px) | Muchos estudiantes usan el celular. Verificado a 375 px |
-| Paleta: azul noche `#14213D` (institucional) y ámbar `#F2A541` (el "momento justo") | Dos colores de marca y uno por perfil, siempre el mismo en todas las vistas |
-| Color por perfil: datos `#2A6F97`, software `#6A4C93`, ciberseguridad `#B23A48`, cloud `#1F8A7D` | El estudiante reconoce "su" color en el mapa, las tarjetas y el director |
-| Fuente del sistema (`system-ui`) | Cero descargas, legible en cualquier dispositivo |
-| Gráficas propias (barras, medidor, barras apiladas) | Lo necesario sin una librería de 300 KB a 1 MB (ADR-0007) |
-| Números con su significado ("64 % · Afinidad con tu perfil objetivo") | Un porcentaje solo no dice nada |
-| Explicación visible en cada sugerencia, con el cálculo desplegable | Requisito del reto: lógica explicable |
+| **Primero celular** (una columna; rejillas desde 700 px y 1080 px) | Muchos estudiantes usan el celular. Verificado a 375 px sin desbordes horizontales |
+| **Ancho de hasta 1440 px** y márgenes que crecen con la ventana | Aprovechar pantallas grandes sin dejar huecos; las tarjetas se reparten en 2 o 3 columnas |
+| Paleta complementaria: azul noche `#16263F` (chronos, el tiempo que pasa) y ámbar `#E3A23B` (kairós, el momento de actuar) | El contraste azul/ámbar separa lo institucional de la acción: lo ámbar siempre es "haz esto" |
+| **Sin blanco puro**: fondo papel `#EFEAE1` y tarjetas hueso `#FAF7F1` | El blanco puro encandila en sesiones largas; el papel cálido baja el brillo sin perder contraste |
+| Color por perfil, repartido en el círculo cromático con saturación pareja: datos `#2F6F9F`, software `#7A5BA6`, ciberseguridad `#C0564C`, cloud `#2A8C7E` | Ningún perfil domina y el estudiante reconoce "su" color en todas las vistas |
+| Letra base de 17 px; títulos de 28 a 42 px según la ventana | Lectura cómoda en celular y en proyector durante la sustentación |
+| **Una idea por tarjeta y textos cortos**; el detalle va en desplegables ("¿Por qué te la sugerimos?") | Menos texto amontonado; quien quiere el cálculo lo abre |
+| Guía de 3 pasos al inicio del tablero del director | Hace la vista didáctica: dice en qué orden leerla |
+| Navegación por rol con iconos en la cabecera (antes, una lista desplegable) | Las 7 vistas quedan a la vista y a un clic |
+| "Tu próximo paso" destacado y el resto del plan por momento (este semestre, más adelante, intersemestral) | Responde "qué hago ahora" sin leer seis tarjetas iguales |
+| Gráficas propias: medidor, radar de competencias, pesas (pensum frente a industria), columnas apiladas, barras con etiqueta arriba | Cada gráfica compara lo que hay con lo que se pide, sin una librería de 300 KB a 1 MB (ADR-0007) |
+| Ilustración chronos/kairós en el inicio | Explica el nombre y las dos etapas con una imagen |
+| Números con su significado ("64 % → 71 %: tu afinidad sube") | Un porcentaje solo no dice nada |
 | Aviso permanente "Demo con datos simulados" | No presentar datos simulados como reales (B1.5) |
 | Indicador "En vivo" o "Snapshot" en la cabecera | Saber si se está viendo la API o el respaldo |
-| Selector de rol en la cabecera, sin autenticación | B8: demo sin login real |
 | Rutas con `#` (hash) | Funciona en GitHub Pages sin configurar el servidor |
 
 ## Accesibilidad
 
-- Contraste **AA**: el texto en ámbar usa `--accent-ink #7A4A00` sobre fondo claro; el gris secundario `#545D6E` sobre blanco.
-- Navegación con teclado: enlace "Saltar al contenido", foco visible (contorno ámbar de 3 px), botones reales (`<button>`), pestañas con `role="tab"` y `aria-selected`.
+- Contraste **AA**: el texto en ámbar usa `--accent-ink #7F4D05` sobre papel; el gris secundario `#586071` sobre las tarjetas hueso (más de 5:1). El texto sobre azul noche es crema `#F4EFE6`.
+- Navegación con teclado: enlace "Saltar al contenido", foco visible (contorno ámbar de 3 px), botones reales (`<button>`), navegación con `aria-current="page"`, pestañas con `role="tab"` y `aria-selected`.
 - Formularios con `<label for>` en todos los campos; filtros de competencias con `aria-pressed`.
-- Las barras tienen `role="img"` y `aria-label` con el valor; los números se muestran también en texto, no solo con color.
+- Las barras, el radar, las pesas y las columnas tienen `role="img"` y `aria-label` con el valor; los números se muestran también en texto, no solo con color.
 - `prefers-reduced-motion` desactiva las transiciones.
 - `lang="es"` y títulos de pestaña por vista ("Estudiante · Kairo").
 - Estilos de impresión para el perfil profesional.

@@ -7,16 +7,17 @@ import Academias from "./views/Academias";
 import Expertos from "./views/Expertos";
 import Admin from "./views/Admin";
 import Inicio from "./views/Inicio";
+import { Icono } from "./components";
 
 // Selector de rol para la demo, sin autenticación real (B8, B11).
 const ROLES = [
-  { id: "inicio", texto: "Inicio" },
-  { id: "estudiante", texto: "Estudiante" },
-  { id: "director", texto: "Director de programa" },
-  { id: "empresas", texto: "Empresas y reclutadores" },
-  { id: "academias", texto: "Academias y aliados" },
-  { id: "expertos", texto: "Expertos" },
-  { id: "admin", texto: "Unidad de Analítica (admin)" },
+  { id: "inicio", texto: "Inicio", corto: "Inicio" },
+  { id: "estudiante", texto: "Estudiante", corto: "Estudiante" },
+  { id: "director", texto: "Director de programa", corto: "Director" },
+  { id: "empresas", texto: "Empresas y reclutadores", corto: "Empresas" },
+  { id: "academias", texto: "Academias y aliados", corto: "Academias" },
+  { id: "expertos", texto: "Expertos", corto: "Expertos" },
+  { id: "admin", texto: "Unidad de Analítica (admin)", corto: "Datos" },
 ] as const;
 type Rol = (typeof ROLES)[number]["id"];
 
@@ -52,24 +53,23 @@ export default function App() {
       <header className="header">
         <div className="header-inner">
           <a className="brand" href="#/inicio" aria-label="Kairo, ir al inicio">
-            <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-              <circle cx="16" cy="16" r="14" fill="none" stroke="#fff" strokeWidth="2.5" />
-              <path d="M16 7v9l6 4" stroke="#f2a541" strokeWidth="3" fill="none" strokeLinecap="round" />
+            <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+              <circle cx="16" cy="16" r="14" fill="none" stroke="#f4efe6" strokeWidth="2.5" />
+              <path d="M16 7v9l6 4" stroke="#e3a23b" strokeWidth="3" fill="none" strokeLinecap="round" />
             </svg>
             Kairo <small>el momento justo para tu futuro profesional</small>
           </a>
           <span className="spacer" />
+          <nav className="nav" aria-label="Ver Kairo como">
+            {ROLES.map((r) => (
+              <a key={r.id} href={`#/${r.id}`} aria-current={rol === r.id ? "page" : undefined} title={r.texto}>
+                <Icono n={r.id} size={18} />{r.corto}
+              </a>
+            ))}
+          </nav>
           <span className={`badge-fuente ${fuente}`} title={fuente === "api" ? "Datos calculados en vivo por la API" : "Datos del snapshot precalculado por el mismo motor"}>
             {fuente === "api" ? "En vivo" : "Snapshot"}
           </span>
-          <div className="role">
-            <label htmlFor="rol" style={{ color: "#fff", fontWeight: 400 }}>Ver como</label>
-            <select id="rol" value={rol} onChange={(e) => ir(e.target.value)}>
-              {ROLES.map((r) => (
-                <option key={r.id} value={r.id}>{r.texto}</option>
-              ))}
-            </select>
-          </div>
         </div>
       </header>
       <div className="aviso-sim" role="note">Demo con datos simulados: no representan personas, notas ni empresas reales.</div>
