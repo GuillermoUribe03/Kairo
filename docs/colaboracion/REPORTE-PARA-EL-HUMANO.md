@@ -61,7 +61,7 @@ Todas en estado "Aceptado provisional (modo autónomo)". Lista en [decisiones-pe
 
 1. **¿Tienes el pensum real de Ingeniería de Sistemas?** Supuesto: pensum ilustrativo de 44 asignaturas, marcado como simulado. Si lo tienes: se reemplaza `PENSUM` en `scripts/generate_data.py` (~1 h, con los aportes a competencias).
 2. **¿Vas a armar el tablero en Power BI Desktop?** Supuesto: sí, con la guía de `analytics/powerbi/README.md` (~30 min). Si no: el tablero del director en el frontend tiene las mismas métricas y está documentado como alternativa.
-3. **¿El repositorio en GitHub se llamará `kairo`?** Supuesto: sí. La demo en Pages usa la ruta base `/kairo/` (`frontend/vite.config.ts`). Si se llama distinto, cambia esa línea.
+3. **¿El repositorio en GitHub se llamará `kairo`?** Resuelto: se llama `Kairo` (con mayúscula). La demo en Pages usa la ruta base `/Kairo/` en `frontend/vite.config.ts`, porque GitHub Pages distingue mayúsculas en la ruta.
 4. **¿Quieres publicar la demo en GitHub Pages?** No hice push (instrucción del modo autónomo). Al hacer push a `main`, el workflow `pages.yml` la publica; antes hay que activar Pages con la fuente "GitHub Actions" en la configuración del repositorio.
 5. **¿Te sirve la tasa de consentimiento simulada (61 de 93 estudiantes de semestre 5+)?** Supuesto: ~65 % para que la vista de empresas tenga datos y muestre el filtro.
 
