@@ -1,2 +1,7 @@
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+# Copias que Power BI Desktop escribe en su formato nuevo (TMDL/PBIR) al guardar.
+# El proyecto usa model.bim y report.json, que genera scripts/generar_powerbi.py.
+**/definition/
+**/.platform
+**/.pbi/

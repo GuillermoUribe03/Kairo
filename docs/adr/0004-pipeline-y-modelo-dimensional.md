@@ -32,4 +32,6 @@ Modelo dimensional:
 - Los hechos del motor se precalculan para 200 estudiantes en menos de 1 segundo; a mayor escala habría que calcularlos de forma incremental.
 
 ## Cómo explicarlo al jurado
-"Cada fuente tiene un adaptador que sabe pedir sus datos y traducirlos a nuestro lenguaje. El pipeline es una cadena de pasos pequeños, y cada corrección queda registrada con su regla y un ejemplo. El resultado es un modelo estrella que consumen igual el motor, la API y Power BI."
+"Cada fuente tiene un adaptador que sabe pedir sus datos y traducirlos a nuestro lenguaje. El pipeline es una cadena de pasos pequeños, y cada corrección queda registrada con su regla y un ejemplo. El resultado es un modelo dimensional que consumen igual el motor, la API y Power BI."
+
+> **Precisión (2026-12-14):** el modelo es una **constelación**, no una estrella única: varias tablas de hechos comparten las mismas dimensiones (ver `docs/03-arquitectura.md`).

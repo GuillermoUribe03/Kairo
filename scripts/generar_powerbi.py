@@ -1,4 +1,8 @@
-"""Genera el proyecto de Power BI (.pbip) del tablero del director a partir de los CSV exportados."""
+"""Genera el proyecto de Power BI (.pbip) del tablero del director a partir de los CSV exportados.
+
+Modelo dimensional en constelación: varias tablas de hechos que comparten las dimensiones de estudiante,
+competencia, perfil, actividad y asignatura. ESCO cuelga de competencia y perfil (copo de nieve), los agregados
+alimentan gráficas puntuales y las tablas de calidad y linaje son de gobierno del dato, sin relaciones."""
 import csv
 import itertools
 import json
@@ -12,7 +16,7 @@ NOMBRE = "Kairo-Director"
 URL = "https://raw.githubusercontent.com/GuillermoUribe03/Kairo/main/analytics/powerbi/datos/"
 
 TABLAS = [
-    "dim_estudiante", "dim_competencia", "dim_perfil", "dim_asignatura", "dim_actividad", "dim_oferta_laboral",
+    "dim_estudiante", "dim_competencia", "dim_perfil", "dim_asignatura", "dim_actividad",
     "dim_competencia_esco", "dim_perfil_esco",
     "fact_afinidad", "fact_brecha", "fact_nivel_competencia", "fact_recomendacion", "fact_requerimiento_perfil",
     "fact_historial", "fact_actividad_completada",
@@ -86,7 +90,8 @@ MEDIDAS = [
 ]
 
 RELACIONES = [
-    ("dim_estudiante", "id_estudiante", ["fact_afinidad", "fact_brecha", "fact_nivel_competencia", "fact_recomendacion", "fact_historial", "fact_actividad_completada"]),
+    ("dim_estudiante", "id_estudiante", ["fact_afinidad", "fact_brecha", "fact_nivel_competencia", "fact_recomendacion", "fact_historial", "fact_actividad_completada",
+                                         "agg_estudiantes_apoyo"]),
     ("dim_competencia", "codigo", ["fact_nivel_competencia", "fact_brecha", "fact_requerimiento_perfil", "agg_mercado_vs_programa", "dim_competencia_esco"]),
     ("dim_perfil", "codigo", ["fact_afinidad", "fact_requerimiento_perfil", "fact_brecha", "agg_cobertura_pensum", "dim_perfil_esco"]),
     ("dim_actividad", "id_actividad", ["fact_recomendacion", "fact_actividad_completada"]),
@@ -107,7 +112,8 @@ def modelo():
     rels = []
     for desde, clave, hacia in RELACIONES:
         for t in hacia:
-            rels.append({"name": str(uuid.uuid5(uuid.NAMESPACE_URL, f"{desde}-{t}")), "fromTable": t, "fromColumn": COL_HACIA[desde],
+            col = "id" if t == "agg_estudiantes_apoyo" else COL_HACIA[desde]
+            rels.append({"name": str(uuid.uuid5(uuid.NAMESPACE_URL, f"{desde}-{t}")), "fromTable": t, "fromColumn": col,
                          "toTable": desde, "toColumn": clave})
     leer = ("(archivo as text) as table =>\nlet\n"
             "    Ruta = CarpetaDatos & archivo,\n"

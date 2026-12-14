@@ -313,63 +313,6 @@
         ]
       },
       {
-        "name": "dim_oferta_laboral",
-        "columns": [
-          {
-            "name": "id_oferta",
-            "dataType": "string",
-            "sourceColumn": "id_oferta",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "cargo",
-            "dataType": "string",
-            "sourceColumn": "cargo",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "perfil",
-            "dataType": "string",
-            "sourceColumn": "perfil",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "empresa",
-            "dataType": "string",
-            "sourceColumn": "empresa",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "nivel",
-            "dataType": "string",
-            "sourceColumn": "nivel",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "ciudad",
-            "dataType": "string",
-            "sourceColumn": "ciudad",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "publicada",
-            "dataType": "string",
-            "sourceColumn": "publicada",
-            "summarizeBy": "none"
-          }
-        ],
-        "partitions": [
-          {
-            "name": "dim_oferta_laboral",
-            "mode": "import",
-            "source": {
-              "type": "m",
-              "expression": "let\n    Origen = LeerCsv(\"dim_oferta_laboral.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"id_oferta\", type text}, {\"cargo\", type text}, {\"perfil\", type text}, {\"empresa\", type text}, {\"nivel\", type text}, {\"ciudad\", type text}, {\"publicada\", type text}}, \"en-US\")\nin\n    Tipos"
-            }
-          }
-        ]
-      },
-      {
         "name": "dim_competencia_esco",
         "columns": [
           {
@@ -1203,6 +1146,13 @@
         "name": "a11ddd81-641c-56ab-a3a5-e053ee862c1e",
         "fromTable": "fact_actividad_completada",
         "fromColumn": "id_estudiante",
+        "toTable": "dim_estudiante",
+        "toColumn": "id_estudiante"
+      },
+      {
+        "name": "500b177a-b95e-5701-a0b2-3c3f1de6812a",
+        "fromTable": "agg_estudiantes_apoyo",
+        "fromColumn": "id",
         "toTable": "dim_estudiante",
         "toColumn": "id_estudiante"
       },

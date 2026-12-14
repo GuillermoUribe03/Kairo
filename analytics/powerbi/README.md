@@ -10,7 +10,7 @@ El tablero está listo como **proyecto de Power BI** (`.pbip`, formato de texto 
 2. Pulsa **Actualizar** (Inicio → Actualizar). Si pregunta cómo conectarse a `raw.githubusercontent.com`, elige **Anónimo** → Conectar. No hace falta iniciar sesión.
 3. Para usar los CSV de tu equipo en lugar de los de GitHub: **Transformar datos → Editar parámetros → `CarpetaDatos`** y escribe la ruta de `analytics/powerbi/datos/` terminada en `\`.
 
-Incluye: 21 tablas del modelo en estrella, sus relaciones, 19 medidas DAX y 5 páginas (Resumen, Pensum y mercado, Estudiantes, Oferta y demanda, Calidad de datos), con la paleta de Kairo. Lo genera `scripts/generar_powerbi.py` a partir de las columnas de los CSV; si quieres guardarlo como un solo archivo, usa **Archivo → Guardar como → .pbix**.
+Incluye: 20 tablas del modelo dimensional en **constelación** (varias tablas de hechos que comparten las dimensiones de estudiante, competencia, perfil, actividad y asignatura), sus relaciones, 19 medidas DAX y 5 páginas (Resumen, Pensum y mercado, Estudiantes, Oferta y demanda, Calidad de datos), con la paleta de Kairo. Lo genera `scripts/generar_powerbi.py` a partir de las columnas de los CSV; si quieres guardarlo como un solo archivo, usa **Archivo → Guardar como → .pbix**.
 
 El frontend muestra además un **tablero alternativo** con las mismas métricas (rol "Director de programa"), para quien no tenga Power BI.
 

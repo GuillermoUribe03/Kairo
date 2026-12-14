@@ -70,7 +70,9 @@ flowchart TB
 | Docker Compose | Alternativa opcional reproducible | Obligatorio (barrera en la demo) · ADR-0002 |
 | GitHub Actions | Pruebas + ruff en cada push; despliegue a Pages | |
 
-## Modelo dimensional (estrella)
+## Modelo dimensional (constelación)
+
+No es una estrella única sino una **constelación** (o esquema de galaxia): varias tablas de hechos (afinidad, brecha, nivel, recomendación, requerimiento, historial, actividad completada) que **comparten** las dimensiones de estudiante, competencia, perfil, actividad y asignatura. Por eso un filtro por perfil o semestre aplica a todos los hechos a la vez. Además hay tablas puente (aportes a competencias), dos ramas de copo de nieve para ESCO (`dim_competencia_esco`, `dim_perfil_esco`), agregados para gráficas puntuales (`agg_*`) y tablas de gobierno del dato sin relaciones (`calidad_*`, `linaje`).
 
 ```mermaid
 erDiagram

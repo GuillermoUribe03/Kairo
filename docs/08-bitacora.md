@@ -203,7 +203,17 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 - **Tipo:** datos
 - **Problema:** al preparar las preguntas del jurado, el humano notó que el `.pbix` no estaba construido: solo había CSV y una guía de 30 minutos.
 - **Causa:** en el modo autónomo se dejó para el humano porque requería Power BI Desktop.
-- **Decisión:** generar un **proyecto de Power BI** (`.pbip`, texto versionable) con `scripts/generar_powerbi.py`: 21 tablas leídas desde los CSV publicados en GitHub (o una carpeta local, con el parámetro `CarpetaDatos`), relaciones del modelo en estrella, 19 medidas DAX y 5 páginas con la paleta de Kairo. Se probó abriéndolo y actualizándolo en Power BI Desktop.
+- **Decisión:** generar un **proyecto de Power BI** (`.pbip`, texto versionable) con `scripts/generar_powerbi.py`: 20 tablas leídas desde los CSV publicados en GitHub (o una carpeta local, con el parámetro `CarpetaDatos`), relaciones del modelo dimensional, 19 medidas DAX y 5 páginas con la paleta de Kairo. Se probó abriéndolo y actualizándolo en Power BI Desktop.
 - **Retos al probarlo:** (1) la columna `nivel` de `dim_oferta_laboral` es texto ("practicante") y se convertía a número como el `nivel` de otras tablas: se tipó por tabla. (2) "% con brecha" pasaba del 100 % porque el numerador contaba también estudiantes en exploración: se filtró a consolidación. (3) Sin un perfil elegido, el gráfico de pensum sumaba los cuatro perfiles: la medida solo responde con un perfil y el segmentador empieza en "Analista o científico de datos".
 - **Resultado:** las cifras coinciden con la web (200 estudiantes, 67 % con interés, 50 % de afinidad, cobertura de datos 68 %).
 - **Lección:** un tablero no está terminado hasta abrirlo con los datos reales del modelo; las tres fallas solo aparecieron al actualizar.
+
+## BIT-021: Llamábamos "estrella" a un modelo que es una constelación
+- **Fecha:** 2026-12-14    **Fase:** 7    **Estado:** Resuelto
+- **Tipo:** datos
+- **Problema:** al preparar el correo de entrega, el humano preguntó si el tablero era de verdad un modelo en estrella. Al revisarlo: tiene 7 tablas de hechos que comparten dimensiones (constelación), dos ramas de copo de nieve para ESCO, agregados y tablas de gobierno sin relaciones; además `agg_estudiantes_apoyo` no estaba relacionada y `dim_oferta_laboral` quedaba huérfana en Power BI.
+- **Causa:** se usó "estrella" como nombre genérico de "modelo dimensional".
+- **Decisión:** nombrarlo con precisión (constelación) en la documentación; relacionar `agg_estudiantes_apoyo[id]` con `dim_estudiante`; quitar `dim_oferta_laboral` del tablero (sigue en el almacén SQLite y en los CSV; lo que piden las ofertas ya está en `fact_requerimiento_perfil`).
+- **Resultado:** 20 tablas y 20 relaciones en el tablero, probado en Power BI Desktop; la lista de apoyo responde a los filtros.
+- **Lección:** los nombres técnicos también se sustentan: usar el término exacto evita una pregunta difícil del jurado.
+
