@@ -110,12 +110,12 @@ def _mercado() -> FastAPI:
 
 
 def _taxonomia() -> FastAPI:
-    app = FastAPI(title="taxonomia-competencias", description="Referencia de competencias y perfiles (inspirada en ESCO).")
+    app = FastAPI(title="taxonomia-competencias", description="Referencia de competencias y perfiles, enlazados con ESCO v1.2.0.")
 
     @app.get("/competencias")
     def competencias() -> dict:
         datos = _load("taxonomia-competencias")
-        return {"escala": datos["escala"], "competencias": datos["competencias"]}
+        return {"escala": datos["escala"], "esco": datos.get("esco"), "competencias": datos["competencias"]}
 
     @app.get("/perfiles")
     def perfiles() -> list[dict]:

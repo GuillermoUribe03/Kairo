@@ -49,6 +49,30 @@ PERFILES = [
     ("CLOUD", "Ingeniero cloud y DevOps"),
 ]
 
+# Enlace con ESCO v1.2.0 (Comisión Europea). Verificado contra la API oficial el 2026-12-14 (ADR-0008).
+# Correspondencia aproximada: cada competencia de Kairo agrupa uno o dos conceptos ESCO.
+ESCO_BASE = "http://data.europa.eu/esco/"
+ESCO_COMPETENCIAS = {
+    "PROG": [("skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97", "programación informática", "conocimiento")],
+    "BD": [("skill/43ae58b9-5e56-4524-b45a-b422777a0576", "base de datos", "conocimiento"), ("skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742", "SQL", "conocimiento")],
+    "EST": [("skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833", "estadística", "conocimiento"), ("skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f", "realizar un análisis de datos", "capacidad")],
+    "ML": [("skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43", "aprendizaje automático", "conocimiento")],
+    "WEB": [("skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28", "programación web", "conocimiento")],
+    "RED": [("skill/02058de6-4b98-449f-8a45-8588b0eb2446", "ingeniería de redes", "conocimiento"), ("skill/6e4f75b4-c60f-4623-a9ba-760c8245753b", "protocolos de comunicación de las TIC", "conocimiento")],
+    "SEG": [("skill/8088750d-8388-4170-a76f-48354c469c44", "ciberseguridad", "conocimiento")],
+    "NUBE": [("skill/bd14968e-e409-45af-b362-3495ed7b10e0", "tecnologías en la nube", "conocimiento")],
+    "ISW": [("skill/dba46f87-0831-49cd-a1c7-340a653c0221", "metodología ágil de desarrollo de software", "conocimiento"), ("skill/f0de4973-0a70-4644-8fd4-3a97080476f4", "DevOps", "conocimiento")],
+    "BI": [("skill/143769cb-b61e-47d8-a61e-eedfbec1016c", "inteligencia empresarial", "conocimiento"), ("skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389", "proporcionar presentaciones visuales de datos", "capacidad")],
+    "COM": [("skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7", "comunicación", "conocimiento")],
+    "GP": [("skill/7111b95d-0ce3-441a-9d92-4c75d05c4388", "gestión de proyectos", "conocimiento")],
+}
+ESCO_PERFILES = {
+    "DATOS": [("occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30", "científico de datos/científica de datos", "2511.4"), ("occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2", "analista de datos", "2511.3")],
+    "SOFT": [("occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1", "desarrollador de software/desarrolladora de software", "2512.4")],
+    "CIBER": [("occupation/0464b062-cea6-4164-b10d-956c61956ae7", "administrador de seguridad de TIC/administradora de seguridad de TIC", "2529.6"), ("occupation/76ef0a87-6afe-4560-b5d0-9a086abe45c5", "hacker ético/hacker ética", "2529.4")],
+    "CLOUD": [("occupation/349ee6f6-c295-4c38-9b98-48765b55280e", "ingeniero de sistemas en la nube/ingeniera de sistemas en la nube", "2512.1"), ("occupation/cc867bee-ab5c-427f-9244-f7a204d9574b", "ingeniero de DevOps en la nube/ingeniera de DevOps en la nube", "2512.7")],
+}
+
 # Probabilidad de que una oferta de cada perfil pida cada competencia.
 # El motor NO usa esta tabla: deriva los requisitos contando las ofertas generadas.
 DEMANDA = {
@@ -369,10 +393,16 @@ def generar_mercado(rng: random.Random) -> dict:
 
 
 def generar_taxonomia() -> dict:
-    return {"aviso": "Taxonomía de referencia de Kairo, inspirada en la estructura de ESCO (competencias y ocupaciones). Las etiquetas son propias.",
+    return {"aviso": "Taxonomía de referencia de Kairo: 12 competencias y 4 perfiles propios, enlazados con ESCO v1.2.0 "
+                     "(Comisión Europea). Cada enlace se verificó contra la API oficial de ESCO; la correspondencia es aproximada.",
+            "esco": {"version": "v1.2.0", "verificado": "2026-12-14", "portal": "https://esco.ec.europa.eu/es"},
             "escala": {"0": "Sin evidencia", "1": "Básico", "2": "Intermedio", "3": "Avanzado"},
-            "competencias": [{"codigo": c, "nombre": n, "descripcion": d, "sinonimos": s} for c, n, d, s in COMPETENCIAS],
-            "perfiles": [{"codigo": p, "nombre": n} for p, n in PERFILES]}
+            "competencias": [{"codigo": c, "nombre": n, "descripcion": d, "sinonimos": s,
+                              "esco": [{"uri": ESCO_BASE + u, "etiqueta": e, "tipo": t} for u, e, t in ESCO_COMPETENCIAS[c]]}
+                             for c, n, d, s in COMPETENCIAS],
+            "perfiles": [{"codigo": p, "nombre": n,
+                          "esco": [{"uri": ESCO_BASE + u, "etiqueta": e, "codigo_esco": k} for u, e, k in ESCO_PERFILES[p]]}
+                         for p, n in PERFILES]}
 
 
 def main(seed: int = 42, out: Path = OUT) -> None:

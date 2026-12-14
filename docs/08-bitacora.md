@@ -187,3 +187,13 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 - **Decisión:** nuevo sistema visual sin dependencias nuevas: paleta complementaria azul noche y ámbar con fondos de papel (sin blanco puro), letra base de 17 px, ancho de hasta 1440 px, navegación por rol con iconos, ilustración chronos/kairós en el inicio, "Tu próximo paso" destacado, radar de competencias, gráfico de pesas para pensum frente a industria, columnas apiladas para intereses y guía de lectura en el tablero del director. Detalle en `docs/06-ux-ui.md`.
 - **Resultado:** las 7 vistas revisadas en el navegador a 1440 px y a 375 px, sin desbordes horizontales; 117 pruebas y ruff en verde; los dos builds (local y Pages) compilan.
 - **Lección:** que funcione no basta para una demo: si el jurado no entiende la pantalla en segundos, la lógica de fondo no se ve.
+
+## BIT-019: La taxonomía decía "inspirada en ESCO" sin un solo código oficial
+- **Fecha:** 2026-12-14    **Fase:** 9    **Estado:** Resuelto
+- **Tipo:** datos
+- **Problema:** al preparar la sustentación, el humano preguntó si se había usado ESCO u O*NET. La respuesta honesta era que no: la taxonomía era propia y solo tomaba la idea de ESCO, aunque CLAUDE.md la describe como "basada en ESCO u O*NET".
+- **Causa:** en el modo autónomo se priorizó que el motor funcionara; el enlace con un estándar quedó como frase y no como dato.
+- **Decisión:** enlazar cada competencia con 1 o 2 conceptos ESCO y cada perfil con 1 o 2 ocupaciones ESCO, buscándolos y **verificándolos uno por uno en la API oficial de ESCO v1.2.0**, con las etiquetas oficiales en español (ADR-0008). No se importó ESCO completo (queda en la hoja de ruta).
+- **Resultado:** 17 conceptos y 7 ocupaciones en `dim_competencia_esco` y `dim_perfil_esco`, exportados a Power BI, visibles en el panel de datos (pestaña "Equivalencias ESCO") y en el mapa de perfiles del estudiante. Prueba `test_competencias_y_perfiles_enlazados_con_esco`; 118 pruebas en verde. Los resultados del motor no cambian.
+- **Lección:** si un documento dice "basado en un estándar", tiene que haber un dato que lo demuestre.
+

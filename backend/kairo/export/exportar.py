@@ -20,7 +20,7 @@ from kairo.repositories.repositorio import RepositorioSQLite
 from kairo.services import servicios as s
 
 TABLAS_POWERBI = [
-    "dim_competencia", "dim_perfil", "dim_asignatura", "dim_actividad", "dim_estudiante", "dim_oferta_laboral",
+    "dim_competencia", "dim_perfil", "dim_competencia_esco", "dim_perfil_esco", "dim_asignatura", "dim_actividad", "dim_estudiante", "dim_oferta_laboral",
     "puente_asignatura_competencia", "puente_actividad_competencia", "puente_oferta_competencia",
     "fact_historial", "fact_actividad_completada", "fact_requerimiento_perfil", "fact_nivel_competencia",
     "fact_afinidad", "fact_recomendacion", "fact_brecha", "calidad_fuente", "calidad_detalle", "linaje",

@@ -142,6 +142,8 @@ class PasoCargar(Paso):
     LINAJE = {
         "dim_competencia": ("taxonomia-competencias", "/competencias", "copia directa"),
         "dim_perfil": ("taxonomia-competencias + api-mercado-laboral", "/perfiles, /ofertas", "n_ofertas = ofertas clasificadas por cargo"),
+        "dim_competencia_esco": ("taxonomia-competencias", "/competencias", "enlace con ESCO v1.2.0, verificado en la API oficial (ADR-0008)"),
+        "dim_perfil_esco": ("taxonomia-competencias", "/perfiles", "ocupación ESCO v1.2.0 y su código ISCO-08 (ADR-0008)"),
         "dim_asignatura": ("api-academica", "/asignaturas", "copia directa"),
         "puente_asignatura_competencia": ("api-academica", "/asignaturas", "aportes del microcurrículo"),
         "dim_estudiante": ("api-academica + api-encuestas", "/estudiantes, /respuestas", "interés por palabras clave; horas y modalidad normalizadas; imputación por defecto"),

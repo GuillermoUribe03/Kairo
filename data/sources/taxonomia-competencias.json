@@ -1,5 +1,10 @@
 {
- "aviso": "Taxonomía de referencia de Kairo, inspirada en la estructura de ESCO (competencias y ocupaciones). Las etiquetas son propias.",
+ "aviso": "Taxonomía de referencia de Kairo: 12 competencias y 4 perfiles propios, enlazados con ESCO v1.2.0 (Comisión Europea). Cada enlace se verificó contra la API oficial de ESCO; la correspondencia es aproximada.",
+ "esco": {
+  "version": "v1.2.0",
+  "verificado": "2026-12-14",
+  "portal": "https://esco.ec.europa.eu/es"
+ },
  "escala": {
   "0": "Sin evidencia",
   "1": "Básico",
@@ -20,6 +25,13 @@
     "poo",
     "programacion orientada a objetos",
     "go"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "etiqueta": "programación informática",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -34,6 +46,18 @@
     "modelado de datos",
     "nosql",
     "mongodb"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+     "etiqueta": "base de datos",
+     "tipo": "conocimiento"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+     "etiqueta": "SQL",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -47,6 +71,18 @@
     "pandas",
     "r",
     "probabilidad"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "etiqueta": "estadística",
+     "tipo": "conocimiento"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
+     "etiqueta": "realizar un análisis de datos",
+     "tipo": "capacidad"
+    }
    ]
   },
   {
@@ -60,6 +96,13 @@
     "deep learning",
     "inteligencia artificial",
     "ia generativa"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+     "etiqueta": "aprendizaje automático",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -75,6 +118,13 @@
     "typescript",
     "node.js",
     "angular"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+     "etiqueta": "programación web",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -87,6 +137,18 @@
     "ccna",
     "enrutamiento",
     "networking"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/02058de6-4b98-449f-8a45-8588b0eb2446",
+     "etiqueta": "ingeniería de redes",
+     "tipo": "conocimiento"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6e4f75b4-c60f-4623-a9ba-760c8245753b",
+     "etiqueta": "protocolos de comunicación de las TIC",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -100,6 +162,13 @@
     "siem",
     "iso 27001",
     "hacking ético"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44",
+     "etiqueta": "ciberseguridad",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -115,6 +184,13 @@
     "kubernetes",
     "docker",
     "terraform"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+     "etiqueta": "tecnologías en la nube",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -129,6 +205,18 @@
     "ci/cd",
     "arquitectura de software",
     "devops"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+     "etiqueta": "metodología ágil de desarrollo de software",
+     "tipo": "conocimiento"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+     "etiqueta": "DevOps",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -141,6 +229,18 @@
     "visualización de datos",
     "dashboards",
     "inteligencia de negocios"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c",
+     "etiqueta": "inteligencia empresarial",
+     "tipo": "conocimiento"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "etiqueta": "proporcionar presentaciones visuales de datos",
+     "tipo": "capacidad"
+    }
    ]
   },
   {
@@ -153,6 +253,13 @@
     "presentaciones",
     "trabajo en equipo",
     "escritura técnica"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7",
+     "etiqueta": "comunicación",
+     "tipo": "conocimiento"
+    }
    ]
   },
   {
@@ -165,25 +272,75 @@
     "planeación",
     "liderazgo",
     "jira"
+   ],
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+     "etiqueta": "gestión de proyectos",
+     "tipo": "conocimiento"
+    }
    ]
   }
  ],
  "perfiles": [
   {
    "codigo": "DATOS",
-   "nombre": "Analista o científico de datos"
+   "nombre": "Analista o científico de datos",
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30",
+     "etiqueta": "científico de datos/científica de datos",
+     "codigo_esco": "2511.4"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2",
+     "etiqueta": "analista de datos",
+     "codigo_esco": "2511.3"
+    }
+   ]
   },
   {
    "codigo": "SOFT",
-   "nombre": "Desarrollador de software"
+   "nombre": "Desarrollador de software",
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1",
+     "etiqueta": "desarrollador de software/desarrolladora de software",
+     "codigo_esco": "2512.4"
+    }
+   ]
   },
   {
    "codigo": "CIBER",
-   "nombre": "Especialista en ciberseguridad"
+   "nombre": "Especialista en ciberseguridad",
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/occupation/0464b062-cea6-4164-b10d-956c61956ae7",
+     "etiqueta": "administrador de seguridad de TIC/administradora de seguridad de TIC",
+     "codigo_esco": "2529.6"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/occupation/76ef0a87-6afe-4560-b5d0-9a086abe45c5",
+     "etiqueta": "hacker ético/hacker ética",
+     "codigo_esco": "2529.4"
+    }
+   ]
   },
   {
    "codigo": "CLOUD",
-   "nombre": "Ingeniero cloud y DevOps"
+   "nombre": "Ingeniero cloud y DevOps",
+   "esco": [
+    {
+     "uri": "http://data.europa.eu/esco/occupation/349ee6f6-c295-4c38-9b98-48765b55280e",
+     "etiqueta": "ingeniero de sistemas en la nube/ingeniera de sistemas en la nube",
+     "codigo_esco": "2512.1"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/occupation/cc867bee-ab5c-427f-9244-f7a204d9574b",
+     "etiqueta": "ingeniero de DevOps en la nube/ingeniera de DevOps en la nube",
+     "codigo_esco": "2512.7"
+    }
+   ]
   }
  ]
 }

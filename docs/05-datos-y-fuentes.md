@@ -13,7 +13,7 @@ Cada fuente se sirve como una API independiente en `/mock/<fuente>` (`mock-apis/
 | `api-oferta-formativa` | Catálogos de academias y aliados | `/catalogo` | 33 ítems (cursos, certificaciones, diplomados, retos) | Duración en horas, semanas o meses; dedicación vacía; competencias con nombres libres |
 | `api-eventos` | Charlas, mentorías y retos de expertos | `/eventos` | 20 eventos | Fechas `2026-10-02`, `02/10/2026`, `2 oct 2026` |
 | `api-mercado-laboral` | Ofertas de empleo y práctica | `/ofertas?page=&size=` (envoltorio `count`/`next`/`results`, en inglés) | 152 ofertas | Habilidades escritas de muchas formas ("Python 3", "python", "programación en Python", "Pyhton", "PowerBI") |
-| `taxonomia-competencias` | Referencia (inspirada en ESCO) | `/competencias`, `/perfiles` | 12 competencias, 4 perfiles | Ninguno: es la referencia, con sinónimos por competencia |
+| `taxonomia-competencias` | Referencia propia enlazada con **ESCO v1.2.0** | `/competencias`, `/perfiles` | 12 competencias, 4 perfiles, 17 conceptos y 7 ocupaciones ESCO | Ninguno: es la referencia, con sinónimos por competencia y enlace a ESCO verificado en la API oficial (ADR-0008) |
 
 ## Tratamiento por fuente (resultados reales del pipeline)
 
@@ -63,6 +63,8 @@ Almacén: `data/warehouse/kairo.db` (SQLite). Se exporta a `analytics/powerbi/da
 | `dim_estudiante` | 200 | `id_estudiante` (seudónimo EST-NNNN), `programa`, `semestre` (1 a 10), `periodo_ingreso`, `etapa` (exploracion/consolidacion), `interes` (perfil o vacío), `interes_anterior`, `horas_disponibles`, `horas_imputadas` (0/1), `trabaja` (0/1), `hogar` (0/1), `modalidad_preferida`, `consentimiento` (0/1), `tiene_encuesta` (0/1) |
 | `dim_competencia` | 12 | `codigo` (PROG, BD, EST, ML, WEB, RED, SEG, NUBE, ISW, BI, COM, GP), `nombre`, `descripcion` |
 | `dim_perfil` | 4 | `codigo` (DATOS, SOFT, CIBER, CLOUD), `nombre`, `n_ofertas` |
+| `dim_competencia_esco` | 17 | `competencia`, `esco_uri`, `esco_etiqueta` (español oficial), `esco_tipo` (conocimiento o capacidad) |
+| `dim_perfil_esco` | 7 | `perfil`, `esco_uri`, `esco_etiqueta`, `codigo_esco` (empieza por el grupo ISCO-08, por ejemplo 2511.4) |
 | `dim_asignatura` | 44 | `codigo`, `nombre`, `semestre`, `creditos` |
 | `dim_actividad` | 53 | `id_actividad`, `nombre`, `proveedor`, `tipo`, `origen` (oferta/evento), `horas_totales`, `semanas`, `horas_semana`, `modalidad`, `horario_fijo`, `costo_cop`, `fecha` (solo eventos), `cupos`, `fuente` |
 | `dim_oferta_laboral` | 152 | `id_oferta`, `cargo`, `perfil` (inferido del cargo), `empresa` (simulada), `nivel`, `ciudad`, `publicada` |

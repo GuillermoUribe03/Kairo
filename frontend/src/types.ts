@@ -86,6 +86,8 @@ export interface Ruta {
     es_anterior: boolean;
   }[];
   ofertas_compatibles: { id_oferta: string; cargo: string; empresa: string; nivel: string; ciudad: string; coincidencia: number; le_falta: string[] }[];
+  /** Ocupaciones ESCO v1.2.0 enlazadas con cada perfil (ADR-0008). */
+  esco_perfiles?: Record<string, OcupacionEsco[]>;
   perfil_profesional: null | {
     titular: string;
     competencias_destacadas: { nombre: string; nivel: number }[];
@@ -96,6 +98,15 @@ export interface Ruta {
     aviso: string;
   };
 }
+
+export interface OcupacionEsco { uri: string; etiqueta: string; codigo: string }
+export interface ConceptoEsco { uri: string; etiqueta: string; tipo: string | null }
+
+/** ESCO da la forma masculina y la femenina ("científico de datos/científica de datos"): se muestra la primera y el título conserva ambas. */
+export const formaCorta = (etiqueta: string) => etiqueta.split("/")[0].trim();
+/** Enlace al portal de ESCO en español para un concepto. */
+export const urlEsco = (uri: string) =>
+  `https://esco.ec.europa.eu/es/classification/${uri.includes("/occupation/") ? "occupation" : "skill"}?uri=${encodeURIComponent(uri)}`;
 
 export const PERFILES: Record<string, string> = {
   DATOS: "Analista o científico de datos",

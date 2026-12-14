@@ -17,6 +17,8 @@ Los CSV quedan en `analytics/powerbi/datos/` (UTF-8, separador coma, **punto dec
 | `dim_estudiante.csv` | Dimensión | estudiante (seudónimo, semestre, etapa, interés, horas, trabaja, hogar, consentimiento) |
 | `dim_competencia.csv` | Dimensión | competencia (12) |
 | `dim_perfil.csv` | Dimensión | perfil profesional (4) |
+| `dim_competencia_esco.csv` | Dimensión | concepto ESCO enlazado con una competencia (17) |
+| `dim_perfil_esco.csv` | Dimensión | ocupación ESCO enlazada con un perfil (7), con su código |
 | `dim_asignatura.csv` | Dimensión | asignatura del pensum ilustrativo |
 | `dim_actividad.csv` | Dimensión | curso, certificación, diplomado, charla, mentoría o reto |
 | `dim_oferta_laboral.csv` | Dimensión | oferta laboral simulada |

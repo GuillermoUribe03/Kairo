@@ -1,7 +1,8 @@
 // Panel de datos. Pregunta: ¿qué tan confiables son los datos y de dónde viene cada uno?
 import { useState } from "react";
 import { useDatos } from "../api";
-import { Cargando, Encabezado, ErrorCarga, Kpi, Pestanas, Tarjeta } from "../components";
+import { Cargando, Encabezado, ErrorCarga, Kpi, Nota, Pestanas, Tarjeta } from "../components";
+import { urlEsco, type ConceptoEsco, type OcupacionEsco } from "../types";
 
 interface Calidad { fuente: string; leidos: number; cargados: number; corregidos: number; imputados: number; descartados: number; no_mapeados: number; nulos: number; duplicados: number; fuera_de_rango: number }
 interface Resumen {
@@ -10,13 +11,16 @@ interface Resumen {
   linaje: { tabla: string; fuente: string; endpoint: string; transformaciones: string }[];
   tablas: Record<string, number>;
   meta: Record<string, string>;
+  esco?: { competencias: Record<string, ConceptoEsco[]>; perfiles: Record<string, OcupacionEsco[]> };
+  competencias?: Record<string, string>;
+  perfiles?: Record<string, string>;
 }
 
 const ACCION: Record<string, string> = { corregido: "ok", imputado: "warn", descartado: "bad", no_mapeado: "warn" };
 
 export default function Admin() {
   const d = useDatos<Resumen>("/admin/resumen", "admin.json");
-  const [tab, setTab] = useState<"calidad" | "detalle" | "linaje" | "tablas">("calidad");
+  const [tab, setTab] = useState<"calidad" | "detalle" | "linaje" | "esco" | "tablas">("calidad");
   if (d.cargando && !d.datos) return <Cargando />;
   if (d.error || !d.datos) return <ErrorCarga mensaje={d.error ?? "sin datos"} reintentar={d.recargar} />;
   const r = d.datos;
@@ -31,7 +35,7 @@ export default function Admin() {
         <Kpi icono="escudo" valor={r.calidad.reduce((s, c) => s + c.descartados, 0)} etiqueta="registros descartados" />
       </div>
       <Pestanas etiqueta="Secciones del panel" valor={tab} onCambio={setTab}
-        opciones={[{ id: "calidad", texto: "Calidad por fuente" }, { id: "detalle", texto: "Reglas aplicadas" }, { id: "linaje", texto: "Linaje" }, { id: "tablas", texto: "Modelo dimensional" }]} />
+        opciones={[{ id: "calidad", texto: "Calidad por fuente" }, { id: "detalle", texto: "Reglas aplicadas" }, { id: "linaje", texto: "Linaje" }, { id: "esco", texto: "Equivalencias ESCO" }, { id: "tablas", texto: "Modelo dimensional" }]} />
       {tab === "calidad" && (
         <Tarjeta titulo="Calidad por fuente" id="calidad">
           <div className="tabla-wrap">
@@ -66,6 +70,35 @@ export default function Admin() {
               <thead><tr><th>Tabla</th><th>Fuente</th><th>Endpoint</th><th>Transformaciones</th></tr></thead>
               <tbody>{r.linaje.map((l) => <tr key={l.tabla}><td><code>{l.tabla}</code></td><td className="small">{l.fuente}</td><td className="small">{l.endpoint}</td><td className="small">{l.transformaciones}</td></tr>)}</tbody>
             </table>
+          </div>
+        </Tarjeta>
+      )}
+      {tab === "esco" && r.esco && (
+        <Tarjeta titulo="Taxonomía de Kairo frente a ESCO" id="esco"
+          sub="ESCO es la clasificación europea de competencias y ocupaciones (Comisión Europea). Cada competencia y cada perfil de Kairo está enlazado con su concepto oficial.">
+          <div style={{ marginBottom: "1.25rem" }}>
+            <Nota>Correspondencia aproximada: una competencia de Kairo agrupa uno o dos conceptos ESCO más específicos. Cada enlace se verificó en la API oficial de ESCO v1.2.0 (ADR-0008). El motor no usa ESCO para calcular: los requisitos salen de las ofertas laborales.</Nota>
+          </div>
+          <div className="grid-2" style={{ columnGap: "2.5rem" }}>
+            <div className="tabla-wrap">
+              <table>
+                <thead><tr><th>Competencia en Kairo</th><th>Concepto en ESCO</th></tr></thead>
+                <tbody>{Object.entries(r.esco.competencias).map(([k, cs]) => (
+                  <tr key={k}><td style={{ fontWeight: 650 }}>{r.competencias?.[k] ?? k}</td>
+                    <td>{cs.map((c) => <div key={c.uri}><a href={urlEsco(c.uri)} target="_blank" rel="noreferrer">{c.etiqueta}</a> <span className="tiny muted">({c.tipo})</span></div>)}</td></tr>
+                ))}</tbody>
+              </table>
+            </div>
+            <div className="tabla-wrap">
+              <table>
+                <thead><tr><th>Perfil en Kairo</th><th>Ocupación en ESCO</th><th className="num">Código</th></tr></thead>
+                <tbody>{Object.entries(r.esco.perfiles).flatMap(([k, os]) => os.map((o, i) => (
+                  <tr key={o.uri}><td style={{ fontWeight: 650 }}>{i === 0 ? r.perfiles?.[k] ?? k : ""}</td>
+                    <td><a href={urlEsco(o.uri)} target="_blank" rel="noreferrer">{o.etiqueta}</a></td><td className="num"><code>{o.codigo}</code></td></tr>
+                )))}</tbody>
+              </table>
+              <p className="tiny muted">El código de ocupación empieza por el grupo ISCO-08 de la Organización Internacional del Trabajo (por ejemplo, 2511: analistas de sistemas).</p>
+            </div>
           </div>
         </Tarjeta>
       )}

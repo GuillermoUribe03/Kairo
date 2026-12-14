@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useDatos } from "../api";
 import { Barra, Cargando, Encabezado, ErrorCarga, Icono, Medidor, Nota, PuntoPerfil, Radar, Tarjeta, Vacio } from "../components";
-import { COLOR_PERFIL, PERFILES, TIPO, cop, pct, type EstudianteLista, type Recomendacion, type Ruta } from "../types";
+import { COLOR_PERFIL, PERFILES, TIPO, cop, formaCorta, pct, urlEsco, type EstudianteLista, type Recomendacion, type Ruta } from "../types";
 
 const PERIODO: Record<Recomendacion["periodo"], { texto: string; clase: string; ayuda: string }> = {
   este_semestre: { texto: "Este semestre", clase: "ok", ayuda: "Cabe en tus horas de este semestre." },
@@ -123,10 +123,21 @@ function Contenido({ r, enVivo, horas, setHoras }: { r: Ruta; enVivo: boolean; h
         <Tarjeta titulo="Tu mapa de perfiles" sub="Qué parte de lo que pide la industria ya tienes, perfil por perfil." id="mapa">
           <div className="barras">
             {[...r.afinidades].sort((a, b) => b.afinidad - a.afinidad).map((a) => (
-              <Barra key={a.perfil} gruesa etiqueta={<><PuntoPerfil perfil={a.perfil} />{a.nombre}{a.perfil === r.objetivo.perfil && <span className="chip oscuro" style={{ fontSize: "0.75rem", padding: "0 0.5rem" }}>objetivo</span>}</>}
-                valor={a.afinidad} texto={pct(a.afinidad)} color={COLOR_PERFIL[a.perfil]} />
+              <div key={a.perfil}>
+                <Barra gruesa etiqueta={<><PuntoPerfil perfil={a.perfil} />{a.nombre}{a.perfil === r.objetivo.perfil && <span className="chip oscuro" style={{ fontSize: "0.75rem", padding: "0 0.5rem" }}>objetivo</span>}</>}
+                  valor={a.afinidad} texto={pct(a.afinidad)} color={COLOR_PERFIL[a.perfil]} />
+                {r.esco_perfiles?.[a.perfil] && (
+                  <div className="tiny muted" style={{ marginTop: "0.3rem" }}>
+                    En ESCO:{" "}
+                    {r.esco_perfiles[a.perfil].map((o, i) => (
+                      <span key={o.uri}>{i > 0 && " · "}<a href={urlEsco(o.uri)} target="_blank" rel="noreferrer" title={`${o.etiqueta} (código ESCO ${o.codigo})`}>{formaCorta(o.etiqueta)}</a></span>
+                    ))}
+                  </div>
+                )}
+              </div>
             ))}
           </div>
+          <p className="tiny muted" style={{ margin: "1rem 0 0" }}>Cada perfil está enlazado con su ocupación en ESCO, la clasificación europea de competencias y ocupaciones.</p>
         </Tarjeta>
       </div>
 

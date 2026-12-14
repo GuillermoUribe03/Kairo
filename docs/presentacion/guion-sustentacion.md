@@ -54,6 +54,9 @@ No. Todo es simulado y está marcado así en cada fuente, en la interfaz y en la
 **5. ¿Cómo sabe que el nivel que exige un perfil es correcto?**
 Sale de la frecuencia de cada competencia en las ofertas laborales del perfil: 3 × frecuencia, redondeado a 0,5, con un umbral de 15 %. Es una aproximación explicable, no una verdad: con datos reales se validaría con expertos de la industria y con el seguimiento a egresados. Respaldo: `docs/07`, sección 2; ADR-0005.
 
+**5b. ¿De dónde salen las 12 competencias? ¿Las inventaron?**
+Son propias, para que la demo sea explicable, pero cada una está enlazada con su equivalente en **ESCO**, la clasificación europea de competencias y ocupaciones (Comisión Europea), y cada perfil con su ocupación oficial: por ejemplo, "Analista o científico de datos" con *científico de datos* (2511.4) y *analista de datos* (2511.3). Verifiqué cada código en la API oficial de ESCO v1.2.0. La correspondencia es aproximada y el motor no usa ESCO para calcular: los requisitos salen de las ofertas. Se ve en el panel de datos, pestaña "Equivalencias ESCO". Respaldo: ADR-0008.
+
 **6. ¿Qué hace con los datos sucios?**
 Cada adaptador valida con pydantic y normaliza; cada corrección, imputación o descarte queda en `calidad_detalle` con un ejemplo, y se ve en el panel de admin. Lo que no entiende (K8s) lo reporta en lugar de adivinarlo. Respaldo: `docs/05`.
 

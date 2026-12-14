@@ -34,6 +34,7 @@ También: normalización con *embeddings* como respaldo de la coincidencia difus
 | **Power BI Embedded** con seguridad por filas (RLS) | Cada director ve solo su programa; requiere capacidad Embedded o Premium y una aplicación en Entra ID (ver `analytics/powerbi/README.md`) |
 | **Seguimiento a egresados** | Validar qué rutas llevan a empleo y **calibrar los pesos** del motor con evidencia (hoy son supuestos declarados) |
 | Más programas | La taxonomía y los perfiles se amplían por facultad |
+| **ESCO completo** | Hoy cada competencia está enlazada con 1 o 2 conceptos ESCO (ADR-0008). El paso siguiente es importar ESCO y usar sus etiquetas alternativas en español como sinónimos al leer las ofertas laborales |
 | Retos con empresas en la plataforma | Publicación, inscripción y evaluación de retos reales |
 | Evaluación de las recomendaciones | Cobertura de brecha, diversidad y tasa de aceptación, con un notebook y un tablero de seguimiento |
 

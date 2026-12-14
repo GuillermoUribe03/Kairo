@@ -105,3 +105,18 @@ def test_frontend_sin_cache_y_sin_salir_de_dist(tmp_path, monkeypatch):
     assert r.headers["cache-control"] == "no-cache"
     r = c.get("/..%2Fsecreto.txt")  # intento de salir de dist
     assert "SECRETO" not in r.text and r.text == "<html>kairo</html>"
+
+
+def test_competencias_y_perfiles_enlazados_con_esco(cliente):
+    """ADR-0008: cada competencia y cada perfil tiene al menos un concepto ESCO con URI oficial."""
+    admin = cliente.get("/api/admin/resumen").json()
+    esco = admin["esco"]
+    assert set(esco["competencias"]) == set(admin["competencias"]) and len(esco["competencias"]) == 12
+    assert set(esco["perfiles"]) == set(admin["perfiles"]) and len(esco["perfiles"]) == 4
+    for conceptos in esco["competencias"].values():
+        assert conceptos and all(c["uri"].startswith("http://data.europa.eu/esco/skill/") and c["etiqueta"] for c in conceptos)
+    for conceptos in esco["perfiles"].values():
+        # El código de ocupación ESCO empieza por el grupo ISCO-08 de 4 dígitos (por ejemplo, 2511.4).
+        assert conceptos and all(c["uri"].startswith("http://data.europa.eu/esco/occupation/") and c["codigo"][:4].isdigit() for c in conceptos)
+    ruta = cliente.get("/api/estudiantes/EST-0010/ruta").json()
+    assert set(ruta["esco_perfiles"]) == set(esco["perfiles"])

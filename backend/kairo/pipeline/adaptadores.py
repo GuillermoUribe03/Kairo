@@ -87,6 +87,11 @@ class AdaptadorTaxonomia(AdaptadorFuente):
         return {
             "dim_competencia": [{"codigo": c["codigo"], "nombre": c["nombre"], "descripcion": c["descripcion"]} for c in crudo["competencias"]],
             "dim_perfil": [{"codigo": p["codigo"], "nombre": p["nombre"]} for p in crudo["perfiles"]],
+            # Enlace con ESCO (ADR-0008): referencia para el lenguaje común; el motor no lo usa para calcular.
+            "dim_competencia_esco": [{"competencia": c["codigo"], "esco_uri": e["uri"], "esco_etiqueta": e["etiqueta"], "esco_tipo": e.get("tipo")}
+                                     for c in crudo["competencias"] for e in c.get("esco", [])],
+            "dim_perfil_esco": [{"perfil": p["codigo"], "esco_uri": e["uri"], "esco_etiqueta": e["etiqueta"], "codigo_esco": e.get("codigo_esco")}
+                                for p in crudo["perfiles"] for e in p.get("esco", [])],
         }
 
 

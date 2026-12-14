@@ -32,6 +32,16 @@ class BaseServicio:
         self.motor = motor
         self.cat = repo.catalogo()
 
+    def _esco(self) -> dict:
+        """Equivalencias con ESCO (ADR-0008), agrupadas por competencia y por perfil."""
+        comp: dict[str, list[dict]] = defaultdict(list)
+        perf: dict[str, list[dict]] = defaultdict(list)
+        for r in self.repo.tabla("dim_competencia_esco").to_dict("records"):
+            comp[r["competencia"]].append({"uri": r["esco_uri"], "etiqueta": r["esco_etiqueta"], "tipo": r["esco_tipo"]})
+        for r in self.repo.tabla("dim_perfil_esco").to_dict("records"):
+            perf[r["perfil"]].append({"uri": r["esco_uri"], "etiqueta": r["esco_etiqueta"], "codigo": r["codigo_esco"]})
+        return {"competencias": dict(comp), "perfiles": dict(perf)}
+
     def _est(self, id_estudiante: str) -> Estudiante:
         est = self.repo.estudiantes().get(id_estudiante)
         if est is None:
@@ -53,7 +63,9 @@ class ServicioEstudiante(BaseServicio):
         return sorted(filas, key=lambda f: f["id"])
 
     def ruta(self, id_estudiante: str, horas: float | None = None) -> dict:
-        return self.motor.ruta(self._est(id_estudiante), horas)
+        ruta = self.motor.ruta(self._est(id_estudiante), horas)
+        ruta["esco_perfiles"] = self._esco()["perfiles"]
+        return ruta
 
 
 # ---------------------------------------------------------------------------
@@ -279,4 +291,6 @@ class ServicioAdmin(BaseServicio):
         return {"calidad": self.repo.tabla("calidad_fuente").to_dict("records"),
                 "detalle": self.repo.tabla("calidad_detalle").to_dict("records"),
                 "linaje": self.repo.tabla("linaje").to_dict("records"),
+                "esco": self._esco(), "competencias": dict(self.repo.tabla("dim_competencia")[["codigo", "nombre"]].itertuples(index=False, name=None)),
+                "perfiles": dict(self.repo.tabla("dim_perfil")[["codigo", "nombre"]].itertuples(index=False, name=None)),
                 "tablas": tablas, "meta": meta}
