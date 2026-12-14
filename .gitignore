@@ -83,3 +83,6 @@ desktop.ini
 frontend/public/snapshot/
 data/warehouse/
 .venv/.requirements.sha
+
+# Guion y material de sustentación: solo local
+docs/presentacion/

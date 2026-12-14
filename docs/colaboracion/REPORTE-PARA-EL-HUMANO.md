@@ -37,7 +37,7 @@ Abre http://localhost:8000. La primera vez tarda unos 2 minutos (crea `.venv`, i
 | Demo estática (modo GitHub Pages) | Compilada con `--mode pages` y servida sin backend: funciona con el snapshot, sin pedir `/api` |
 | Navegador | Las 6 vistas revisadas; Estudiante a 375 px (celular) |
 
-**Recorrido sugerido:** EST-0003 (exploración) → EST-0010 (consolidación; abrir "Cómo se calculó" y mover el simulador de horas) → EST-0049 (cambio de interés) → EST-0032 (0 h libres) → Director → Empresas → Admin. Detalle en `docs/presentacion/guion-sustentacion.md`.
+**Recorrido sugerido:** EST-0003 (exploración) → EST-0010 (consolidación; abrir "Cómo se calculó" y mover el simulador de horas) → EST-0049 (cambio de interés) → EST-0032 (0 h libres) → Director → Empresas → Admin. El guion de sustentación se guarda fuera del repositorio, en `privado/presentacion/`.
 
 ## 3. Decisiones que tomé por ti
 
@@ -100,6 +100,6 @@ Las revisiones las lancé yo con el script del plugin (excepción del modo autó
 
 1. **Corre `python run.py`** y haz el recorrido de la sección 2 (10 min).
 2. **`docs/07-logica-y-criterios.md`**: las fórmulas con el ejemplo de EST-0010 paso a paso. Es lo que más preguntará el jurado.
-3. **`docs/presentacion/guion-sustentacion.md`**: el guion y las 18 preguntas.
+3. **`privado/presentacion/guion-sustentacion.md`** (fuera del repositorio): el guion y las 18 preguntas.
 4. **`docs/colaboracion/decisiones-pendientes.md`**: confirma o cambia las decisiones provisionales.
 5. `backend/kairo/domain/reglas.py`: todos los pesos en un archivo; si alguno no te convence, cámbialo ahí.
