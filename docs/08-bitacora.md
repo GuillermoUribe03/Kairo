@@ -197,3 +197,13 @@ Registro de los problemas encontrados durante la construcción de Kairo y cómo 
 - **Resultado:** 17 conceptos y 7 ocupaciones en `dim_competencia_esco` y `dim_perfil_esco`, exportados a Power BI, visibles en el panel de datos (pestaña "Equivalencias ESCO") y en el mapa de perfiles del estudiante. Prueba `test_competencias_y_perfiles_enlazados_con_esco`; 118 pruebas en verde. Los resultados del motor no cambian.
 - **Lección:** si un documento dice "basado en un estándar", tiene que haber un dato que lo demuestre.
 
+
+## BIT-020: El tablero de Power BI existía solo como guía
+- **Fecha:** 2026-12-14    **Fase:** 7    **Estado:** Resuelto
+- **Tipo:** datos
+- **Problema:** al preparar las preguntas del jurado, el humano notó que el `.pbix` no estaba construido: solo había CSV y una guía de 30 minutos.
+- **Causa:** en el modo autónomo se dejó para el humano porque requería Power BI Desktop.
+- **Decisión:** generar un **proyecto de Power BI** (`.pbip`, texto versionable) con `scripts/generar_powerbi.py`: 21 tablas leídas desde los CSV publicados en GitHub (o una carpeta local, con el parámetro `CarpetaDatos`), relaciones del modelo en estrella, 19 medidas DAX y 5 páginas con la paleta de Kairo. Se probó abriéndolo y actualizándolo en Power BI Desktop.
+- **Retos al probarlo:** (1) la columna `nivel` de `dim_oferta_laboral` es texto ("practicante") y se convertía a número como el `nivel` de otras tablas: se tipó por tabla. (2) "% con brecha" pasaba del 100 % porque el numerador contaba también estudiantes en exploración: se filtró a consolidación. (3) Sin un perfil elegido, el gráfico de pensum sumaba los cuatro perfiles: la medida solo responde con un perfil y el segmentador empieza en "Analista o científico de datos".
+- **Resultado:** las cifras coinciden con la web (200 estudiantes, 67 % con interés, 50 % de afinidad, cobertura de datos 68 %).
+- **Lección:** un tablero no está terminado hasta abrirlo con los datos reales del modelo; las tres fallas solo aparecieron al actualizar.

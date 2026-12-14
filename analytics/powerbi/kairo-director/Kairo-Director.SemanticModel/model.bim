@@ -1,0 +1,1332 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "es-ES",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "es-CO",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "dim_estudiante",
+        "columns": [
+          {
+            "name": "id_estudiante",
+            "dataType": "string",
+            "sourceColumn": "id_estudiante",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "programa",
+            "dataType": "string",
+            "sourceColumn": "programa",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "semestre",
+            "dataType": "int64",
+            "sourceColumn": "semestre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "periodo_ingreso",
+            "dataType": "string",
+            "sourceColumn": "periodo_ingreso",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "etapa",
+            "dataType": "string",
+            "sourceColumn": "etapa",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "interes",
+            "dataType": "string",
+            "sourceColumn": "interes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "interes_anterior",
+            "dataType": "string",
+            "sourceColumn": "interes_anterior",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horas_disponibles",
+            "dataType": "double",
+            "sourceColumn": "horas_disponibles",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horas_imputadas",
+            "dataType": "int64",
+            "sourceColumn": "horas_imputadas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "trabaja",
+            "dataType": "int64",
+            "sourceColumn": "trabaja",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hogar",
+            "dataType": "int64",
+            "sourceColumn": "hogar",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "modalidad_preferida",
+            "dataType": "string",
+            "sourceColumn": "modalidad_preferida",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "consentimiento",
+            "dataType": "int64",
+            "sourceColumn": "consentimiento",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tiene_encuesta",
+            "dataType": "int64",
+            "sourceColumn": "tiene_encuesta",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_estudiante",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_estudiante.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"semestre\", \"horas_disponibles\", \"horas_imputadas\", \"trabaja\", \"hogar\", \"consentimiento\", \"tiene_encuesta\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"id_estudiante\", type text}, {\"programa\", type text}, {\"semestre\", Int64.Type}, {\"periodo_ingreso\", type text}, {\"etapa\", type text}, {\"interes\", type text}, {\"interes_anterior\", type text}, {\"horas_disponibles\", type number}, {\"horas_imputadas\", Int64.Type}, {\"trabaja\", Int64.Type}, {\"hogar\", Int64.Type}, {\"modalidad_preferida\", type text}, {\"consentimiento\", Int64.Type}, {\"tiene_encuesta\", Int64.Type}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_competencia",
+        "columns": [
+          {
+            "name": "codigo",
+            "dataType": "string",
+            "sourceColumn": "codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre",
+            "dataType": "string",
+            "sourceColumn": "nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "descripcion",
+            "dataType": "string",
+            "sourceColumn": "descripcion",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_competencia",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_competencia.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"codigo\", type text}, {\"nombre\", type text}, {\"descripcion\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_perfil",
+        "columns": [
+          {
+            "name": "codigo",
+            "dataType": "string",
+            "sourceColumn": "codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre",
+            "dataType": "string",
+            "sourceColumn": "nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "n_ofertas",
+            "dataType": "int64",
+            "sourceColumn": "n_ofertas",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_perfil",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_perfil.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"n_ofertas\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"codigo\", type text}, {\"nombre\", type text}, {\"n_ofertas\", Int64.Type}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_asignatura",
+        "columns": [
+          {
+            "name": "codigo",
+            "dataType": "string",
+            "sourceColumn": "codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre",
+            "dataType": "string",
+            "sourceColumn": "nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "semestre",
+            "dataType": "int64",
+            "sourceColumn": "semestre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "creditos",
+            "dataType": "int64",
+            "sourceColumn": "creditos",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_asignatura",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_asignatura.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"semestre\", \"creditos\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"codigo\", type text}, {\"nombre\", type text}, {\"semestre\", Int64.Type}, {\"creditos\", Int64.Type}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_actividad",
+        "columns": [
+          {
+            "name": "id_actividad",
+            "dataType": "string",
+            "sourceColumn": "id_actividad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre",
+            "dataType": "string",
+            "sourceColumn": "nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "proveedor",
+            "dataType": "string",
+            "sourceColumn": "proveedor",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tipo",
+            "dataType": "string",
+            "sourceColumn": "tipo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "origen",
+            "dataType": "string",
+            "sourceColumn": "origen",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horas_totales",
+            "dataType": "double",
+            "sourceColumn": "horas_totales",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "semanas",
+            "dataType": "double",
+            "sourceColumn": "semanas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horas_semana",
+            "dataType": "double",
+            "sourceColumn": "horas_semana",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "modalidad",
+            "dataType": "string",
+            "sourceColumn": "modalidad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horario_fijo",
+            "dataType": "int64",
+            "sourceColumn": "horario_fijo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "costo_cop",
+            "dataType": "int64",
+            "sourceColumn": "costo_cop",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fecha",
+            "dataType": "string",
+            "sourceColumn": "fecha",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cupos",
+            "dataType": "int64",
+            "sourceColumn": "cupos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_actividad",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_actividad.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"horas_totales\", \"semanas\", \"horas_semana\", \"horario_fijo\", \"costo_cop\", \"cupos\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"id_actividad\", type text}, {\"nombre\", type text}, {\"proveedor\", type text}, {\"tipo\", type text}, {\"origen\", type text}, {\"horas_totales\", type number}, {\"semanas\", type number}, {\"horas_semana\", type number}, {\"modalidad\", type text}, {\"horario_fijo\", Int64.Type}, {\"costo_cop\", Int64.Type}, {\"fecha\", type text}, {\"cupos\", Int64.Type}, {\"fuente\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_oferta_laboral",
+        "columns": [
+          {
+            "name": "id_oferta",
+            "dataType": "string",
+            "sourceColumn": "id_oferta",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cargo",
+            "dataType": "string",
+            "sourceColumn": "cargo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "perfil",
+            "dataType": "string",
+            "sourceColumn": "perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "empresa",
+            "dataType": "string",
+            "sourceColumn": "empresa",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nivel",
+            "dataType": "string",
+            "sourceColumn": "nivel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ciudad",
+            "dataType": "string",
+            "sourceColumn": "ciudad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "publicada",
+            "dataType": "string",
+            "sourceColumn": "publicada",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_oferta_laboral",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_oferta_laboral.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"id_oferta\", type text}, {\"cargo\", type text}, {\"perfil\", type text}, {\"empresa\", type text}, {\"nivel\", type text}, {\"ciudad\", type text}, {\"publicada\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_competencia_esco",
+        "columns": [
+          {
+            "name": "competencia",
+            "dataType": "string",
+            "sourceColumn": "competencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "esco_uri",
+            "dataType": "string",
+            "sourceColumn": "esco_uri",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "esco_etiqueta",
+            "dataType": "string",
+            "sourceColumn": "esco_etiqueta",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "esco_tipo",
+            "dataType": "string",
+            "sourceColumn": "esco_tipo",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_competencia_esco",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_competencia_esco.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"competencia\", type text}, {\"esco_uri\", type text}, {\"esco_etiqueta\", type text}, {\"esco_tipo\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_perfil_esco",
+        "columns": [
+          {
+            "name": "perfil",
+            "dataType": "string",
+            "sourceColumn": "perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "esco_uri",
+            "dataType": "string",
+            "sourceColumn": "esco_uri",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "esco_etiqueta",
+            "dataType": "string",
+            "sourceColumn": "esco_etiqueta",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "codigo_esco",
+            "dataType": "string",
+            "sourceColumn": "codigo_esco",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_perfil_esco",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"dim_perfil_esco.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"perfil\", type text}, {\"esco_uri\", type text}, {\"esco_etiqueta\", type text}, {\"codigo_esco\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_afinidad",
+        "columns": [
+          {
+            "name": "id_estudiante",
+            "dataType": "string",
+            "sourceColumn": "id_estudiante",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "perfil",
+            "dataType": "string",
+            "sourceColumn": "perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "afinidad",
+            "dataType": "double",
+            "sourceColumn": "afinidad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "es_objetivo",
+            "dataType": "int64",
+            "sourceColumn": "es_objetivo",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_afinidad",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"fact_afinidad.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"afinidad\", \"es_objetivo\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"id_estudiante\", type text}, {\"perfil\", type text}, {\"afinidad\", type number}, {\"es_objetivo\", Int64.Type}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_brecha",
+        "columns": [
+          {
+            "name": "id_estudiante",
+            "dataType": "string",
+            "sourceColumn": "id_estudiante",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "perfil",
+            "dataType": "string",
+            "sourceColumn": "perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "competencia",
+            "dataType": "string",
+            "sourceColumn": "competencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "falta",
+            "dataType": "double",
+            "sourceColumn": "falta",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_brecha",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"fact_brecha.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"falta\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"id_estudiante\", type text}, {\"perfil\", type text}, {\"competencia\", type text}, {\"falta\", type number}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_nivel_competencia",
+        "columns": [
+          {
+            "name": "id_estudiante",
+            "dataType": "string",
+            "sourceColumn": "id_estudiante",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "competencia",
+            "dataType": "string",
+            "sourceColumn": "competencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nivel",
+            "dataType": "double",
+            "sourceColumn": "nivel",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_nivel_competencia",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"fact_nivel_competencia.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"nivel\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"id_estudiante\", type text}, {\"competencia\", type text}, {\"nivel\", type number}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_recomendacion",
+        "columns": [
+          {
+            "name": "id_estudiante",
+            "dataType": "string",
+            "sourceColumn": "id_estudiante",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "id_actividad",
+            "dataType": "string",
+            "sourceColumn": "id_actividad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "posicion",
+            "dataType": "int64",
+            "sourceColumn": "posicion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "puntaje",
+            "dataType": "double",
+            "sourceColumn": "puntaje",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "periodo",
+            "dataType": "string",
+            "sourceColumn": "periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "perfil_beneficiado",
+            "dataType": "string",
+            "sourceColumn": "perfil_beneficiado",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_recomendacion",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"fact_recomendacion.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"posicion\", \"puntaje\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"id_estudiante\", type text}, {\"id_actividad\", type text}, {\"posicion\", Int64.Type}, {\"puntaje\", type number}, {\"periodo\", type text}, {\"perfil_beneficiado\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_requerimiento_perfil",
+        "columns": [
+          {
+            "name": "perfil",
+            "dataType": "string",
+            "sourceColumn": "perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "competencia",
+            "dataType": "string",
+            "sourceColumn": "competencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "frecuencia",
+            "dataType": "double",
+            "sourceColumn": "frecuencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "requerido",
+            "dataType": "double",
+            "sourceColumn": "requerido",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "n_ofertas",
+            "dataType": "int64",
+            "sourceColumn": "n_ofertas",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_requerimiento_perfil",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"fact_requerimiento_perfil.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"frecuencia\", \"requerido\", \"n_ofertas\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"perfil\", type text}, {\"competencia\", type text}, {\"frecuencia\", type number}, {\"requerido\", type number}, {\"n_ofertas\", Int64.Type}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_historial",
+        "columns": [
+          {
+            "name": "id_estudiante",
+            "dataType": "string",
+            "sourceColumn": "id_estudiante",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "codigo_asignatura",
+            "dataType": "string",
+            "sourceColumn": "codigo_asignatura",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "periodo",
+            "dataType": "string",
+            "sourceColumn": "periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "estado",
+            "dataType": "string",
+            "sourceColumn": "estado",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_historial",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"fact_historial.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"id_estudiante\", type text}, {\"codigo_asignatura\", type text}, {\"periodo\", type text}, {\"estado\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_actividad_completada",
+        "columns": [
+          {
+            "name": "id_estudiante",
+            "dataType": "string",
+            "sourceColumn": "id_estudiante",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "id_actividad",
+            "dataType": "string",
+            "sourceColumn": "id_actividad",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_actividad_completada",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"fact_actividad_completada.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"id_estudiante\", type text}, {\"id_actividad\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "agg_cobertura_pensum",
+        "columns": [
+          {
+            "name": "perfil",
+            "dataType": "string",
+            "sourceColumn": "perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre_perfil",
+            "dataType": "string",
+            "sourceColumn": "nombre_perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cobertura_perfil",
+            "dataType": "double",
+            "sourceColumn": "cobertura_perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "competencia",
+            "dataType": "string",
+            "sourceColumn": "competencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre",
+            "dataType": "string",
+            "sourceColumn": "nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "requerido",
+            "dataType": "double",
+            "sourceColumn": "requerido",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pensum",
+            "dataType": "double",
+            "sourceColumn": "pensum",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "brecha",
+            "dataType": "double",
+            "sourceColumn": "brecha",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "agg_cobertura_pensum",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"agg_cobertura_pensum.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"cobertura_perfil\", \"requerido\", \"pensum\", \"brecha\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"perfil\", type text}, {\"nombre_perfil\", type text}, {\"cobertura_perfil\", type number}, {\"competencia\", type text}, {\"nombre\", type text}, {\"requerido\", type number}, {\"pensum\", type number}, {\"brecha\", type number}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "agg_mercado_vs_programa",
+        "columns": [
+          {
+            "name": "competencia",
+            "dataType": "string",
+            "sourceColumn": "competencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre",
+            "dataType": "string",
+            "sourceColumn": "nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "demanda_mercado",
+            "dataType": "double",
+            "sourceColumn": "demanda_mercado",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "formacion_programa",
+            "dataType": "double",
+            "sourceColumn": "formacion_programa",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "agg_mercado_vs_programa",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"agg_mercado_vs_programa.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"demanda_mercado\", \"formacion_programa\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"competencia\", type text}, {\"nombre\", type text}, {\"demanda_mercado\", type number}, {\"formacion_programa\", type number}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "agg_estudiantes_apoyo",
+        "columns": [
+          {
+            "name": "id",
+            "dataType": "string",
+            "sourceColumn": "id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "semestre",
+            "dataType": "int64",
+            "sourceColumn": "semestre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "perfil",
+            "dataType": "string",
+            "sourceColumn": "perfil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "afinidad",
+            "dataType": "double",
+            "sourceColumn": "afinidad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horas",
+            "dataType": "double",
+            "sourceColumn": "horas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "motivos",
+            "dataType": "string",
+            "sourceColumn": "motivos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "prioridad",
+            "dataType": "double",
+            "sourceColumn": "prioridad",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "agg_estudiantes_apoyo",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"agg_estudiantes_apoyo.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"semestre\", \"afinidad\", \"horas\", \"prioridad\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"id\", type text}, {\"semestre\", Int64.Type}, {\"perfil\", type text}, {\"afinidad\", type number}, {\"horas\", type number}, {\"motivos\", type text}, {\"prioridad\", type number}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "calidad_fuente",
+        "columns": [
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "leidos",
+            "dataType": "int64",
+            "sourceColumn": "leidos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cargados",
+            "dataType": "int64",
+            "sourceColumn": "cargados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "corregidos",
+            "dataType": "int64",
+            "sourceColumn": "corregidos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "imputados",
+            "dataType": "int64",
+            "sourceColumn": "imputados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "descartados",
+            "dataType": "int64",
+            "sourceColumn": "descartados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "no_mapeados",
+            "dataType": "int64",
+            "sourceColumn": "no_mapeados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nulos",
+            "dataType": "int64",
+            "sourceColumn": "nulos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "duplicados",
+            "dataType": "int64",
+            "sourceColumn": "duplicados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fuera_de_rango",
+            "dataType": "int64",
+            "sourceColumn": "fuera_de_rango",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "calidad_fuente",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"calidad_fuente.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"leidos\", \"cargados\", \"corregidos\", \"imputados\", \"descartados\", \"no_mapeados\", \"nulos\", \"duplicados\", \"fuera_de_rango\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"fuente\", type text}, {\"leidos\", Int64.Type}, {\"cargados\", Int64.Type}, {\"corregidos\", Int64.Type}, {\"imputados\", Int64.Type}, {\"descartados\", Int64.Type}, {\"no_mapeados\", Int64.Type}, {\"nulos\", Int64.Type}, {\"duplicados\", Int64.Type}, {\"fuera_de_rango\", Int64.Type}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "calidad_detalle",
+        "columns": [
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "regla",
+            "dataType": "string",
+            "sourceColumn": "regla",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "campo",
+            "dataType": "string",
+            "sourceColumn": "campo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "accion",
+            "dataType": "string",
+            "sourceColumn": "accion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "registros",
+            "dataType": "int64",
+            "sourceColumn": "registros",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ejemplo",
+            "dataType": "string",
+            "sourceColumn": "ejemplo",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "calidad_detalle",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"calidad_detalle.csv\"),\n    Vacios = Table.ReplaceValue(Origen, \"\", null, Replacer.ReplaceValue, {\"registros\"}),\n    Tipos = Table.TransformColumnTypes(Vacios, {{\"fuente\", type text}, {\"regla\", type text}, {\"campo\", type text}, {\"accion\", type text}, {\"registros\", Int64.Type}, {\"ejemplo\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "linaje",
+        "columns": [
+          {
+            "name": "tabla",
+            "dataType": "string",
+            "sourceColumn": "tabla",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "endpoint",
+            "dataType": "string",
+            "sourceColumn": "endpoint",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "transformaciones",
+            "dataType": "string",
+            "sourceColumn": "transformaciones",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "linaje",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Origen = LeerCsv(\"linaje.csv\"),\n    Tipos = Table.TransformColumnTypes(Origen, {{\"tabla\", type text}, {\"fuente\", type text}, {\"endpoint\", type text}, {\"transformaciones\", type text}}, \"en-US\")\nin\n    Tipos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Medidas",
+        "columns": [
+          {
+            "name": "Oculta",
+            "dataType": "string",
+            "sourceColumn": "Oculta",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Medidas",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table(type table [Oculta = text], {})"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Estudiantes",
+            "expression": "DISTINCTCOUNT ( dim_estudiante[id_estudiante] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "% con interés definido",
+            "expression": "DIVIDE ( CALCULATE ( [Estudiantes], dim_estudiante[interes] <> \"\" ), [Estudiantes] )",
+            "formatString": "0%"
+          },
+          {
+            "name": "Afinidad objetivo promedio",
+            "expression": "CALCULATE ( AVERAGE ( fact_afinidad[afinidad] ), fact_afinidad[es_objetivo] = 1 )",
+            "formatString": "0%"
+          },
+          {
+            "name": "Trabajan",
+            "expression": "CALCULATE ( [Estudiantes], dim_estudiante[trabaja] = 1 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Poca disponibilidad (≤ 4 h)",
+            "expression": "CALCULATE ( [Estudiantes], dim_estudiante[horas_disponibles] <= 4 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Estudiantes con brecha",
+            "expression": "CALCULATE ( DISTINCTCOUNT ( fact_brecha[id_estudiante] ), dim_estudiante[etapa] = \"consolidacion\" )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "% con brecha",
+            "expression": "DIVIDE ( [Estudiantes con brecha], CALCULATE ( [Estudiantes], dim_estudiante[etapa] = \"consolidacion\" ) )",
+            "formatString": "0%"
+          },
+          {
+            "name": "Brecha promedio",
+            "expression": "AVERAGE ( fact_brecha[falta] )",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Cobertura del pensum",
+            "expression": "MAX ( agg_cobertura_pensum[cobertura_perfil] )",
+            "formatString": "0%"
+          },
+          {
+            "name": "Nivel que pide el perfil",
+            "expression": "IF ( HASONEVALUE ( agg_cobertura_pensum[nombre_perfil] ), SUM ( agg_cobertura_pensum[requerido] ) )",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Nivel que forma el pensum",
+            "expression": "IF ( HASONEVALUE ( agg_cobertura_pensum[nombre_perfil] ), SUM ( agg_cobertura_pensum[pensum] ) )",
+            "formatString": "0.0"
+          },
+          {
+            "name": "% de ofertas que la piden",
+            "expression": "SUM ( agg_mercado_vs_programa[demanda_mercado] )",
+            "formatString": "0%"
+          },
+          {
+            "name": "Nivel del programa",
+            "expression": "SUM ( agg_mercado_vs_programa[formacion_programa] )",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Demanda proyectada",
+            "expression": "DISTINCTCOUNT ( fact_recomendacion[id_estudiante] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "En plan del semestre",
+            "expression": "CALCULATE ( [Demanda proyectada], fact_recomendacion[periodo] = \"este_semestre\" )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Registros leídos",
+            "expression": "SUM ( calidad_fuente[leidos] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Valores corregidos",
+            "expression": "SUM ( calidad_fuente[corregidos] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Registros descartados",
+            "expression": "SUM ( calidad_fuente[descartados] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Habilidades no mapeadas",
+            "expression": "SUM ( calidad_fuente[no_mapeados] )",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "4d895ce6-ce88-56ab-b99e-4972db228f3b",
+        "fromTable": "fact_afinidad",
+        "fromColumn": "id_estudiante",
+        "toTable": "dim_estudiante",
+        "toColumn": "id_estudiante"
+      },
+      {
+        "name": "c0485be0-2256-55dd-8bb4-73ab2b0cf97e",
+        "fromTable": "fact_brecha",
+        "fromColumn": "id_estudiante",
+        "toTable": "dim_estudiante",
+        "toColumn": "id_estudiante"
+      },
+      {
+        "name": "c9c494f0-f244-5e6e-8a44-5f627534a94d",
+        "fromTable": "fact_nivel_competencia",
+        "fromColumn": "id_estudiante",
+        "toTable": "dim_estudiante",
+        "toColumn": "id_estudiante"
+      },
+      {
+        "name": "3cf1c88c-3bd5-5d1e-8c4f-3f5d96c85d79",
+        "fromTable": "fact_recomendacion",
+        "fromColumn": "id_estudiante",
+        "toTable": "dim_estudiante",
+        "toColumn": "id_estudiante"
+      },
+      {
+        "name": "912c058e-cd9d-55a3-873e-42a4ebcc90eb",
+        "fromTable": "fact_historial",
+        "fromColumn": "id_estudiante",
+        "toTable": "dim_estudiante",
+        "toColumn": "id_estudiante"
+      },
+      {
+        "name": "a11ddd81-641c-56ab-a3a5-e053ee862c1e",
+        "fromTable": "fact_actividad_completada",
+        "fromColumn": "id_estudiante",
+        "toTable": "dim_estudiante",
+        "toColumn": "id_estudiante"
+      },
+      {
+        "name": "f88d7134-f9b1-554f-b98e-d6c526efa32a",
+        "fromTable": "fact_nivel_competencia",
+        "fromColumn": "competencia",
+        "toTable": "dim_competencia",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "22d652c0-d696-5b46-9dc2-05c86d11f3fb",
+        "fromTable": "fact_brecha",
+        "fromColumn": "competencia",
+        "toTable": "dim_competencia",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "9fd06f17-43cd-55fe-87a0-f278f4b0c185",
+        "fromTable": "fact_requerimiento_perfil",
+        "fromColumn": "competencia",
+        "toTable": "dim_competencia",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "3c54eaef-acac-5f32-b8d5-83f62bf73091",
+        "fromTable": "agg_mercado_vs_programa",
+        "fromColumn": "competencia",
+        "toTable": "dim_competencia",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "24003e14-2fdf-537f-a4c8-008d19e7a5c6",
+        "fromTable": "dim_competencia_esco",
+        "fromColumn": "competencia",
+        "toTable": "dim_competencia",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "3a193d89-68af-5b78-8562-6ca8cf91b36c",
+        "fromTable": "fact_afinidad",
+        "fromColumn": "perfil",
+        "toTable": "dim_perfil",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "80337889-46c9-52bd-bf2b-2e235365e4c7",
+        "fromTable": "fact_requerimiento_perfil",
+        "fromColumn": "perfil",
+        "toTable": "dim_perfil",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "dee34c07-5e1e-5c5f-803c-ca881e8d9c0d",
+        "fromTable": "fact_brecha",
+        "fromColumn": "perfil",
+        "toTable": "dim_perfil",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "d26eb454-fef4-5853-9bfc-24ddd76e71a4",
+        "fromTable": "agg_cobertura_pensum",
+        "fromColumn": "perfil",
+        "toTable": "dim_perfil",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "9c66f0fd-0081-5a7d-b821-4b4975f34768",
+        "fromTable": "dim_perfil_esco",
+        "fromColumn": "perfil",
+        "toTable": "dim_perfil",
+        "toColumn": "codigo"
+      },
+      {
+        "name": "e3803ab6-6f10-54a3-8fea-314345681725",
+        "fromTable": "fact_recomendacion",
+        "fromColumn": "id_actividad",
+        "toTable": "dim_actividad",
+        "toColumn": "id_actividad"
+      },
+      {
+        "name": "d22584ff-1098-54c6-a121-c7119a53fedf",
+        "fromTable": "fact_actividad_completada",
+        "fromColumn": "id_actividad",
+        "toTable": "dim_actividad",
+        "toColumn": "id_actividad"
+      },
+      {
+        "name": "4a3df183-063e-5c9e-8d96-4c1dd6f83116",
+        "fromTable": "fact_historial",
+        "fromColumn": "codigo_asignatura",
+        "toTable": "dim_asignatura",
+        "toColumn": "codigo"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "CarpetaDatos",
+        "kind": "m",
+        "expression": "\"https://raw.githubusercontent.com/GuillermoUribe03/Kairo/main/analytics/powerbi/datos/\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      },
+      {
+        "name": "LeerCsv",
+        "kind": "m",
+        "expression": "(archivo as text) as table =>\nlet\n    Ruta = CarpetaDatos & archivo,\n    Binario = if Text.StartsWith(CarpetaDatos, \"http\") then Web.Contents(Ruta) else File.Contents(Ruta),\n    Csv = Csv.Document(Binario, [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),\n    Encabezados = Table.PromoteHeaders(Csv, [PromoteAllScalars = true])\nin\n    Encabezados",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Function"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}

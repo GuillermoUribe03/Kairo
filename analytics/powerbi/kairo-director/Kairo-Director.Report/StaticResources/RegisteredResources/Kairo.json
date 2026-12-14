@@ -1,0 +1,63 @@
+{
+  "name": "Kairo",
+  "dataColors": [
+    "#2f6f9f",
+    "#e3a23b",
+    "#7a5ba6",
+    "#c0564c",
+    "#2a8c7e",
+    "#16263f",
+    "#8a5300",
+    "#586071"
+  ],
+  "background": "#faf7f1",
+  "foreground": "#27303d",
+  "tableAccent": "#e3a23b",
+  "good": "#2a8c7e",
+  "neutral": "#e3a23b",
+  "bad": "#c0564c",
+  "textClasses": {
+    "title": {
+      "color": "#16263f",
+      "fontSize": 13
+    },
+    "label": {
+      "color": "#27303d",
+      "fontSize": 11
+    },
+    "callout": {
+      "color": "#16263f",
+      "fontSize": 30
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#efeae1"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#faf7f1"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

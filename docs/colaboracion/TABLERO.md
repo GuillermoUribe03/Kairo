@@ -27,6 +27,6 @@
 - Preguntas de la sección 4 del reporte.
 
 ## Recortes de alcance acordados (provisionales)
-- `.pbix` de Power BI: queda la guía; lo arma el humano.
+- Power BI: el proyecto `.pbip` ya está armado y probado (BIT-020); publicarlo es opcional.
 - Agrupamiento de estudiantes y notebook de evaluación de recomendaciones: a la hoja de ruta.
 - Docker no se prueba en CI.

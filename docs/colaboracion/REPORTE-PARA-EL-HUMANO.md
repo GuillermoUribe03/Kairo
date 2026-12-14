@@ -15,7 +15,7 @@ _Última actualización: 2026-12-13, cierre del modo autónomo (fases 0 a 9)._
 | 4. Motor de recomendación | 100 % | Determinista, explicado, estrategias por etapa |
 | 5. API por rol | 100 % | OpenAPI en `/docs` |
 | 6. Frontend (6 vistas) | 95 % | Probado en escritorio y a 375 px. Falta: pruebas con usuarios |
-| 7. Power BI | 70 % | CSV exportados + guía de 30 min + tablero alternativo en el frontend. **Falta el `.pbix` (tú)** |
+| 7. Power BI | 95 % | Proyecto `analytics/powerbi/kairo-director/Kairo-Director.pbip` con modelo, relaciones, 19 medidas y 5 páginas, probado en Power BI Desktop. Falta publicarlo si se quiere embeber |
 | 8. Documentación y guion | 100 % | docs 01 a 09, 7 ADR, bitácora con 17 entradas, guion de 15 min con 18 preguntas |
 | 9. Revisión final | 90 % | Probado desde un clon limpio. **Falta el despliegue a GitHub Pages (requiere push: tú)** |
 
@@ -89,7 +89,7 @@ Las revisiones las lancé yo con el script del plugin (excepción del modo autó
 
 | Pendiente | Quién | Tiempo |
 |---|---|---|
-| Armar el `.pbix` y, si quieres, embeberlo (`VITE_POWERBI_URL`) | Tú | 30 a 45 min |
+| Publicar el tablero ya armado y, si quieres, embeberlo (`VITE_POWERBI_URL`) | Tú | 15 min |
 | Push a GitHub, activar Pages y revisar que CI pase | Tú | 15 min |
 | Capturas de pantalla para el README | Tú o yo | 15 min |
 | Ensayar el guion con tus palabras, sobre todo la pregunta 16 (qué hizo la IA) | Tú | 1 h |

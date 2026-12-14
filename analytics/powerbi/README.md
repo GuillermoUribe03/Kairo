@@ -2,7 +2,19 @@
 
 Guía para armar el tablero del director en **Power BI Desktop** en unos 30 minutos con las tablas que exporta el pipeline. **Todos los datos son simulados**, así que el informe se puede publicar con "Publicar en la web" sin exponer datos reales.
 
-> Mientras el `.pbix` no exista, el frontend muestra un **tablero alternativo** con las mismas métricas (rol "Director de programa").
+## Abrir el tablero ya armado (recomendado)
+
+El tablero está listo como **proyecto de Power BI** (`.pbip`, formato de texto que se puede versionar) en `kairo-director/`:
+
+1. Abre `kairo-director/Kairo-Director.pbip` con Power BI Desktop.
+2. Pulsa **Actualizar** (Inicio → Actualizar). Si pregunta cómo conectarse a `raw.githubusercontent.com`, elige **Anónimo** → Conectar. No hace falta iniciar sesión.
+3. Para usar los CSV de tu equipo en lugar de los de GitHub: **Transformar datos → Editar parámetros → `CarpetaDatos`** y escribe la ruta de `analytics/powerbi/datos/` terminada en `\`.
+
+Incluye: 21 tablas del modelo en estrella, sus relaciones, 19 medidas DAX y 5 páginas (Resumen, Pensum y mercado, Estudiantes, Oferta y demanda, Calidad de datos), con la paleta de Kairo. Lo genera `scripts/generar_powerbi.py` a partir de las columnas de los CSV; si quieres guardarlo como un solo archivo, usa **Archivo → Guardar como → .pbix**.
+
+El frontend muestra además un **tablero alternativo** con las mismas métricas (rol "Director de programa"), para quien no tenga Power BI.
+
+Las secciones siguientes explican cómo armarlo a mano, paso a paso.
 
 ## 1. Generar o actualizar los datos
 
@@ -84,7 +96,7 @@ Paleta sugerida (la misma del frontend): azul noche `#14213D`, ámbar `#F2A541`,
 
 ## 6. Publicar y embeber en Kairo
 
-1. Guarda el archivo como `analytics/powerbi/kairo-director.pbix`.
+1. Abre `kairo-director/Kairo-Director.pbip` (o el `.pbix` que hayas guardado).
 2. **Publicar → Mi área de trabajo** (requiere cuenta de Power BI).
 3. En el servicio de Power BI: **Archivo → Insertar informe → Publicar en la web (público)**. Copia la URL del `iframe`.
 4. Define la variable de entorno del frontend y vuelve a compilar:

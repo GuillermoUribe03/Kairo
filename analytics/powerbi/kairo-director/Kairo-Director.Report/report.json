@@ -1,0 +1,307 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {\"customTheme\": {\"name\": \"Kairo.json\", \"version\": \"5.43\", \"type\": 1}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useStylableVisualContainerHeader\": true, \"exportDataMode\": 1}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "path": "Kairo.json",
+            "name": "Kairo.json"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "cb20406b55365c00b1fe",
+      "displayName": "Resumen",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 12,
+          "z": 0,
+          "width": 1232,
+          "height": 70,
+          "config": "{\"name\": \"bf0a712d0db35b738a50\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 12, \"z\": 0, \"width\": 1232, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"¿Cómo está el programa?\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#16263f\"}}]}, {\"textRuns\": [{\"value\": \"Datos SIMULADOS · Kairo · Universidad Católica Luis Amigó (reto técnico)\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#586071\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 92,
+          "z": 0,
+          "width": 232,
+          "height": 110,
+          "config": "{\"name\": \"88cbdf905ae656c69fd0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 92, \"z\": 0, \"width\": 232, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Estudiantes\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Estudiantes\"}, \"Name\": \"_Medidas.Estudiantes\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 272,
+          "y": 92,
+          "z": 0,
+          "width": 232,
+          "height": 110,
+          "config": "{\"name\": \"313db124be8b5424888c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 272, \"y\": 92, \"z\": 0, \"width\": 232, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.% con interés definido\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"% con interés definido\"}, \"Name\": \"_Medidas.% con interés definido\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 92,
+          "z": 0,
+          "width": 232,
+          "height": 110,
+          "config": "{\"name\": \"14186488735354848229\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520, \"y\": 92, \"z\": 0, \"width\": 232, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Afinidad objetivo promedio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Afinidad objetivo promedio\"}, \"Name\": \"_Medidas.Afinidad objetivo promedio\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 768,
+          "y": 92,
+          "z": 0,
+          "width": 232,
+          "height": 110,
+          "config": "{\"name\": \"9e1197ec51ab58b99ad9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 92, \"z\": 0, \"width\": 232, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Trabajan\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Trabajan\"}, \"Name\": \"_Medidas.Trabajan\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1016,
+          "y": 92,
+          "z": 0,
+          "width": 232,
+          "height": 110,
+          "config": "{\"name\": \"0081f38f671750058259\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1016, \"y\": 92, \"z\": 0, \"width\": 232, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Poca disponibilidad (≤ 4 h)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Poca disponibilidad (≤ 4 h)\"}, \"Name\": \"_Medidas.Poca disponibilidad (≤ 4 h)\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 218,
+          "z": 0,
+          "width": 600,
+          "height": 480,
+          "config": "{\"name\": \"ec7af799ff055419bffe\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 218, \"z\": 0, \"width\": 600, \"height\": 480}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"agg_cobertura_pensum.nombre_perfil\"}], \"Y\": [{\"queryRef\": \"_Medidas.Cobertura del pensum\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"agg_cobertura_pensum\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"nombre_perfil\"}, \"Name\": \"agg_cobertura_pensum.nombre_perfil\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Cobertura del pensum\"}, \"Name\": \"_Medidas.Cobertura del pensum\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Cobertura del pensum\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cuánto de lo que pide cada perfil cubre el pensum'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648,
+          "y": 218,
+          "z": 0,
+          "width": 608,
+          "height": 480,
+          "config": "{\"name\": \"db663f79b79c5773b824\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 218, \"z\": 0, \"width\": 608, \"height\": 480}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_competencia.nombre\"}], \"Y\": [{\"queryRef\": \"_Medidas.% con brecha\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_competencia\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"nombre\"}, \"Name\": \"dim_competencia.nombre\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"% con brecha\"}, \"Name\": \"_Medidas.% con brecha\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"% con brecha\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Estudiantes en consolidación con brecha, por competencia'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "ordinal": 0
+    },
+    {
+      "name": "95ed3031481b54749f06",
+      "displayName": "Pensum y mercado",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 12,
+          "z": 0,
+          "width": 1232,
+          "height": 70,
+          "config": "{\"name\": \"7637674dcb9d516bb8f7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 12, \"z\": 0, \"width\": 1232, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"¿Qué le falta al pensum frente a la industria?\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#16263f\"}}]}, {\"textRuns\": [{\"value\": \"Pregunta 1 del reto · Datos SIMULADOS · Kairo · Universidad Católica Luis Amigó (reto técnico)\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#586071\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 92,
+          "z": 0,
+          "width": 300,
+          "height": 200,
+          "config": "{\"name\": \"c24f55cbc92b553b8c7b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 92, \"z\": 0, \"width\": 300, \"height\": 200}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"agg_cobertura_pensum.nombre_perfil\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"agg_cobertura_pensum\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"nombre_perfil\"}, \"Name\": \"agg_cobertura_pensum.nombre_perfil\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"filter\": {\"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"a\", \"Entity\": \"agg_cobertura_pensum\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"nombre_perfil\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'Analista o científico de datos'\"}}]]}}}]}}}}], \"selection\": [{\"properties\": {\"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Elige un perfil'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 340,
+          "y": 92,
+          "z": 0,
+          "width": 916,
+          "height": 300,
+          "config": "{\"name\": \"be8f09c3b39152658143\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 340, \"y\": 92, \"z\": 0, \"width\": 916, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"agg_cobertura_pensum.nombre\"}], \"Y\": [{\"queryRef\": \"_Medidas.Nivel que pide el perfil\"}, {\"queryRef\": \"_Medidas.Nivel que forma el pensum\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"agg_cobertura_pensum\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"nombre\"}, \"Name\": \"agg_cobertura_pensum.nombre\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Nivel que pide el perfil\"}, \"Name\": \"_Medidas.Nivel que pide el perfil\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Nivel que forma el pensum\"}, \"Name\": \"_Medidas.Nivel que forma el pensum\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Nivel que pide el perfil\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Lo que pide el perfil frente a lo que forma el pensum (0 a 3)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 408,
+          "z": 0,
+          "width": 1232,
+          "height": 290,
+          "config": "{\"name\": \"c12e49c9719d58198edf\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 408, \"z\": 0, \"width\": 1232, \"height\": 290}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"agg_mercado_vs_programa.nombre\"}], \"Y\": [{\"queryRef\": \"_Medidas.% de ofertas que la piden\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"agg_mercado_vs_programa\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"nombre\"}, \"Name\": \"agg_mercado_vs_programa.nombre\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"% de ofertas que la piden\"}, \"Name\": \"_Medidas.% de ofertas que la piden\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"% de ofertas que la piden\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Competencias más pedidas en las ofertas laborales'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "ordinal": 1
+    },
+    {
+      "name": "66e2b22f4efb53239956",
+      "displayName": "Estudiantes",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 12,
+          "z": 0,
+          "width": 1232,
+          "height": 70,
+          "config": "{\"name\": \"a71b3b18f0de507a9157\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 12, \"z\": 0, \"width\": 1232, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"¿Qué les interesa y cuánto tiempo tienen?\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#16263f\"}}]}, {\"textRuns\": [{\"value\": \"Preguntas 2 y 3 del reto · Datos SIMULADOS · Kairo · Universidad Católica Luis Amigó (reto técnico)\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#586071\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 92,
+          "z": 0,
+          "width": 610,
+          "height": 300,
+          "config": "{\"name\": \"0197fe65266a562fac98\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 92, \"z\": 0, \"width\": 610, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_estudiante.semestre\"}], \"Series\": [{\"queryRef\": \"dim_estudiante.interes\"}], \"Y\": [{\"queryRef\": \"_Medidas.Estudiantes\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_estudiante\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"semestre\"}, \"Name\": \"dim_estudiante.semestre\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"interes\"}, \"Name\": \"dim_estudiante.interes\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Estudiantes\"}, \"Name\": \"_Medidas.Estudiantes\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Interés por semestre'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 92,
+          "z": 0,
+          "width": 606,
+          "height": 300,
+          "config": "{\"name\": \"fa70811ef06058a099ba\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 92, \"z\": 0, \"width\": 606, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_estudiante.horas_disponibles\"}], \"Y\": [{\"queryRef\": \"_Medidas.Estudiantes\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_estudiante\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"horas_disponibles\"}, \"Name\": \"dim_estudiante.horas_disponibles\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Estudiantes\"}, \"Name\": \"_Medidas.Estudiantes\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Horas libres por semana'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 408,
+          "z": 0,
+          "width": 1232,
+          "height": 290,
+          "config": "{\"name\": \"66842bf7d6315948ba08\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 408, \"z\": 0, \"width\": 1232, \"height\": 290}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"agg_estudiantes_apoyo.id\"}, {\"queryRef\": \"agg_estudiantes_apoyo.semestre\"}, {\"queryRef\": \"agg_estudiantes_apoyo.perfil\"}, {\"queryRef\": \"agg_estudiantes_apoyo.afinidad\"}, {\"queryRef\": \"agg_estudiantes_apoyo.horas\"}, {\"queryRef\": \"agg_estudiantes_apoyo.motivos\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"agg_estudiantes_apoyo\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"id\"}, \"Name\": \"agg_estudiantes_apoyo.id\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"semestre\"}, \"Name\": \"agg_estudiantes_apoyo.semestre\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"perfil\"}, \"Name\": \"agg_estudiantes_apoyo.perfil\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"afinidad\"}, \"Name\": \"agg_estudiantes_apoyo.afinidad\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"horas\"}, \"Name\": \"agg_estudiantes_apoyo.horas\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"motivos\"}, \"Name\": \"agg_estudiantes_apoyo.motivos\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"prioridad\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Estudiantes que necesitan apoyo'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "ordinal": 2
+    },
+    {
+      "name": "f1dc43a1dc235795b6af",
+      "displayName": "Oferta y demanda",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 12,
+          "z": 0,
+          "width": 1232,
+          "height": 70,
+          "config": "{\"name\": \"33108dfb08435a609fe4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 12, \"z\": 0, \"width\": 1232, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"¿Qué oferta se va a necesitar?\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#16263f\"}}]}, {\"textRuns\": [{\"value\": \"Preguntas 1 y 5 del reto · Datos SIMULADOS · Kairo · Universidad Católica Luis Amigó (reto técnico)\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#586071\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 92,
+          "z": 0,
+          "width": 1232,
+          "height": 606,
+          "config": "{\"name\": \"008ba1e7f0b2551585e5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 92, \"z\": 0, \"width\": 1232, \"height\": 606}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_actividad.nombre\"}, {\"queryRef\": \"dim_actividad.tipo\"}, {\"queryRef\": \"dim_actividad.proveedor\"}, {\"queryRef\": \"dim_actividad.modalidad\"}, {\"queryRef\": \"_Medidas.Demanda proyectada\"}, {\"queryRef\": \"_Medidas.En plan del semestre\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_actividad\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"nombre\"}, \"Name\": \"dim_actividad.nombre\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"tipo\"}, \"Name\": \"dim_actividad.tipo\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"proveedor\"}, \"Name\": \"dim_actividad.proveedor\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"modalidad\"}, \"Name\": \"dim_actividad.modalidad\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Demanda proyectada\"}, \"Name\": \"_Medidas.Demanda proyectada\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"En plan del semestre\"}, \"Name\": \"_Medidas.En plan del semestre\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Demanda proyectada\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Estudiantes a quienes se les recomienda cada actividad'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "ordinal": 3
+    },
+    {
+      "name": "dc9d6b46f6f150d7a914",
+      "displayName": "Calidad de datos",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 12,
+          "z": 0,
+          "width": 1232,
+          "height": 70,
+          "config": "{\"name\": \"b641e0fba2715e67bd55\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 12, \"z\": 0, \"width\": 1232, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"¿Los datos son confiables?\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#16263f\"}}]}, {\"textRuns\": [{\"value\": \"Resultado del pipeline · Datos SIMULADOS · Kairo · Universidad Católica Luis Amigó (reto técnico)\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#586071\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 92,
+          "z": 0,
+          "width": 294,
+          "height": 110,
+          "config": "{\"name\": \"c60e8f9ebac15f4d95e7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 92, \"z\": 0, \"width\": 294, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Registros leídos\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Registros leídos\"}, \"Name\": \"_Medidas.Registros leídos\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 334,
+          "y": 92,
+          "z": 0,
+          "width": 294,
+          "height": 110,
+          "config": "{\"name\": \"731a6ef247205a2e833a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 334, \"y\": 92, \"z\": 0, \"width\": 294, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Valores corregidos\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Valores corregidos\"}, \"Name\": \"_Medidas.Valores corregidos\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 92,
+          "z": 0,
+          "width": 294,
+          "height": 110,
+          "config": "{\"name\": \"a58a3a52dd6d5740a376\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 92, \"z\": 0, \"width\": 294, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Registros descartados\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Registros descartados\"}, \"Name\": \"_Medidas.Registros descartados\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 954,
+          "y": 92,
+          "z": 0,
+          "width": 294,
+          "height": 110,
+          "config": "{\"name\": \"7ba98e69c253598a8d95\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 954, \"y\": 92, \"z\": 0, \"width\": 294, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Medidas.Habilidades no mapeadas\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Habilidades no mapeadas\"}, \"Name\": \"_Medidas.Habilidades no mapeadas\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 218,
+          "z": 0,
+          "width": 1232,
+          "height": 200,
+          "config": "{\"name\": \"8dface2103c75d5db740\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 218, \"z\": 0, \"width\": 1232, \"height\": 200}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"calidad_fuente.fuente\"}, {\"queryRef\": \"calidad_fuente.leidos\"}, {\"queryRef\": \"calidad_fuente.cargados\"}, {\"queryRef\": \"calidad_fuente.corregidos\"}, {\"queryRef\": \"calidad_fuente.imputados\"}, {\"queryRef\": \"calidad_fuente.descartados\"}, {\"queryRef\": \"calidad_fuente.no_mapeados\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"calidad_fuente\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"fuente\"}, \"Name\": \"calidad_fuente.fuente\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"leidos\"}, \"Name\": \"calidad_fuente.leidos\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cargados\"}, \"Name\": \"calidad_fuente.cargados\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"corregidos\"}, \"Name\": \"calidad_fuente.corregidos\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"imputados\"}, \"Name\": \"calidad_fuente.imputados\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"descartados\"}, \"Name\": \"calidad_fuente.descartados\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"no_mapeados\"}, \"Name\": \"calidad_fuente.no_mapeados\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Calidad por fuente'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 432,
+          "z": 0,
+          "width": 1232,
+          "height": 266,
+          "config": "{\"name\": \"ea46a8f8cb0753db8dc1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 432, \"z\": 0, \"width\": 1232, \"height\": 266}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"calidad_detalle.fuente\"}, {\"queryRef\": \"calidad_detalle.regla\"}, {\"queryRef\": \"calidad_detalle.accion\"}, {\"queryRef\": \"calidad_detalle.registros\"}, {\"queryRef\": \"calidad_detalle.ejemplo\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"calidad_detalle\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"fuente\"}, \"Name\": \"calidad_detalle.fuente\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"regla\"}, \"Name\": \"calidad_detalle.regla\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"accion\"}, \"Name\": \"calidad_detalle.accion\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"registros\"}, \"Name\": \"calidad_detalle.registros\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"ejemplo\"}, \"Name\": \"calidad_detalle.ejemplo\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"registros\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reglas aplicadas'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#16263F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "ordinal": 4
+    }
+  ]
+}
